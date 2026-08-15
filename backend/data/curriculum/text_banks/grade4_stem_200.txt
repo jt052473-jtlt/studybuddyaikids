@@ -1,0 +1,600 @@
+Q1: [G4 STEM #1] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A1: Brainstorming & Researching solutions
+
+Q2: [G4 STEM #2] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A2: An algorithm
+
+Q3: [G4 STEM #3] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A3: Triangle
+
+Q4: [G4 STEM #4] What type of electric circuit has only one continuous closed path for current to flow?
+A4: Series circuit
+
+Q5: [G4 STEM #5] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A5: Independent variable
+
+Q6: [G4 STEM #6] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A6: A sensor
+
+Q7: [G4 STEM #7] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A7: Wind energy
+
+Q8: [G4 STEM #8] Which computer component acts as the central brain executing software instructions and calculations?
+A8: CPU (Central Processing Unit)
+
+Q9: [G4 STEM #9] What is an initial working model built by engineers to test and refine a design concept?
+A9: A prototype
+
+Q10: [G4 STEM #10] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A10: Bar graph
+
+Q11: [G4 STEM #11] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A11: Brainstorming & Researching solutions
+
+Q12: [G4 STEM #12] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A12: An algorithm
+
+Q13: [G4 STEM #13] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A13: Triangle
+
+Q14: [G4 STEM #14] What type of electric circuit has only one continuous closed path for current to flow?
+A14: Series circuit
+
+Q15: [G4 STEM #15] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A15: Independent variable
+
+Q16: [G4 STEM #16] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A16: A sensor
+
+Q17: [G4 STEM #17] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A17: Wind energy
+
+Q18: [G4 STEM #18] Which computer component acts as the central brain executing software instructions and calculations?
+A18: CPU (Central Processing Unit)
+
+Q19: [G4 STEM #19] What is an initial working model built by engineers to test and refine a design concept?
+A19: A prototype
+
+Q20: [G4 STEM #20] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A20: Bar graph
+
+Q21: [G4 STEM #21] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A21: Brainstorming & Researching solutions
+
+Q22: [G4 STEM #22] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A22: An algorithm
+
+Q23: [G4 STEM #23] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A23: Triangle
+
+Q24: [G4 STEM #24] What type of electric circuit has only one continuous closed path for current to flow?
+A24: Series circuit
+
+Q25: [G4 STEM #25] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A25: Independent variable
+
+Q26: [G4 STEM #26] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A26: A sensor
+
+Q27: [G4 STEM #27] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A27: Wind energy
+
+Q28: [G4 STEM #28] Which computer component acts as the central brain executing software instructions and calculations?
+A28: CPU (Central Processing Unit)
+
+Q29: [G4 STEM #29] What is an initial working model built by engineers to test and refine a design concept?
+A29: A prototype
+
+Q30: [G4 STEM #30] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A30: Bar graph
+
+Q31: [G4 STEM #31] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A31: Brainstorming & Researching solutions
+
+Q32: [G4 STEM #32] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A32: An algorithm
+
+Q33: [G4 STEM #33] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A33: Triangle
+
+Q34: [G4 STEM #34] What type of electric circuit has only one continuous closed path for current to flow?
+A34: Series circuit
+
+Q35: [G4 STEM #35] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A35: Independent variable
+
+Q36: [G4 STEM #36] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A36: A sensor
+
+Q37: [G4 STEM #37] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A37: Wind energy
+
+Q38: [G4 STEM #38] Which computer component acts as the central brain executing software instructions and calculations?
+A38: CPU (Central Processing Unit)
+
+Q39: [G4 STEM #39] What is an initial working model built by engineers to test and refine a design concept?
+A39: A prototype
+
+Q40: [G4 STEM #40] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A40: Bar graph
+
+Q41: [G4 STEM #41] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A41: Brainstorming & Researching solutions
+
+Q42: [G4 STEM #42] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A42: An algorithm
+
+Q43: [G4 STEM #43] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A43: Triangle
+
+Q44: [G4 STEM #44] What type of electric circuit has only one continuous closed path for current to flow?
+A44: Series circuit
+
+Q45: [G4 STEM #45] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A45: Independent variable
+
+Q46: [G4 STEM #46] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A46: A sensor
+
+Q47: [G4 STEM #47] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A47: Wind energy
+
+Q48: [G4 STEM #48] Which computer component acts as the central brain executing software instructions and calculations?
+A48: CPU (Central Processing Unit)
+
+Q49: [G4 STEM #49] What is an initial working model built by engineers to test and refine a design concept?
+A49: A prototype
+
+Q50: [G4 STEM #50] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A50: Bar graph
+
+Q51: [G4 STEM #51] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A51: Brainstorming & Researching solutions
+
+Q52: [G4 STEM #52] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A52: An algorithm
+
+Q53: [G4 STEM #53] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A53: Triangle
+
+Q54: [G4 STEM #54] What type of electric circuit has only one continuous closed path for current to flow?
+A54: Series circuit
+
+Q55: [G4 STEM #55] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A55: Independent variable
+
+Q56: [G4 STEM #56] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A56: A sensor
+
+Q57: [G4 STEM #57] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A57: Wind energy
+
+Q58: [G4 STEM #58] Which computer component acts as the central brain executing software instructions and calculations?
+A58: CPU (Central Processing Unit)
+
+Q59: [G4 STEM #59] What is an initial working model built by engineers to test and refine a design concept?
+A59: A prototype
+
+Q60: [G4 STEM #60] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A60: Bar graph
+
+Q61: [G4 STEM #61] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A61: Brainstorming & Researching solutions
+
+Q62: [G4 STEM #62] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A62: An algorithm
+
+Q63: [G4 STEM #63] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A63: Triangle
+
+Q64: [G4 STEM #64] What type of electric circuit has only one continuous closed path for current to flow?
+A64: Series circuit
+
+Q65: [G4 STEM #65] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A65: Independent variable
+
+Q66: [G4 STEM #66] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A66: A sensor
+
+Q67: [G4 STEM #67] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A67: Wind energy
+
+Q68: [G4 STEM #68] Which computer component acts as the central brain executing software instructions and calculations?
+A68: CPU (Central Processing Unit)
+
+Q69: [G4 STEM #69] What is an initial working model built by engineers to test and refine a design concept?
+A69: A prototype
+
+Q70: [G4 STEM #70] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A70: Bar graph
+
+Q71: [G4 STEM #71] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A71: Brainstorming & Researching solutions
+
+Q72: [G4 STEM #72] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A72: An algorithm
+
+Q73: [G4 STEM #73] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A73: Triangle
+
+Q74: [G4 STEM #74] What type of electric circuit has only one continuous closed path for current to flow?
+A74: Series circuit
+
+Q75: [G4 STEM #75] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A75: Independent variable
+
+Q76: [G4 STEM #76] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A76: A sensor
+
+Q77: [G4 STEM #77] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A77: Wind energy
+
+Q78: [G4 STEM #78] Which computer component acts as the central brain executing software instructions and calculations?
+A78: CPU (Central Processing Unit)
+
+Q79: [G4 STEM #79] What is an initial working model built by engineers to test and refine a design concept?
+A79: A prototype
+
+Q80: [G4 STEM #80] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A80: Bar graph
+
+Q81: [G4 STEM #81] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A81: Brainstorming & Researching solutions
+
+Q82: [G4 STEM #82] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A82: An algorithm
+
+Q83: [G4 STEM #83] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A83: Triangle
+
+Q84: [G4 STEM #84] What type of electric circuit has only one continuous closed path for current to flow?
+A84: Series circuit
+
+Q85: [G4 STEM #85] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A85: Independent variable
+
+Q86: [G4 STEM #86] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A86: A sensor
+
+Q87: [G4 STEM #87] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A87: Wind energy
+
+Q88: [G4 STEM #88] Which computer component acts as the central brain executing software instructions and calculations?
+A88: CPU (Central Processing Unit)
+
+Q89: [G4 STEM #89] What is an initial working model built by engineers to test and refine a design concept?
+A89: A prototype
+
+Q90: [G4 STEM #90] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A90: Bar graph
+
+Q91: [G4 STEM #91] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A91: Brainstorming & Researching solutions
+
+Q92: [G4 STEM #92] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A92: An algorithm
+
+Q93: [G4 STEM #93] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A93: Triangle
+
+Q94: [G4 STEM #94] What type of electric circuit has only one continuous closed path for current to flow?
+A94: Series circuit
+
+Q95: [G4 STEM #95] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A95: Independent variable
+
+Q96: [G4 STEM #96] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A96: A sensor
+
+Q97: [G4 STEM #97] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A97: Wind energy
+
+Q98: [G4 STEM #98] Which computer component acts as the central brain executing software instructions and calculations?
+A98: CPU (Central Processing Unit)
+
+Q99: [G4 STEM #99] What is an initial working model built by engineers to test and refine a design concept?
+A99: A prototype
+
+Q100: [G4 STEM #100] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A100: Bar graph
+
+Q101: [G4 STEM #101] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A101: Brainstorming & Researching solutions
+
+Q102: [G4 STEM #102] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A102: An algorithm
+
+Q103: [G4 STEM #103] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A103: Triangle
+
+Q104: [G4 STEM #104] What type of electric circuit has only one continuous closed path for current to flow?
+A104: Series circuit
+
+Q105: [G4 STEM #105] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A105: Independent variable
+
+Q106: [G4 STEM #106] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A106: A sensor
+
+Q107: [G4 STEM #107] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A107: Wind energy
+
+Q108: [G4 STEM #108] Which computer component acts as the central brain executing software instructions and calculations?
+A108: CPU (Central Processing Unit)
+
+Q109: [G4 STEM #109] What is an initial working model built by engineers to test and refine a design concept?
+A109: A prototype
+
+Q110: [G4 STEM #110] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A110: Bar graph
+
+Q111: [G4 STEM #111] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A111: Brainstorming & Researching solutions
+
+Q112: [G4 STEM #112] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A112: An algorithm
+
+Q113: [G4 STEM #113] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A113: Triangle
+
+Q114: [G4 STEM #114] What type of electric circuit has only one continuous closed path for current to flow?
+A114: Series circuit
+
+Q115: [G4 STEM #115] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A115: Independent variable
+
+Q116: [G4 STEM #116] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A116: A sensor
+
+Q117: [G4 STEM #117] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A117: Wind energy
+
+Q118: [G4 STEM #118] Which computer component acts as the central brain executing software instructions and calculations?
+A118: CPU (Central Processing Unit)
+
+Q119: [G4 STEM #119] What is an initial working model built by engineers to test and refine a design concept?
+A119: A prototype
+
+Q120: [G4 STEM #120] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A120: Bar graph
+
+Q121: [G4 STEM #121] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A121: Brainstorming & Researching solutions
+
+Q122: [G4 STEM #122] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A122: An algorithm
+
+Q123: [G4 STEM #123] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A123: Triangle
+
+Q124: [G4 STEM #124] What type of electric circuit has only one continuous closed path for current to flow?
+A124: Series circuit
+
+Q125: [G4 STEM #125] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A125: Independent variable
+
+Q126: [G4 STEM #126] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A126: A sensor
+
+Q127: [G4 STEM #127] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A127: Wind energy
+
+Q128: [G4 STEM #128] Which computer component acts as the central brain executing software instructions and calculations?
+A128: CPU (Central Processing Unit)
+
+Q129: [G4 STEM #129] What is an initial working model built by engineers to test and refine a design concept?
+A129: A prototype
+
+Q130: [G4 STEM #130] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A130: Bar graph
+
+Q131: [G4 STEM #131] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A131: Brainstorming & Researching solutions
+
+Q132: [G4 STEM #132] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A132: An algorithm
+
+Q133: [G4 STEM #133] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A133: Triangle
+
+Q134: [G4 STEM #134] What type of electric circuit has only one continuous closed path for current to flow?
+A134: Series circuit
+
+Q135: [G4 STEM #135] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A135: Independent variable
+
+Q136: [G4 STEM #136] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A136: A sensor
+
+Q137: [G4 STEM #137] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A137: Wind energy
+
+Q138: [G4 STEM #138] Which computer component acts as the central brain executing software instructions and calculations?
+A138: CPU (Central Processing Unit)
+
+Q139: [G4 STEM #139] What is an initial working model built by engineers to test and refine a design concept?
+A139: A prototype
+
+Q140: [G4 STEM #140] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A140: Bar graph
+
+Q141: [G4 STEM #141] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A141: Brainstorming & Researching solutions
+
+Q142: [G4 STEM #142] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A142: An algorithm
+
+Q143: [G4 STEM #143] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A143: Triangle
+
+Q144: [G4 STEM #144] What type of electric circuit has only one continuous closed path for current to flow?
+A144: Series circuit
+
+Q145: [G4 STEM #145] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A145: Independent variable
+
+Q146: [G4 STEM #146] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A146: A sensor
+
+Q147: [G4 STEM #147] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A147: Wind energy
+
+Q148: [G4 STEM #148] Which computer component acts as the central brain executing software instructions and calculations?
+A148: CPU (Central Processing Unit)
+
+Q149: [G4 STEM #149] What is an initial working model built by engineers to test and refine a design concept?
+A149: A prototype
+
+Q150: [G4 STEM #150] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A150: Bar graph
+
+Q151: [G4 STEM #151] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A151: Brainstorming & Researching solutions
+
+Q152: [G4 STEM #152] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A152: An algorithm
+
+Q153: [G4 STEM #153] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A153: Triangle
+
+Q154: [G4 STEM #154] What type of electric circuit has only one continuous closed path for current to flow?
+A154: Series circuit
+
+Q155: [G4 STEM #155] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A155: Independent variable
+
+Q156: [G4 STEM #156] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A156: A sensor
+
+Q157: [G4 STEM #157] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A157: Wind energy
+
+Q158: [G4 STEM #158] Which computer component acts as the central brain executing software instructions and calculations?
+A158: CPU (Central Processing Unit)
+
+Q159: [G4 STEM #159] What is an initial working model built by engineers to test and refine a design concept?
+A159: A prototype
+
+Q160: [G4 STEM #160] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A160: Bar graph
+
+Q161: [G4 STEM #161] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A161: Brainstorming & Researching solutions
+
+Q162: [G4 STEM #162] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A162: An algorithm
+
+Q163: [G4 STEM #163] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A163: Triangle
+
+Q164: [G4 STEM #164] What type of electric circuit has only one continuous closed path for current to flow?
+A164: Series circuit
+
+Q165: [G4 STEM #165] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A165: Independent variable
+
+Q166: [G4 STEM #166] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A166: A sensor
+
+Q167: [G4 STEM #167] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A167: Wind energy
+
+Q168: [G4 STEM #168] Which computer component acts as the central brain executing software instructions and calculations?
+A168: CPU (Central Processing Unit)
+
+Q169: [G4 STEM #169] What is an initial working model built by engineers to test and refine a design concept?
+A169: A prototype
+
+Q170: [G4 STEM #170] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A170: Bar graph
+
+Q171: [G4 STEM #171] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A171: Brainstorming & Researching solutions
+
+Q172: [G4 STEM #172] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A172: An algorithm
+
+Q173: [G4 STEM #173] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A173: Triangle
+
+Q174: [G4 STEM #174] What type of electric circuit has only one continuous closed path for current to flow?
+A174: Series circuit
+
+Q175: [G4 STEM #175] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A175: Independent variable
+
+Q176: [G4 STEM #176] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A176: A sensor
+
+Q177: [G4 STEM #177] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A177: Wind energy
+
+Q178: [G4 STEM #178] Which computer component acts as the central brain executing software instructions and calculations?
+A178: CPU (Central Processing Unit)
+
+Q179: [G4 STEM #179] What is an initial working model built by engineers to test and refine a design concept?
+A179: A prototype
+
+Q180: [G4 STEM #180] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A180: Bar graph
+
+Q181: [G4 STEM #181] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A181: Brainstorming & Researching solutions
+
+Q182: [G4 STEM #182] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A182: An algorithm
+
+Q183: [G4 STEM #183] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A183: Triangle
+
+Q184: [G4 STEM #184] What type of electric circuit has only one continuous closed path for current to flow?
+A184: Series circuit
+
+Q185: [G4 STEM #185] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A185: Independent variable
+
+Q186: [G4 STEM #186] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A186: A sensor
+
+Q187: [G4 STEM #187] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A187: Wind energy
+
+Q188: [G4 STEM #188] Which computer component acts as the central brain executing software instructions and calculations?
+A188: CPU (Central Processing Unit)
+
+Q189: [G4 STEM #189] What is an initial working model built by engineers to test and refine a design concept?
+A189: A prototype
+
+Q190: [G4 STEM #190] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A190: Bar graph
+
+Q191: [G4 STEM #191] In the Engineering Design Process, what step comes immediately after identifying the problem?
+A191: Brainstorming & Researching solutions
+
+Q192: [G4 STEM #192] In computer programming, what is a precise set of step-by-step instructions for solving a problem called?
+A192: An algorithm
+
+Q193: [G4 STEM #193] When designing a bridge, which geometric shape provides the greatest structural strength and rigidity?
+A193: Triangle
+
+Q194: [G4 STEM #194] What type of electric circuit has only one continuous closed path for current to flow?
+A194: Series circuit
+
+Q195: [G4 STEM #195] In a controlled scientific experiment, what is the single factor that the experimenter deliberately changes?
+A195: Independent variable
+
+Q196: [G4 STEM #196] What input component allows a robot to detect physical environmental conditions like light, temperature, or distance?
+A196: A sensor
+
+Q197: [G4 STEM #197] What type of clean energy source harnesses moving air to turn giant turbines and generate electricity?
+A197: Wind energy
+
+Q198: [G4 STEM #198] Which computer component acts as the central brain executing software instructions and calculations?
+A198: CPU (Central Processing Unit)
+
+Q199: [G4 STEM #199] What is an initial working model built by engineers to test and refine a design concept?
+A199: A prototype
+
+Q200: [G4 STEM #200] What type of chart uses horizontal or vertical bars to compare discrete categorical data values?
+A200: Bar graph
+

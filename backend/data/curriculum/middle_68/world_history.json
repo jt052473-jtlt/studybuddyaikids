@@ -1,0 +1,13 @@
+[
+  {
+    "id": "mid_68_hist_01",
+    "grade_band": "6-8",
+    "subject": "history",
+    "question": "Which ancient civilization built the Great Pyramids of Giza?",
+    "options": ["Ancient Greece", "Ancient Egypt", "Roman Empire", "Mesopotamia"],
+    "answer": "Ancient Egypt",
+    "hint": "They were built along the fertile banks of the Nile River!",
+    "voice_prompt": "Who constructed the famous Great Pyramids of Giza?",
+    "explanation": "Ancient Egypt built the pyramids as monumental tombs."
+  }
+]

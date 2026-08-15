@@ -1,0 +1,13 @@
+[
+  {
+    "id": "mid_68_sci_01",
+    "grade_band": "6-8",
+    "subject": "science",
+    "question": "Which layer of the Earth is located directly beneath the crust?",
+    "options": ["Inner Core", "Outer Core", "Mantle", "Lithosphere"],
+    "answer": "Mantle",
+    "hint": "It is the thickest layer of hot semi-solid rock!",
+    "voice_prompt": "Which Earth layer sits right beneath the outer crust?",
+    "explanation": "The mantle lies directly beneath the Earth's crust."
+  }
+]

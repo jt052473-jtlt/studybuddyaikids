@@ -1,0 +1,28 @@
+{
+  "lang": "es",
+  "name": "Español",
+  "dir": "ltr",
+  "translations": {
+    "appTitle": "StudyBuddy AI Niños",
+    "tagline": "Tu Compañero de Aprendizaje por Voz",
+    "selectGrade": "Seleccionar Nivel Escolar",
+    "selectSubject": "Seleccionar Materia",
+    "selectPlushie": "Elige tu Peluche Compañero",
+    "listening": "¡Escuchando... Habla ahora!",
+    "speaking": "El peluche está hablando...",
+    "paused": "Voz pausada",
+    "micOff": "Micrófono desactivado",
+    "submitAnswer": "Enviar Respuesta",
+    "askHint": "Pedir Pista 💡",
+    "nextQuestion": "Siguiente Pregunta ➡️",
+    "makeMeLaugh": "Cuéntame un Chiste 😄",
+    "streak": "Racha de Días",
+    "stars": "Estrellas Ganadas",
+    "openMysteryBox": "¡Abrir Caja Misteriosa! 🎁",
+    "congratulations": "¡Excelente Trabajo! 🎉",
+    "correct": "¡Es Correcto!",
+    "tryAgain": "¡Buen intento! ¡Inténtalo de nuevo!",
+    "unlockedSticker": "¡Desbloqueaste una nueva pegatina!",
+    "close": "Cerrar"
+  }
+}

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-grade6-001",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-002",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-003",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q3] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-004",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q4] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-005",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q5] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-006",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q6] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-007",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q7] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-008",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q8] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-009",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q9] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-010",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q10] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-011",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q11] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-012",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q12] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-013",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q13] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-014",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q14] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-015",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q15] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-016",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q16] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-017",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q17] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-018",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q18] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-019",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q19] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-020",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q20] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-021",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q21] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-022",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q22] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-023",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q23] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-024",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q24] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-025",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q25] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-026",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q26] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-027",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q27] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-028",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q28] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-029",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q29] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-030",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q30] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-031",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q31] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-032",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q32] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-033",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q33] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-034",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q34] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-035",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q35] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-036",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q36] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-037",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q37] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-038",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q38] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-039",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q39] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-040",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q40] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-041",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q41] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-042",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q42] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-043",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q43] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-044",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q44] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-045",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q45] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-046",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q46] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-047",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q47] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-048",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q48] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-049",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q49] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-050",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q50] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-051",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q51] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-052",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q52] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-053",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q53] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-054",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q54] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-055",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q55] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-056",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q56] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-057",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q57] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-058",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q58] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-059",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q59] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-060",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q60] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-061",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q61] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-062",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q62] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-063",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q63] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-064",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q64] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-065",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q65] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-066",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q66] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-067",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q67] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-068",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q68] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-069",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q69] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-070",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q70] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-071",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q71] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-072",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q72] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-073",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q73] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-074",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q74] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-075",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q75] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-076",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q76] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-077",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q77] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-078",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q78] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-079",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q79] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-080",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q80] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-081",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q81] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-082",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q82] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-083",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q83] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-084",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q84] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-085",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q85] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-086",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q86] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-087",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q87] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-088",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q88] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-089",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q89] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-090",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q90] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-091",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q91] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-092",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q92] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-093",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q93] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-094",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q94] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-095",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q95] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-096",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q96] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-097",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q97] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-098",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q98] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-099",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q99] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-100",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q100] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-101",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q101] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-102",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q102] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-103",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q103] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-104",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q104] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-105",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q105] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-106",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q106] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-107",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q107] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-108",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q108] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-109",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q109] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-110",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q110] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-111",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q111] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-112",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q112] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-113",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q113] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-114",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q114] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-115",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q115] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-116",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q116] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-117",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q117] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-118",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q118] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-119",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q119] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-120",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q120] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-121",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q121] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-122",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q122] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-123",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q123] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-124",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q124] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-125",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q125] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-126",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q126] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-127",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q127] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-128",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q128] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-129",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q129] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-130",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q130] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-131",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q131] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-132",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q132] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-133",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q133] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-134",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q134] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-135",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q135] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-136",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q136] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-137",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q137] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-138",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q138] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-139",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q139] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-140",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q140] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-141",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q141] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-142",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q142] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-143",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q143] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-144",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q144] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-145",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q145] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-146",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q146] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-147",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q147] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-148",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q148] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-149",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q149] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-150",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q150] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-151",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q151] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-152",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q152] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-153",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q153] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-154",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q154] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-155",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q155] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-156",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q156] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-157",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q157] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-158",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q158] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-159",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q159] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-160",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q160] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-161",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q161] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-162",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q162] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-163",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q163] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-164",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q164] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-165",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q165] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-166",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q166] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-167",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q167] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-168",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q168] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-169",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q169] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-170",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q170] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-171",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q171] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-172",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q172] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-173",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q173] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-174",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q174] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-175",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q175] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-176",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q176] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-177",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q177] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-178",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q178] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-179",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q179] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-180",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q180] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-181",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q181] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-182",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q182] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-183",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q183] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-184",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q184] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-185",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q185] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-186",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q186] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-187",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q187] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-188",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q188] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-189",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q189] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-190",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q190] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-191",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.2",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q191] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-192",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.3",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q192] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-193",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.4",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q193] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-194",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.5",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q194] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-195",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.6",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q195] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-196",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.7",
+    "difficulty": 0.4,
+    "text": "[Grade 6 GMAS Q196] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-197",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.8",
+    "difficulty": 0.5,
+    "text": "[Grade 6 GMAS Q197] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-198",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.9",
+    "difficulty": 0.6,
+    "text": "[Grade 6 GMAS Q198] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  },
+  {
+    "id": "gmas-grade6-199",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.10",
+    "difficulty": 0.7,
+    "text": "[Grade 6 GMAS Q199] (Math - Ratios) If the ratio of apples to oranges is 3:5, how many apples are there if there are 15 oranges?",
+    "choices": [
+      "9",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Think about ratios basics.",
+    "explanation": "Multiply ratio 3:5 by 3 -> 9:15."
+  },
+  {
+    "id": "gmas-grade6-200",
+    "subject": "gmas",
+    "grade": "grade6",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE6.1",
+    "difficulty": 0.3,
+    "text": "[Grade 6 GMAS Q200] (ELA - Text Structure) A passage that lists problems and solutions uses which structure?",
+    "choices": [
+      "Problem and Solution",
+      "Chronological Order",
+      "Compare and Contrast",
+      "Cause and Effect"
+    ],
+    "answer": "Problem and Solution",
+    "hint": "Think about text structure basics.",
+    "explanation": "Problem and Solution presents an issue and resolves it."
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elem_k5_read_01",
+    "grade_band": "k-2",
+    "subject": "reading",
+    "question": "What is the opposite word (antonym) of 'hot'?",
+    "options": ["Warm", "Cold", "Dry", "Bright"],
+    "answer": "Cold",
+    "hint": "Think of ice cream or snow!",
+    "voice_prompt": "What is the opposite of hot?",
+    "explanation": "Cold is the antonym of hot."
+  },
+  {
+    "id": "elem_k5_read_02",
+    "grade_band": "3-5",
+    "subject": "reading",
+    "question": "Which of these words is a noun?",
+    "options": ["Quickly", "Run", "Butterfly", "Beautiful"],
+    "answer": "Butterfly",
+    "hint": "A noun is a person, place, or thing!",
+    "voice_prompt": "Which of these words describes a person, place, or thing?",
+    "explanation": "'Butterfly' is a thing (animal noun)."
+  }
+]

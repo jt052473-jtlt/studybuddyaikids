@@ -1,0 +1,600 @@
+Q1: [G12 STEM #1] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A1: List
+
+Q2: [G12 STEM #2] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A2: O(1)
+
+Q3: [G12 STEM #3] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A3: Phishing
+
+Q4: [G12 STEM #4] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A4: Actuator
+
+Q5: [G12 STEM #5] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A5: Supervised Learning
+
+Q6: [G12 STEM #6] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A6: List
+
+Q7: [G12 STEM #7] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A7: O(1)
+
+Q8: [G12 STEM #8] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A8: Phishing
+
+Q9: [G12 STEM #9] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A9: Actuator
+
+Q10: [G12 STEM #10] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A10: Supervised Learning
+
+Q11: [G12 STEM #11] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A11: List
+
+Q12: [G12 STEM #12] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A12: O(1)
+
+Q13: [G12 STEM #13] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A13: Phishing
+
+Q14: [G12 STEM #14] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A14: Actuator
+
+Q15: [G12 STEM #15] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A15: Supervised Learning
+
+Q16: [G12 STEM #16] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A16: List
+
+Q17: [G12 STEM #17] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A17: O(1)
+
+Q18: [G12 STEM #18] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A18: Phishing
+
+Q19: [G12 STEM #19] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A19: Actuator
+
+Q20: [G12 STEM #20] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A20: Supervised Learning
+
+Q21: [G12 STEM #21] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A21: List
+
+Q22: [G12 STEM #22] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A22: O(1)
+
+Q23: [G12 STEM #23] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A23: Phishing
+
+Q24: [G12 STEM #24] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A24: Actuator
+
+Q25: [G12 STEM #25] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A25: Supervised Learning
+
+Q26: [G12 STEM #26] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A26: List
+
+Q27: [G12 STEM #27] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A27: O(1)
+
+Q28: [G12 STEM #28] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A28: Phishing
+
+Q29: [G12 STEM #29] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A29: Actuator
+
+Q30: [G12 STEM #30] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A30: Supervised Learning
+
+Q31: [G12 STEM #31] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A31: List
+
+Q32: [G12 STEM #32] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A32: O(1)
+
+Q33: [G12 STEM #33] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A33: Phishing
+
+Q34: [G12 STEM #34] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A34: Actuator
+
+Q35: [G12 STEM #35] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A35: Supervised Learning
+
+Q36: [G12 STEM #36] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A36: List
+
+Q37: [G12 STEM #37] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A37: O(1)
+
+Q38: [G12 STEM #38] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A38: Phishing
+
+Q39: [G12 STEM #39] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A39: Actuator
+
+Q40: [G12 STEM #40] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A40: Supervised Learning
+
+Q41: [G12 STEM #41] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A41: List
+
+Q42: [G12 STEM #42] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A42: O(1)
+
+Q43: [G12 STEM #43] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A43: Phishing
+
+Q44: [G12 STEM #44] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A44: Actuator
+
+Q45: [G12 STEM #45] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A45: Supervised Learning
+
+Q46: [G12 STEM #46] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A46: List
+
+Q47: [G12 STEM #47] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A47: O(1)
+
+Q48: [G12 STEM #48] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A48: Phishing
+
+Q49: [G12 STEM #49] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A49: Actuator
+
+Q50: [G12 STEM #50] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A50: Supervised Learning
+
+Q51: [G12 STEM #51] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A51: List
+
+Q52: [G12 STEM #52] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A52: O(1)
+
+Q53: [G12 STEM #53] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A53: Phishing
+
+Q54: [G12 STEM #54] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A54: Actuator
+
+Q55: [G12 STEM #55] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A55: Supervised Learning
+
+Q56: [G12 STEM #56] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A56: List
+
+Q57: [G12 STEM #57] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A57: O(1)
+
+Q58: [G12 STEM #58] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A58: Phishing
+
+Q59: [G12 STEM #59] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A59: Actuator
+
+Q60: [G12 STEM #60] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A60: Supervised Learning
+
+Q61: [G12 STEM #61] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A61: List
+
+Q62: [G12 STEM #62] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A62: O(1)
+
+Q63: [G12 STEM #63] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A63: Phishing
+
+Q64: [G12 STEM #64] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A64: Actuator
+
+Q65: [G12 STEM #65] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A65: Supervised Learning
+
+Q66: [G12 STEM #66] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A66: List
+
+Q67: [G12 STEM #67] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A67: O(1)
+
+Q68: [G12 STEM #68] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A68: Phishing
+
+Q69: [G12 STEM #69] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A69: Actuator
+
+Q70: [G12 STEM #70] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A70: Supervised Learning
+
+Q71: [G12 STEM #71] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A71: List
+
+Q72: [G12 STEM #72] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A72: O(1)
+
+Q73: [G12 STEM #73] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A73: Phishing
+
+Q74: [G12 STEM #74] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A74: Actuator
+
+Q75: [G12 STEM #75] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A75: Supervised Learning
+
+Q76: [G12 STEM #76] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A76: List
+
+Q77: [G12 STEM #77] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A77: O(1)
+
+Q78: [G12 STEM #78] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A78: Phishing
+
+Q79: [G12 STEM #79] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A79: Actuator
+
+Q80: [G12 STEM #80] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A80: Supervised Learning
+
+Q81: [G12 STEM #81] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A81: List
+
+Q82: [G12 STEM #82] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A82: O(1)
+
+Q83: [G12 STEM #83] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A83: Phishing
+
+Q84: [G12 STEM #84] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A84: Actuator
+
+Q85: [G12 STEM #85] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A85: Supervised Learning
+
+Q86: [G12 STEM #86] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A86: List
+
+Q87: [G12 STEM #87] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A87: O(1)
+
+Q88: [G12 STEM #88] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A88: Phishing
+
+Q89: [G12 STEM #89] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A89: Actuator
+
+Q90: [G12 STEM #90] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A90: Supervised Learning
+
+Q91: [G12 STEM #91] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A91: List
+
+Q92: [G12 STEM #92] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A92: O(1)
+
+Q93: [G12 STEM #93] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A93: Phishing
+
+Q94: [G12 STEM #94] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A94: Actuator
+
+Q95: [G12 STEM #95] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A95: Supervised Learning
+
+Q96: [G12 STEM #96] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A96: List
+
+Q97: [G12 STEM #97] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A97: O(1)
+
+Q98: [G12 STEM #98] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A98: Phishing
+
+Q99: [G12 STEM #99] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A99: Actuator
+
+Q100: [G12 STEM #100] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A100: Supervised Learning
+
+Q101: [G12 STEM #101] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A101: List
+
+Q102: [G12 STEM #102] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A102: O(1)
+
+Q103: [G12 STEM #103] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A103: Phishing
+
+Q104: [G12 STEM #104] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A104: Actuator
+
+Q105: [G12 STEM #105] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A105: Supervised Learning
+
+Q106: [G12 STEM #106] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A106: List
+
+Q107: [G12 STEM #107] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A107: O(1)
+
+Q108: [G12 STEM #108] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A108: Phishing
+
+Q109: [G12 STEM #109] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A109: Actuator
+
+Q110: [G12 STEM #110] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A110: Supervised Learning
+
+Q111: [G12 STEM #111] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A111: List
+
+Q112: [G12 STEM #112] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A112: O(1)
+
+Q113: [G12 STEM #113] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A113: Phishing
+
+Q114: [G12 STEM #114] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A114: Actuator
+
+Q115: [G12 STEM #115] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A115: Supervised Learning
+
+Q116: [G12 STEM #116] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A116: List
+
+Q117: [G12 STEM #117] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A117: O(1)
+
+Q118: [G12 STEM #118] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A118: Phishing
+
+Q119: [G12 STEM #119] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A119: Actuator
+
+Q120: [G12 STEM #120] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A120: Supervised Learning
+
+Q121: [G12 STEM #121] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A121: List
+
+Q122: [G12 STEM #122] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A122: O(1)
+
+Q123: [G12 STEM #123] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A123: Phishing
+
+Q124: [G12 STEM #124] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A124: Actuator
+
+Q125: [G12 STEM #125] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A125: Supervised Learning
+
+Q126: [G12 STEM #126] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A126: List
+
+Q127: [G12 STEM #127] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A127: O(1)
+
+Q128: [G12 STEM #128] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A128: Phishing
+
+Q129: [G12 STEM #129] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A129: Actuator
+
+Q130: [G12 STEM #130] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A130: Supervised Learning
+
+Q131: [G12 STEM #131] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A131: List
+
+Q132: [G12 STEM #132] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A132: O(1)
+
+Q133: [G12 STEM #133] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A133: Phishing
+
+Q134: [G12 STEM #134] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A134: Actuator
+
+Q135: [G12 STEM #135] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A135: Supervised Learning
+
+Q136: [G12 STEM #136] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A136: List
+
+Q137: [G12 STEM #137] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A137: O(1)
+
+Q138: [G12 STEM #138] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A138: Phishing
+
+Q139: [G12 STEM #139] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A139: Actuator
+
+Q140: [G12 STEM #140] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A140: Supervised Learning
+
+Q141: [G12 STEM #141] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A141: List
+
+Q142: [G12 STEM #142] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A142: O(1)
+
+Q143: [G12 STEM #143] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A143: Phishing
+
+Q144: [G12 STEM #144] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A144: Actuator
+
+Q145: [G12 STEM #145] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A145: Supervised Learning
+
+Q146: [G12 STEM #146] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A146: List
+
+Q147: [G12 STEM #147] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A147: O(1)
+
+Q148: [G12 STEM #148] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A148: Phishing
+
+Q149: [G12 STEM #149] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A149: Actuator
+
+Q150: [G12 STEM #150] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A150: Supervised Learning
+
+Q151: [G12 STEM #151] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A151: List
+
+Q152: [G12 STEM #152] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A152: O(1)
+
+Q153: [G12 STEM #153] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A153: Phishing
+
+Q154: [G12 STEM #154] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A154: Actuator
+
+Q155: [G12 STEM #155] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A155: Supervised Learning
+
+Q156: [G12 STEM #156] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A156: List
+
+Q157: [G12 STEM #157] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A157: O(1)
+
+Q158: [G12 STEM #158] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A158: Phishing
+
+Q159: [G12 STEM #159] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A159: Actuator
+
+Q160: [G12 STEM #160] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A160: Supervised Learning
+
+Q161: [G12 STEM #161] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A161: List
+
+Q162: [G12 STEM #162] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A162: O(1)
+
+Q163: [G12 STEM #163] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A163: Phishing
+
+Q164: [G12 STEM #164] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A164: Actuator
+
+Q165: [G12 STEM #165] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A165: Supervised Learning
+
+Q166: [G12 STEM #166] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A166: List
+
+Q167: [G12 STEM #167] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A167: O(1)
+
+Q168: [G12 STEM #168] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A168: Phishing
+
+Q169: [G12 STEM #169] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A169: Actuator
+
+Q170: [G12 STEM #170] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A170: Supervised Learning
+
+Q171: [G12 STEM #171] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A171: List
+
+Q172: [G12 STEM #172] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A172: O(1)
+
+Q173: [G12 STEM #173] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A173: Phishing
+
+Q174: [G12 STEM #174] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A174: Actuator
+
+Q175: [G12 STEM #175] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A175: Supervised Learning
+
+Q176: [G12 STEM #176] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A176: List
+
+Q177: [G12 STEM #177] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A177: O(1)
+
+Q178: [G12 STEM #178] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A178: Phishing
+
+Q179: [G12 STEM #179] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A179: Actuator
+
+Q180: [G12 STEM #180] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A180: Supervised Learning
+
+Q181: [G12 STEM #181] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A181: List
+
+Q182: [G12 STEM #182] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A182: O(1)
+
+Q183: [G12 STEM #183] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A183: Phishing
+
+Q184: [G12 STEM #184] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A184: Actuator
+
+Q185: [G12 STEM #185] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A185: Supervised Learning
+
+Q186: [G12 STEM #186] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A186: List
+
+Q187: [G12 STEM #187] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A187: O(1)
+
+Q188: [G12 STEM #188] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A188: Phishing
+
+Q189: [G12 STEM #189] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A189: Actuator
+
+Q190: [G12 STEM #190] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A190: Supervised Learning
+
+Q191: [G12 STEM #191] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A191: List
+
+Q192: [G12 STEM #192] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A192: O(1)
+
+Q193: [G12 STEM #193] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A193: Phishing
+
+Q194: [G12 STEM #194] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A194: Actuator
+
+Q195: [G12 STEM #195] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A195: Supervised Learning
+
+Q196: [G12 STEM #196] In Python programming, what data structure stores an ordered sequence of elements enclosed in square brackets `[]`?
+A196: List
+
+Q197: [G12 STEM #197] In computer science, what algorithmic time complexity represents constant execution time regardless of input size?
+A197: O(1)
+
+Q198: [G12 STEM #198] What type of cyber attack tricks individuals into revealing sensitive credentials by imitating trusted entities in emails?
+A198: Phishing
+
+Q199: [G12 STEM #199] What component in robotics converts electrical signals into physical mechanical motion (e.g., turning a motor shaft)?
+A199: Actuator
+
+Q200: [G12 STEM #200] What machine learning paradigm trains models using labeled input-output pairs to predict outcomes on unseen data?
+A200: Supervised Learning
+

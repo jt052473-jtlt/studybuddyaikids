@@ -1,0 +1,28 @@
+{
+  "lang": "ar",
+  "name": "العربية",
+  "dir": "rtl",
+  "translations": {
+    "appTitle": "ستادي بدي الذكاء الاصطناعي للأطفال",
+    "tagline": "رفيقك الصوتي للتعلم",
+    "selectGrade": "اختر المرحلة الدراسية",
+    "selectSubject": "اختر المادة",
+    "selectPlushie": "اختر رفيقك اللطيف",
+    "listening": "جاري الاستماع... تحدث الآن!",
+    "speaking": "الرفيق يتحدث...",
+    "paused": "الصوت متوقف مؤقتاً",
+    "micOff": "الميكروفون مغلق",
+    "submitAnswer": "إرسال الإجابة",
+    "askHint": "طلب تلميح 💡",
+    "nextQuestion": "السؤال التالي ➡️",
+    "makeMeLaugh": "أخبرني بنكتة 😄",
+    "streak": "أيام التتابع",
+    "stars": "النجوم المجمعة",
+    "openMysteryBox": "افتح الصندوق الغامض! 🎁",
+    "congratulations": "عمل ممتاز! 🎉",
+    "correct": "إجابة صحيحة!",
+    "tryAgain": "محاولة جيدة! حاول مرة أخرى!",
+    "unlockedSticker": "لقد فتحت ملصقاً جديداً!",
+    "close": "إغلاق"
+  }
+}

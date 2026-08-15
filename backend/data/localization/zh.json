@@ -1,0 +1,28 @@
+{
+  "lang": "zh",
+  "name": "中文",
+  "dir": "ltr",
+  "translations": {
+    "appTitle": "StudyBuddy AI 儿童版",
+    "tagline": "你的语音学习伙伴",
+    "selectGrade": "选择年级",
+    "selectSubject": "选择学科",
+    "selectPlushie": "选择你的玩偶伙伴",
+    "listening": "正在倾听... 请说话！",
+    "speaking": "伙伴正在说话...",
+    "paused": "语音已暂停",
+    "micOff": "麦克风已关闭",
+    "submitAnswer": "提交答案",
+    "askHint": "获取提示 💡",
+    "nextQuestion": "下一题 ➡️",
+    "makeMeLaugh": "讲个笑话 😄",
+    "streak": "连胜天数",
+    "stars": "获得星星",
+    "openMysteryBox": "开启盲盒！ 🎁",
+    "congratulations": "太棒了！ 🎉",
+    "correct": "回答正确！",
+    "tryAgain": "加油！再试一次吧！",
+    "unlockedSticker": "你解锁了新贴纸！",
+    "close": "关闭"
+  }
+}

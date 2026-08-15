@@ -1,0 +1,24 @@
+[
+  {
+    "id": "elem_k5_sci_01",
+    "grade_band": "k-2",
+    "subject": "science",
+    "question": "What process helps plants turn sunlight into food?",
+    "options": ["Respiration", "Photosynthesis", "Evaporation", "Digestion"],
+    "answer": "Photosynthesis",
+    "hint": "It starts with 'Photo', which means light!",
+    "voice_prompt": "What do plants use sunlight for to make their food?",
+    "explanation": "Photosynthesis is how green plants convert sunlight into sugars."
+  },
+  {
+    "id": "elem_k5_sci_02",
+    "grade_band": "3-5",
+    "subject": "science",
+    "question": "Which planet in our solar system is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "hint": "It has iron-rich dust on its surface that looks red!",
+    "voice_prompt": "Which planet is famous for its red dusty surface?",
+    "explanation": "Mars appears red due to iron oxide on its surface."
+  }
+]

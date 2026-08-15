@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-grade5-001",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-002",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-003",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q3] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-004",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q4] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-005",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q5] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-006",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q6] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-007",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q7] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-008",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q8] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-009",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q9] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-010",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q10] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-011",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q11] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-012",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q12] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-013",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q13] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-014",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q14] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-015",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q15] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-016",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q16] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-017",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q17] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-018",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q18] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-019",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q19] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-020",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q20] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-021",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q21] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-022",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q22] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-023",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q23] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-024",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q24] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-025",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q25] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-026",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q26] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-027",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q27] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-028",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q28] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-029",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q29] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-030",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q30] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-031",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q31] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-032",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q32] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-033",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q33] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-034",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q34] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-035",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q35] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-036",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q36] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-037",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q37] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-038",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q38] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-039",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q39] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-040",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q40] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-041",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q41] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-042",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q42] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-043",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q43] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-044",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q44] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-045",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q45] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-046",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q46] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-047",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q47] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-048",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q48] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-049",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q49] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-050",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q50] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-051",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q51] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-052",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q52] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-053",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q53] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-054",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q54] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-055",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q55] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-056",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q56] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-057",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q57] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-058",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q58] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-059",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q59] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-060",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q60] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-061",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q61] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-062",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q62] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-063",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q63] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-064",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q64] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-065",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q65] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-066",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q66] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-067",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q67] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-068",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q68] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-069",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q69] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-070",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q70] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-071",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q71] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-072",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q72] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-073",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q73] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-074",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q74] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-075",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q75] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-076",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q76] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-077",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q77] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-078",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q78] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-079",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q79] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-080",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q80] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-081",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q81] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-082",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q82] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-083",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q83] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-084",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q84] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-085",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q85] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-086",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q86] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-087",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q87] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-088",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q88] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-089",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q89] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-090",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q90] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-091",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q91] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-092",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q92] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-093",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q93] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-094",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q94] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-095",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q95] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-096",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q96] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-097",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q97] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-098",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q98] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-099",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q99] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-100",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q100] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-101",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q101] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-102",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q102] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-103",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q103] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-104",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q104] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-105",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q105] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-106",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q106] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-107",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q107] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-108",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q108] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-109",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q109] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-110",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q110] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-111",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q111] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-112",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q112] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-113",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q113] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-114",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q114] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-115",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q115] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-116",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q116] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-117",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q117] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-118",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q118] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-119",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q119] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-120",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q120] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-121",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q121] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-122",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q122] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-123",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q123] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-124",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q124] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-125",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q125] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-126",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q126] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-127",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q127] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-128",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q128] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-129",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q129] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-130",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q130] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-131",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q131] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-132",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q132] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-133",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q133] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-134",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q134] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-135",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q135] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-136",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q136] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-137",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q137] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-138",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q138] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-139",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q139] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-140",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q140] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-141",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q141] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-142",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q142] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-143",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q143] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-144",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q144] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-145",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q145] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-146",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q146] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-147",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q147] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-148",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q148] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-149",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q149] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-150",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q150] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-151",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q151] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-152",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q152] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-153",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q153] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-154",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q154] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-155",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q155] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-156",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q156] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-157",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q157] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-158",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q158] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-159",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q159] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-160",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q160] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-161",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q161] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-162",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q162] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-163",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q163] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-164",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q164] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-165",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q165] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-166",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q166] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-167",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q167] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-168",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q168] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-169",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q169] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-170",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q170] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-171",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q171] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-172",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q172] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-173",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q173] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-174",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q174] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-175",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q175] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-176",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q176] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-177",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q177] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-178",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q178] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-179",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q179] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-180",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q180] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-181",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q181] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-182",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q182] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-183",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q183] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-184",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q184] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-185",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q185] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-186",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q186] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-187",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q187] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-188",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q188] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-189",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q189] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-190",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q190] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-191",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.2",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q191] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-192",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.3",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q192] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-193",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.4",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q193] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-194",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.5",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q194] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-195",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.6",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q195] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-196",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.7",
+    "difficulty": 0.4,
+    "text": "[Grade 5 GMAS Q196] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-197",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.8",
+    "difficulty": 0.5,
+    "text": "[Grade 5 GMAS Q197] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-198",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.9",
+    "difficulty": 0.6,
+    "text": "[Grade 5 GMAS Q198] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  },
+  {
+    "id": "gmas-grade5-199",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.10",
+    "difficulty": 0.7,
+    "text": "[Grade 5 GMAS Q199] (Math - Decimals) What is 3.45 + 2.18?",
+    "choices": [
+      "5.63",
+      "5.53",
+      "5.73",
+      "5.68"
+    ],
+    "answer": "5.63",
+    "hint": "Think about decimals basics.",
+    "explanation": "Line up decimals: 3.45 + 2.18 = 5.63."
+  },
+  {
+    "id": "gmas-grade5-200",
+    "subject": "gmas",
+    "grade": "grade5",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE5.1",
+    "difficulty": 0.3,
+    "text": "[Grade 5 GMAS Q200] (Science - Ecosystems) What role do decomposers play in an ecosystem?",
+    "choices": [
+      "Break down dead matter",
+      "Make their own food",
+      "Hunt herbivores",
+      "Evaporate water"
+    ],
+    "answer": "Break down dead matter",
+    "hint": "Think about ecosystems basics.",
+    "explanation": "Decomposers recycle nutrients into soil."
+  }
+]

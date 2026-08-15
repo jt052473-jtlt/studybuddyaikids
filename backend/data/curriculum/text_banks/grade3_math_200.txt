@@ -1,0 +1,600 @@
+Q1: What is 2 × 3?
+A1: 6
+
+Q2: What is 3 × 4?
+A2: 12
+
+Q3: What is 4 × 5?
+A3: 20
+
+Q4: What is 5 × 6?
+A4: 30
+
+Q5: What is 6 × 7?
+A5: 42
+
+Q6: What is 7 × 8?
+A6: 56
+
+Q7: What is 8 × 9?
+A7: 72
+
+Q8: What is 9 × 10?
+A8: 90
+
+Q9: What is 10 × 2?
+A9: 20
+
+Q10: What is 1 × 3?
+A10: 3
+
+Q11: What is 2 × 4?
+A11: 8
+
+Q12: What is 3 × 5?
+A12: 15
+
+Q13: What is 4 × 6?
+A13: 24
+
+Q14: What is 5 × 7?
+A14: 35
+
+Q15: What is 6 × 8?
+A15: 48
+
+Q16: What is 7 × 9?
+A16: 63
+
+Q17: What is 8 × 10?
+A17: 80
+
+Q18: What is 9 × 2?
+A18: 18
+
+Q19: What is 10 × 3?
+A19: 30
+
+Q20: What is 1 × 4?
+A20: 4
+
+Q21: What is 2 × 5?
+A21: 10
+
+Q22: What is 3 × 6?
+A22: 18
+
+Q23: What is 4 × 7?
+A23: 28
+
+Q24: What is 5 × 8?
+A24: 40
+
+Q25: What is 6 × 9?
+A25: 54
+
+Q26: What is 7 × 10?
+A26: 70
+
+Q27: What is 8 × 2?
+A27: 16
+
+Q28: What is 9 × 3?
+A28: 27
+
+Q29: What is 10 × 4?
+A29: 40
+
+Q30: What is 1 × 5?
+A30: 5
+
+Q31: What is 2 × 6?
+A31: 12
+
+Q32: What is 3 × 7?
+A32: 21
+
+Q33: What is 4 × 8?
+A33: 32
+
+Q34: What is 5 × 9?
+A34: 45
+
+Q35: What is 6 × 10?
+A35: 60
+
+Q36: What is 7 × 2?
+A36: 14
+
+Q37: What is 8 × 3?
+A37: 24
+
+Q38: What is 9 × 4?
+A38: 36
+
+Q39: What is 10 × 5?
+A39: 50
+
+Q40: What is 1 × 6?
+A40: 6
+
+Q41: What fraction of a shape is shaded if 7 out of 8 equal parts are colored?
+A41: 7/8
+
+Q42: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A42: 1/3
+
+Q43: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A43: 2/4
+
+Q44: What fraction of a shape is shaded if 1 out of 5 equal parts are colored?
+A44: 1/5
+
+Q45: What fraction of a shape is shaded if 1 out of 6 equal parts are colored?
+A45: 1/6
+
+Q46: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A46: 5/7
+
+Q47: What fraction of a shape is shaded if 6 out of 8 equal parts are colored?
+A47: 6/8
+
+Q48: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A48: 1/3
+
+Q49: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A49: 2/4
+
+Q50: What fraction of a shape is shaded if 3 out of 5 equal parts are colored?
+A50: 3/5
+
+Q51: What fraction of a shape is shaded if 2 out of 6 equal parts are colored?
+A51: 2/6
+
+Q52: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A52: 5/7
+
+Q53: What fraction of a shape is shaded if 5 out of 8 equal parts are colored?
+A53: 5/8
+
+Q54: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A54: 1/3
+
+Q55: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A55: 2/4
+
+Q56: What fraction of a shape is shaded if 1 out of 5 equal parts are colored?
+A56: 1/5
+
+Q57: What fraction of a shape is shaded if 3 out of 6 equal parts are colored?
+A57: 3/6
+
+Q58: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A58: 5/7
+
+Q59: What fraction of a shape is shaded if 4 out of 8 equal parts are colored?
+A59: 4/8
+
+Q60: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A60: 1/3
+
+Q61: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A61: 2/4
+
+Q62: What fraction of a shape is shaded if 3 out of 5 equal parts are colored?
+A62: 3/5
+
+Q63: What fraction of a shape is shaded if 4 out of 6 equal parts are colored?
+A63: 4/6
+
+Q64: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A64: 5/7
+
+Q65: What fraction of a shape is shaded if 3 out of 8 equal parts are colored?
+A65: 3/8
+
+Q66: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A66: 1/3
+
+Q67: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A67: 2/4
+
+Q68: What fraction of a shape is shaded if 1 out of 5 equal parts are colored?
+A68: 1/5
+
+Q69: What fraction of a shape is shaded if 5 out of 6 equal parts are colored?
+A69: 5/6
+
+Q70: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A70: 5/7
+
+Q71: What fraction of a shape is shaded if 2 out of 8 equal parts are colored?
+A71: 2/8
+
+Q72: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A72: 1/3
+
+Q73: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A73: 2/4
+
+Q74: What fraction of a shape is shaded if 3 out of 5 equal parts are colored?
+A74: 3/5
+
+Q75: What fraction of a shape is shaded if 1 out of 6 equal parts are colored?
+A75: 1/6
+
+Q76: What fraction of a shape is shaded if 5 out of 7 equal parts are colored?
+A76: 5/7
+
+Q77: What fraction of a shape is shaded if 1 out of 8 equal parts are colored?
+A77: 1/8
+
+Q78: What fraction of a shape is shaded if 1 out of 3 equal parts are colored?
+A78: 1/3
+
+Q79: What fraction of a shape is shaded if 2 out of 4 equal parts are colored?
+A79: 2/4
+
+Q80: What fraction of a shape is shaded if 1 out of 5 equal parts are colored?
+A80: 1/5
+
+Q81: A rectangle has a length of 4 ft and width of 6 ft. What is its area?
+A81: 24 sq ft
+
+Q82: A rectangle has a length of 5 ft and width of 7 ft. What is its area?
+A82: 35 sq ft
+
+Q83: A rectangle has a length of 6 ft and width of 8 ft. What is its area?
+A83: 48 sq ft
+
+Q84: A rectangle has a length of 7 ft and width of 2 ft. What is its area?
+A84: 14 sq ft
+
+Q85: A rectangle has a length of 8 ft and width of 3 ft. What is its area?
+A85: 24 sq ft
+
+Q86: A rectangle has a length of 9 ft and width of 4 ft. What is its area?
+A86: 36 sq ft
+
+Q87: A rectangle has a length of 10 ft and width of 5 ft. What is its area?
+A87: 50 sq ft
+
+Q88: A rectangle has a length of 11 ft and width of 6 ft. What is its area?
+A88: 66 sq ft
+
+Q89: A rectangle has a length of 12 ft and width of 7 ft. What is its area?
+A89: 84 sq ft
+
+Q90: A rectangle has a length of 3 ft and width of 8 ft. What is its area?
+A90: 24 sq ft
+
+Q91: A rectangle has a length of 4 ft and width of 2 ft. What is its area?
+A91: 8 sq ft
+
+Q92: A rectangle has a length of 5 ft and width of 3 ft. What is its area?
+A92: 15 sq ft
+
+Q93: A rectangle has a length of 6 ft and width of 4 ft. What is its area?
+A93: 24 sq ft
+
+Q94: A rectangle has a length of 7 ft and width of 5 ft. What is its area?
+A94: 35 sq ft
+
+Q95: A rectangle has a length of 8 ft and width of 6 ft. What is its area?
+A95: 48 sq ft
+
+Q96: A rectangle has a length of 9 ft and width of 7 ft. What is its area?
+A96: 63 sq ft
+
+Q97: A rectangle has a length of 10 ft and width of 8 ft. What is its area?
+A97: 80 sq ft
+
+Q98: A rectangle has a length of 11 ft and width of 2 ft. What is its area?
+A98: 22 sq ft
+
+Q99: A rectangle has a length of 12 ft and width of 3 ft. What is its area?
+A99: 36 sq ft
+
+Q100: A rectangle has a length of 3 ft and width of 4 ft. What is its area?
+A100: 12 sq ft
+
+Q101: A rectangle has a length of 4 ft and width of 5 ft. What is its area?
+A101: 20 sq ft
+
+Q102: A rectangle has a length of 5 ft and width of 6 ft. What is its area?
+A102: 30 sq ft
+
+Q103: A rectangle has a length of 6 ft and width of 7 ft. What is its area?
+A103: 42 sq ft
+
+Q104: A rectangle has a length of 7 ft and width of 8 ft. What is its area?
+A104: 56 sq ft
+
+Q105: A rectangle has a length of 8 ft and width of 2 ft. What is its area?
+A105: 16 sq ft
+
+Q106: A rectangle has a length of 9 ft and width of 3 ft. What is its area?
+A106: 27 sq ft
+
+Q107: A rectangle has a length of 10 ft and width of 4 ft. What is its area?
+A107: 40 sq ft
+
+Q108: A rectangle has a length of 11 ft and width of 5 ft. What is its area?
+A108: 55 sq ft
+
+Q109: A rectangle has a length of 12 ft and width of 6 ft. What is its area?
+A109: 72 sq ft
+
+Q110: A rectangle has a length of 3 ft and width of 7 ft. What is its area?
+A110: 21 sq ft
+
+Q111: A rectangle has a length of 4 ft and width of 8 ft. What is its area?
+A111: 32 sq ft
+
+Q112: A rectangle has a length of 5 ft and width of 2 ft. What is its area?
+A112: 10 sq ft
+
+Q113: A rectangle has a length of 6 ft and width of 3 ft. What is its area?
+A113: 18 sq ft
+
+Q114: A rectangle has a length of 7 ft and width of 4 ft. What is its area?
+A114: 28 sq ft
+
+Q115: A rectangle has a length of 8 ft and width of 5 ft. What is its area?
+A115: 40 sq ft
+
+Q116: A rectangle has a length of 9 ft and width of 6 ft. What is its area?
+A116: 54 sq ft
+
+Q117: A rectangle has a length of 10 ft and width of 7 ft. What is its area?
+A117: 70 sq ft
+
+Q118: A rectangle has a length of 11 ft and width of 8 ft. What is its area?
+A118: 88 sq ft
+
+Q119: A rectangle has a length of 12 ft and width of 2 ft. What is its area?
+A119: 24 sq ft
+
+Q120: A rectangle has a length of 3 ft and width of 3 ft. What is its area?
+A120: 9 sq ft
+
+Q121: Round 873 to the nearest hundred.
+A121: 900
+
+Q122: Round 886 to the nearest hundred.
+A122: 900
+
+Q123: Round 899 to the nearest hundred.
+A123: 900
+
+Q124: Round 112 to the nearest hundred.
+A124: 100
+
+Q125: Round 125 to the nearest hundred.
+A125: 100
+
+Q126: Round 138 to the nearest hundred.
+A126: 100
+
+Q127: Round 151 to the nearest hundred.
+A127: 200
+
+Q128: Round 164 to the nearest hundred.
+A128: 200
+
+Q129: Round 177 to the nearest hundred.
+A129: 200
+
+Q130: Round 190 to the nearest hundred.
+A130: 200
+
+Q131: Round 203 to the nearest hundred.
+A131: 200
+
+Q132: Round 216 to the nearest hundred.
+A132: 200
+
+Q133: Round 229 to the nearest hundred.
+A133: 200
+
+Q134: Round 242 to the nearest hundred.
+A134: 200
+
+Q135: Round 255 to the nearest hundred.
+A135: 300
+
+Q136: Round 268 to the nearest hundred.
+A136: 300
+
+Q137: Round 281 to the nearest hundred.
+A137: 300
+
+Q138: Round 294 to the nearest hundred.
+A138: 300
+
+Q139: Round 307 to the nearest hundred.
+A139: 300
+
+Q140: Round 320 to the nearest hundred.
+A140: 300
+
+Q141: Round 333 to the nearest hundred.
+A141: 300
+
+Q142: Round 346 to the nearest hundred.
+A142: 300
+
+Q143: Round 359 to the nearest hundred.
+A143: 400
+
+Q144: Round 372 to the nearest hundred.
+A144: 400
+
+Q145: Round 385 to the nearest hundred.
+A145: 400
+
+Q146: Round 398 to the nearest hundred.
+A146: 400
+
+Q147: Round 411 to the nearest hundred.
+A147: 400
+
+Q148: Round 424 to the nearest hundred.
+A148: 400
+
+Q149: Round 437 to the nearest hundred.
+A149: 400
+
+Q150: Round 450 to the nearest hundred.
+A150: 400
+
+Q151: Round 463 to the nearest hundred.
+A151: 500
+
+Q152: Round 476 to the nearest hundred.
+A152: 500
+
+Q153: Round 489 to the nearest hundred.
+A153: 500
+
+Q154: Round 502 to the nearest hundred.
+A154: 500
+
+Q155: Round 515 to the nearest hundred.
+A155: 500
+
+Q156: Round 528 to the nearest hundred.
+A156: 500
+
+Q157: Round 541 to the nearest hundred.
+A157: 500
+
+Q158: Round 554 to the nearest hundred.
+A158: 600
+
+Q159: Round 567 to the nearest hundred.
+A159: 600
+
+Q160: Round 580 to the nearest hundred.
+A160: 600
+
+Q161: A teacher has 9 bags with 4 pencils in each bag. How many pencils are there in total?
+A161: 36 pencils
+
+Q162: A teacher has 4 bags with 5 pencils in each bag. How many pencils are there in total?
+A162: 20 pencils
+
+Q163: A teacher has 5 bags with 6 pencils in each bag. How many pencils are there in total?
+A163: 30 pencils
+
+Q164: A teacher has 6 bags with 7 pencils in each bag. How many pencils are there in total?
+A164: 42 pencils
+
+Q165: A teacher has 7 bags with 3 pencils in each bag. How many pencils are there in total?
+A165: 21 pencils
+
+Q166: A teacher has 8 bags with 4 pencils in each bag. How many pencils are there in total?
+A166: 32 pencils
+
+Q167: A teacher has 9 bags with 5 pencils in each bag. How many pencils are there in total?
+A167: 45 pencils
+
+Q168: A teacher has 4 bags with 6 pencils in each bag. How many pencils are there in total?
+A168: 24 pencils
+
+Q169: A teacher has 5 bags with 7 pencils in each bag. How many pencils are there in total?
+A169: 35 pencils
+
+Q170: A teacher has 6 bags with 3 pencils in each bag. How many pencils are there in total?
+A170: 18 pencils
+
+Q171: A teacher has 7 bags with 4 pencils in each bag. How many pencils are there in total?
+A171: 28 pencils
+
+Q172: A teacher has 8 bags with 5 pencils in each bag. How many pencils are there in total?
+A172: 40 pencils
+
+Q173: A teacher has 9 bags with 6 pencils in each bag. How many pencils are there in total?
+A173: 54 pencils
+
+Q174: A teacher has 4 bags with 7 pencils in each bag. How many pencils are there in total?
+A174: 28 pencils
+
+Q175: A teacher has 5 bags with 3 pencils in each bag. How many pencils are there in total?
+A175: 15 pencils
+
+Q176: A teacher has 6 bags with 4 pencils in each bag. How many pencils are there in total?
+A176: 24 pencils
+
+Q177: A teacher has 7 bags with 5 pencils in each bag. How many pencils are there in total?
+A177: 35 pencils
+
+Q178: A teacher has 8 bags with 6 pencils in each bag. How many pencils are there in total?
+A178: 48 pencils
+
+Q179: A teacher has 9 bags with 7 pencils in each bag. How many pencils are there in total?
+A179: 63 pencils
+
+Q180: A teacher has 4 bags with 3 pencils in each bag. How many pencils are there in total?
+A180: 12 pencils
+
+Q181: A teacher has 5 bags with 4 pencils in each bag. How many pencils are there in total?
+A181: 20 pencils
+
+Q182: A teacher has 6 bags with 5 pencils in each bag. How many pencils are there in total?
+A182: 30 pencils
+
+Q183: A teacher has 7 bags with 6 pencils in each bag. How many pencils are there in total?
+A183: 42 pencils
+
+Q184: A teacher has 8 bags with 7 pencils in each bag. How many pencils are there in total?
+A184: 56 pencils
+
+Q185: A teacher has 9 bags with 3 pencils in each bag. How many pencils are there in total?
+A185: 27 pencils
+
+Q186: A teacher has 4 bags with 4 pencils in each bag. How many pencils are there in total?
+A186: 16 pencils
+
+Q187: A teacher has 5 bags with 5 pencils in each bag. How many pencils are there in total?
+A187: 25 pencils
+
+Q188: A teacher has 6 bags with 6 pencils in each bag. How many pencils are there in total?
+A188: 36 pencils
+
+Q189: A teacher has 7 bags with 7 pencils in each bag. How many pencils are there in total?
+A189: 49 pencils
+
+Q190: A teacher has 8 bags with 3 pencils in each bag. How many pencils are there in total?
+A190: 24 pencils
+
+Q191: A teacher has 9 bags with 4 pencils in each bag. How many pencils are there in total?
+A191: 36 pencils
+
+Q192: A teacher has 4 bags with 5 pencils in each bag. How many pencils are there in total?
+A192: 20 pencils
+
+Q193: A teacher has 5 bags with 6 pencils in each bag. How many pencils are there in total?
+A193: 30 pencils
+
+Q194: A teacher has 6 bags with 7 pencils in each bag. How many pencils are there in total?
+A194: 42 pencils
+
+Q195: A teacher has 7 bags with 3 pencils in each bag. How many pencils are there in total?
+A195: 21 pencils
+
+Q196: A teacher has 8 bags with 4 pencils in each bag. How many pencils are there in total?
+A196: 32 pencils
+
+Q197: A teacher has 9 bags with 5 pencils in each bag. How many pencils are there in total?
+A197: 45 pencils
+
+Q198: A teacher has 4 bags with 6 pencils in each bag. How many pencils are there in total?
+A198: 24 pencils
+
+Q199: A teacher has 5 bags with 7 pencils in each bag. How many pencils are there in total?
+A199: 35 pencils
+
+Q200: A teacher has 6 bags with 3 pencils in each bag. How many pencils are there in total?
+A200: 18 pencils
+

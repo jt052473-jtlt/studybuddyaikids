@@ -1,0 +1,600 @@
+Q1: What is the digit in the ten-thousands place in 4,582,193?
+A1: 8
+
+Q2: What is the value of the digit 7 in 7,415,200?
+A2: 7,000,000
+
+Q3: Write four million, two hundred thousand, six hundred in standard form.
+A3: 4,200,600
+
+Q4: Round 3,849,215 to the nearest hundred thousand.
+A4: 3,800,000
+
+Q5: Which is greater: 5,612,400 or 5,621,400?
+A5: 5,621,400
+
+Q6: What is 10 times the value of 5,000?
+A6: 50,000
+
+Q7: What is 1/10 of 40,000?
+A7: 4,000
+
+Q8: Round 6,499,999 to the nearest million.
+A8: 6,000,000
+
+Q9: In 8,842,100, how many times greater is the first 8 than the second 8?
+A9: 10 times greater
+
+Q10: Write 2,504,080 in expanded form.
+A10: (2 × 1,000,000) + (5 × 100,000) + (4 × 1,000) + (8 × 10)
+
+Q11: What is the smallest 7-digit number you can make using the digits 3, 0, 9, 1, 5, 8, 2?
+A11: 1,023,589
+
+Q12: What is the place value of the 9 in 9,140,523?
+A12: Millions
+
+Q13: Round 7,352,810 to the nearest ten thousand.
+A13: 7,350,000
+
+Q14: Which number is equal to 300,000 + 4,000 + 50 + 2?
+A14: 304,052
+
+Q15: What is 1,000,000 minus 1?
+A15: 999,999
+
+Q16: In the number 6,754,321, which digit is in the thousands place?
+A16: 4
+
+Q17: Round 1,234,567 to the nearest thousand.
+A17: 1,235,000
+
+Q18: Compare using < or >: 8,901,234 ___ 8,910,234
+A18: <
+
+Q19: What is 100 times 6,500?
+A19: 650,000
+
+Q20: What is 1/100 of 700,000?
+A20: 7,000
+
+Q21: Write 9,000,000 + 300,000 + 7,000 + 400 in standard form.
+A21: 9,307,400
+
+Q22: What is the largest 6-digit number?
+A22: 999,999
+
+Q23: Round 5,555,555 to the nearest million.
+A23: 6,000,000
+
+Q24: Which place value is 100 times smaller than the millions place?
+A24: Ten-thousands place
+
+Q25: How many hundred thousands are in 2,000,000?
+A25: 20
+
+Q26: What is 425 × 14?
+A26: 5,950
+
+Q27: What is 612 × 23?
+A27: 14,076
+
+Q28: Solve: 1,440 ÷ 12
+A28: 120
+
+Q29: Solve: 2,550 ÷ 25
+A29: 102
+
+Q30: What is 308 × 45?
+A30: 13,860
+
+Q31: Solve: 4,800 ÷ 60
+A31: 80
+
+Q32: What is 750 × 20?
+A32: 15,000
+
+Q33: Solve: 3,750 ÷ 15
+A33: 250
+
+Q34: What is 516 × 32?
+A34: 16,512
+
+Q35: Solve: 7,290 ÷ 90
+A35: 81
+
+Q36: A bakery bakes 125 boxes of cookies per day with 24 cookies in each box. How many cookies are baked?
+A36: 3,000 cookies
+
+Q37: Solve: 9,600 ÷ 32
+A37: 300
+
+Q38: What is 840 × 15?
+A38: 12,600
+
+Q39: Solve: 5,400 ÷ 45
+A39: 120
+
+Q40: What is 999 × 11?
+A40: 10,989
+
+Q41: Solve: 1,875 ÷ 25
+A41: 75
+
+Q42: What is 240 × 35?
+A42: 8,400
+
+Q43: Solve: 6,300 ÷ 70
+A43: 90
+
+Q44: A school has 480 students split equally into 16 classrooms. How many students are in each classroom?
+A44: 30 students
+
+Q45: What is 650 × 12?
+A45: 7,800
+
+Q46: Solve: 8,100 ÷ 90
+A46: 90
+
+Q47: What is 342 × 28?
+A47: 9,576
+
+Q48: Solve: 4,200 ÷ 14
+A48: 300
+
+Q49: What is 180 × 50?
+A49: 9,000
+
+Q50: Solve: 5,600 ÷ 80
+A50: 70
+
+Q51: What is 1/4 + 2/5?
+A51: 9/20
+
+Q52: What is 5/6 - 1/3?
+A52: 1/2
+
+Q53: What is 2/3 × 3/4?
+A53: 1/2
+
+Q54: What is 3/5 + 1/2?
+A54: 1 1/10 (or 11/10)
+
+Q55: What is 7/8 - 1/4?
+A55: 5/8
+
+Q56: What is 4/5 × 2/3?
+A56: 8/15
+
+Q57: What is 3 1/2 + 2 1/4?
+A57: 5 3/4
+
+Q58: What is 4 2/3 - 1 1/6?
+A58: 3 1/2
+
+Q59: What is 3/8 of 24?
+A59: 9
+
+Q60: What is 5/6 × 12?
+A60: 10
+
+Q61: What is 1/2 + 1/3 + 1/6?
+A61: 1
+
+Q62: What is 9/10 - 2/5?
+A62: 1/2
+
+Q63: What is 3/4 × 4/5?
+A63: 3/5
+
+Q64: What is 2 1/3 + 1 1/2?
+A64: 3 5/6
+
+Q65: What is 5 - 2 3/4?
+A65: 2 1/4
+
+Q66: What is 1/3 ÷ 4?
+A66: 1/12
+
+Q67: What is 5 ÷ 1/2?
+A67: 10
+
+Q68: What is 2/5 of 45?
+A68: 18
+
+Q69: What is 3 3/4 - 1 1/2?
+A69: 2 1/4
+
+Q70: What is 7/12 + 1/4?
+A70: 5/6
+
+Q71: What is 4/7 × 14?
+A71: 8
+
+Q72: What is 1/5 ÷ 3?
+A72: 1/15
+
+Q73: What is 6 ÷ 1/3?
+A73: 18
+
+Q74: What is 5/8 + 3/4?
+A74: 1 3/8 (or 11/8)
+
+Q75: What is 3/10 × 5/6?
+A75: 1/4
+
+Q76: What is 3.45 + 2.8?
+A76: 6.25
+
+Q77: What is 8.75 - 3.4?
+A77: 5.35
+
+Q78: What is 0.6 × 0.4?
+A78: 0.24
+
+Q79: What is 4.2 × 100?
+A79: 420
+
+Q80: What is 15.6 ÷ 3?
+A80: 5.2
+
+Q81: What is the place value of the 7 in 12.375?
+A81: Hundredths
+
+Q82: Round 4.862 to the nearest tenth.
+A82: 4.9
+
+Q83: Round 9.148 to the nearest hundredth.
+A83: 9.15
+
+Q84: Which is greater: 0.509 or 0.51?
+A84: 0.51
+
+Q85: What is 12.4 × 0.5?
+A85: 6.2
+
+Q86: What is 9.6 ÷ 0.3?
+A86: 32
+
+Q87: What is 7.05 + 14.9?
+A87: 21.95
+
+Q88: What is 20 - 6.35?
+A88: 13.65
+
+Q89: What is 0.08 × 1,000?
+A89: 80
+
+Q90: What is 45.6 ÷ 10?
+A90: 4.56
+
+Q91: Write 3/100 as a decimal.
+A91: 0.03
+
+Q92: Write 0.75 as a fraction in simplest form.
+A92: 3/4
+
+Q93: What is 1.25 + 3.8 + 0.45?
+A93: 5.5
+
+Q94: What is 10.5 - 4.82?
+A94: 5.68
+
+Q95: What is 2.5 × 1.4?
+A95: 3.5
+
+Q96: What is 8.4 ÷ 0.2?
+A96: 42
+
+Q97: What is 0.004 × 100?
+A97: 0.4
+
+Q98: What is 78.9 ÷ 100?
+A98: 0.789
+
+Q99: Compare using < or >: 3.08 ___ 3.008
+A99: >
+
+Q100: Round 0.999 to the nearest tenth.
+A100: 1.0
+
+Q101: A box has a length of 5 cm, width of 4 cm, and height of 3 cm. What is its volume?
+A101: 60 cm³
+
+Q102: A rectangular garden is 12 meters long and 8 meters wide. What is its area?
+A102: 96 square meters
+
+Q103: A square rug has side lengths of 7 feet. What is its perimeter?
+A103: 28 feet
+
+Q104: A cube has edge lengths of 4 inches. What is its volume?
+A104: 64 cubic inches
+
+Q105: A rectangle has a perimeter of 30 cm. If the length is 10 cm, what is the width?
+A105: 5 cm
+
+Q106: Find the volume of a prism with a base area of 25 sq cm and a height of 6 cm.
+A106: 150 cm³
+
+Q107: A playground is 20 meters long and 15 meters wide. What is its perimeter?
+A107: 70 meters
+
+Q108: What is the area of a square with a side length of 9 cm?
+A108: 81 sq cm
+
+Q109: A rectangular prism has a length of 10 m, width of 2 m, and height of 5 m. What is its volume?
+A109: 100 m³
+
+Q110: A picture frame measures 8 inches by 10 inches. What is its perimeter?
+A110: 36 inches
+
+Q111: A storage unit is 6 ft long, 5 ft wide, and 8 ft tall. What is its volume?
+A111: 240 cubic feet
+
+Q112: If a rectangle has an area of 48 sq meters and a width of 6 meters, what is its length?
+A112: 8 meters
+
+Q113: What is the perimeter of a regular pentagon with sides of 6 cm?
+A113: 30 cm
+
+Q114: A box is 8 cm long, 3 cm wide, and 4 cm high. What is its volume?
+A114: 96 cm³
+
+Q115: A soccer field is 100 yards long and 60 yards wide. What is its area?
+A115: 6,000 square yards
+
+Q116: A cube has a volume of 27 cm³. What is the length of one side?
+A116: 3 cm
+
+Q117: What is the perimeter of a triangle with sides of 5 cm, 12 cm, and 13 cm?
+A117: 30 cm
+
+Q118: A sandbox has a length of 4 ft, width of 3 ft, and height of 1 ft. What is its volume?
+A118: 12 cubic feet
+
+Q119: A floor measures 14 feet by 10 feet. What is its area?
+A119: 140 square feet
+
+Q120: What is the perimeter of a square with an area of 36 sq inches?
+A120: 24 inches
+
+Q121: A tissue box has a base area of 40 sq cm and a height of 10 cm. What is its volume?
+A121: 400 cm³
+
+Q122: A rectangular swimming pool is 25 m long and 10 m wide. What is its perimeter?
+A122: 70 meters
+
+Q123: A rectangular desk top is 4 feet long and 2 feet wide. What is its area?
+A123: 8 square feet
+
+Q124: A fish tank is 12 inches long, 8 inches wide, and 10 inches tall. What is its volume?
+A124: 960 cubic inches
+
+Q125: What is the perimeter of an equilateral triangle with 9 cm side lengths?
+A125: 27 cm
+
+Q126: Evaluate: (8 + 4) × 3
+A126: 36
+
+Q127: Evaluate: 20 - 4 × 3
+A127: 8
+
+Q128: Evaluate: (15 - 5) ÷ (2 + 3)
+A128: 2
+
+Q129: Evaluate: 6 + 2 × (9 - 3)
+A129: 18
+
+Q130: Evaluate: 5² + 10
+A130: 35
+
+Q131: Evaluate: (4 + 6) × (12 - 7)
+A131: 50
+
+Q132: Evaluate: 40 ÷ (5 × 2)
+A132: 4
+
+Q133: Evaluate: 18 - (6 + 4) ÷ 2
+A133: 13
+
+Q134: Evaluate: 3 × (4 + 2) - 5
+A134: 13
+
+Q135: Evaluate: (10 + 2²) × 3
+A135: 42
+
+Q136: Evaluate: 50 - 5 × 6
+A136: 20
+
+Q137: Evaluate: 24 ÷ (8 - 2) + 7
+A137: 11
+
+Q138: Evaluate: (7 + 3) ÷ 2 × 4
+A138: 20
+
+Q139: Evaluate: 9 + 3 × 5 - 2
+A139: 22
+
+Q140: Evaluate: (16 ÷ 4) + (3 × 5)
+A140: 19
+
+Q141: Evaluate: 30 - (4² + 2)
+A141: 14
+
+Q142: Evaluate: 8 × (10 - 7) + 6
+A142: 30
+
+Q143: Evaluate: (25 - 5) ÷ 4 + 8
+A143: 13
+
+Q144: Evaluate: 2 × (3 + 5)²
+A144: 128
+
+Q145: Evaluate: 100 ÷ (20 - 15) × 2
+A145: 40
+
+Q146: Evaluate: (6 × 3) - (12 ÷ 4)
+A146: 15
+
+Q147: Evaluate: 7 + 4 × (10 - 8)
+A147: 15
+
+Q148: Evaluate: (45 ÷ 9) + (7 × 3)
+A148: 26
+
+Q149: Evaluate: 15 + 15 ÷ 3
+A149: 20
+
+Q150: Evaluate: 4 × (8 + 2) - 10
+A150: 30
+
+Q151: Maya has 3/4 cup of sugar. She uses 1/2 cup for cookies. How much sugar is left?
+A151: 1/4 cup
+
+Q152: Leo ran 2.5 miles on Monday and 3.8 miles on Tuesday. How many total miles did he run?
+A152: 6.3 miles
+
+Q153: A bakery makes 480 cupcakes and puts 12 in each box. How many boxes do they fill?
+A153: 40 boxes
+
+Q154: Ethan earns $12.50 per hour yard work. How much does he earn working 4 hours?
+A154: $50.00
+
+Q155: A ribbon is 4.5 meters long. If Sarah cuts it into 5 equal pieces, how long is each piece?
+A155: 0.9 meters
+
+Q156: Lucas had $50. He bought a book for $14.95 and a toy for $12.50. How much money does he have left?
+A156: $22.55
+
+Q157: A recipe needs 2 1/2 cups of flour. If Ben makes double the recipe, how much flour does he need?
+A157: 5 cups
+
+Q158: A truck transports 18 crates. Each crate weighs 250 pounds. What is the total weight?
+A158: 4,500 pounds
+
+Q159: Emma bought 4 notebooks for $2.25 each. How much did she spend in total?
+A159: $9.00
+
+Q160: A water bottle holds 0.75 liters. How many liters are in 8 water bottles?
+A160: 6 liters
+
+Q161: Oliver read 1/3 of a book on Saturday and 2/5 on Sunday. What fraction of the book did he read in total?
+A161: 11/15
+
+Q162: A farmer harvested 1,200 apples and packed them into boxes of 30. How many boxes were filled?
+A162: 40 boxes
+
+Q163: A car travels at 60 miles per hour. How far does it travel in 3.5 hours?
+A163: 210 miles
+
+Q164: Chloe saved $120. She spent 1/4 of her savings on a game. How much did she spend?
+A164: $30
+
+Q165: A rectangular pool is 15 meters long and 8 meters wide. What is the area of the pool surface?
+A165: 120 square meters
+
+Q166: Jackson bought a pizza cut into 8 slices. He ate 3 slices. What fraction of the pizza remains?
+A166: 5/8
+
+Q167: A movie lasts 135 minutes. How many hours and minutes long is the movie?
+A167: 2 hours and 15 minutes
+
+Q168: Mia bought 3.5 pounds of apples at $2.00 per pound. How much did she pay?
+A168: $7.00
+
+Q169: A rope is 18 feet long. If it is cut into 3/4-foot pieces, how many pieces are created?
+A169: 24 pieces
+
+Q170: Noah walked 1.2 km to school, 0.8 km to the park, and 1.5 km back home. What is his total distance?
+A170: 3.5 km
+
+Q171: A factory produces 3,600 toys in an 8-hour shift. How many toys are produced per hour?
+A171: 450 toys
+
+Q172: Lily bought 6 juice packs for $1.50 each. How much change does she get from a $10 bill?
+A172: $1.00
+
+Q173: An album has 120 trading cards. If Jack fills 3/4 of the album, how many cards does he have?
+A173: 90 cards
+
+Q174: A crate weighs 4.8 kg. What is the total weight of 10 identical crates?
+A174: 48 kg
+
+Q175: Zoe earns 5 stars per completed lesson. How many lessons must she finish to collect 125 stars?
+A175: 25 lessons
+
+Q176: On a coordinate grid, what ordered pair represents the origin?
+A176: (0, 0)
+
+Q177: If you start at (0, 0) and move 5 units right and 3 units up, what are your coordinates?
+A177: (5, 3)
+
+Q178: In the ordered pair (4, 9), which number represents the horizontal x-axis distance?
+A178: 4
+
+Q179: In the ordered pair (7, 2), which number represents the vertical y-axis distance?
+A179: 2
+
+Q180: Point A is at (3, 5). If you move 2 units right and 1 unit up, what are the new coordinates?
+A180: (5, 6)
+
+Q181: A bar graph shows 15 students like red, 22 like blue, and 18 like green. How many total students were surveyed?
+A181: 55 students
+
+Q182: On a line plot of pencil lengths, there are 4 dots above 5.5 inches. How many pencils measure 5.5 inches?
+A182: 4 pencils
+
+Q183: Point P is at (6, 8). If you move 3 units left, what are the new coordinates?
+A183: (3, 8)
+
+Q184: What is the distance between point (2, 5) and point (2, 9) on a grid?
+A184: 4 units
+
+Q185: If point K is at (0, 4), on which axis does point K lie?
+A185: Y-axis
+
+Q186: On a line plot, fractions recorded are 1/4, 1/4, 1/2, 1/2, 3/4. What is the total combined weight of these fractions?
+A186: 2 1/4
+
+Q187: Point R is at (8, 3). If you move 2 units down, what are the new coordinates?
+A187: (8, 1)
+
+Q188: What is the distance between point (1, 4) and point (7, 4) on a grid?
+A188: 6 units
+
+Q189: In a coordinate plane, if x = 0 and y = 0, what is this point called?
+A189: The origin
+
+Q190: A line graph shows temperatures: Mon 65°, Tue 70°, Wed 68°, Thu 72°. Which day was warmest?
+A190: Thursday (72°)
+
+Q191: What are the next two numbers in the pattern: 4, 8, 12, 16, __, __?
+A191: 20, 24
+
+Q192: Rule: Start at 5, add 6. What is the 5th term in the sequence?
+A192: 29
+
+Q193: What is the missing number in the pattern: 3, 9, 27, __, 243?
+A193: 81
+
+Q194: Rule A starts at 0 and adds 3. Rule B starts at 0 and adds 6. What is Rule B's 4th term?
+A194: 18
+
+Q195: What are the next two numbers in the pattern: 100, 90, 81, 73, __, __?
+A195: 66, 60
+
+Q196: Rule: Start at 2, multiply by 2. What is the 6th number in this sequence?
+A196: 64
+
+Q197: What is the missing number in the pattern: 1, 4, 9, 16, __, 36?
+A197: 25
+
+Q198: Rule A: 2, 4, 6, 8. Rule B: 6, 12, 18, 24. How many times greater is Rule B than Rule A?
+A198: 3 times greater
+
+Q199: What is the next number in the sequence: 0.2, 0.4, 0.6, 0.8, __?
+A199: 1.0
+
+Q200: What are the next two terms in the pattern: 1/2, 1, 1 1/2, 2, __, __?
+A200: 2 1/2, 3
+

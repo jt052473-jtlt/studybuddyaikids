@@ -1,0 +1,600 @@
+Q1: [G11 Science #1] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A1: Acceleration
+
+Q2: [G11 Science #2] What unit is used to measure electrical resistance in a circuit?
+A2: Ohm (Ω)
+
+Q3: [G11 Science #3] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A3: Law of Conservation of Energy
+
+Q4: [G11 Science #4] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A4: Gamma rays
+
+Q5: [G11 Science #5] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A5: Momentum
+
+Q6: [G11 Science #6] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A6: Acceleration
+
+Q7: [G11 Science #7] What unit is used to measure electrical resistance in a circuit?
+A7: Ohm (Ω)
+
+Q8: [G11 Science #8] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A8: Law of Conservation of Energy
+
+Q9: [G11 Science #9] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A9: Gamma rays
+
+Q10: [G11 Science #10] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A10: Momentum
+
+Q11: [G11 Science #11] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A11: Acceleration
+
+Q12: [G11 Science #12] What unit is used to measure electrical resistance in a circuit?
+A12: Ohm (Ω)
+
+Q13: [G11 Science #13] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A13: Law of Conservation of Energy
+
+Q14: [G11 Science #14] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A14: Gamma rays
+
+Q15: [G11 Science #15] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A15: Momentum
+
+Q16: [G11 Science #16] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A16: Acceleration
+
+Q17: [G11 Science #17] What unit is used to measure electrical resistance in a circuit?
+A17: Ohm (Ω)
+
+Q18: [G11 Science #18] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A18: Law of Conservation of Energy
+
+Q19: [G11 Science #19] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A19: Gamma rays
+
+Q20: [G11 Science #20] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A20: Momentum
+
+Q21: [G11 Science #21] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A21: Acceleration
+
+Q22: [G11 Science #22] What unit is used to measure electrical resistance in a circuit?
+A22: Ohm (Ω)
+
+Q23: [G11 Science #23] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A23: Law of Conservation of Energy
+
+Q24: [G11 Science #24] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A24: Gamma rays
+
+Q25: [G11 Science #25] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A25: Momentum
+
+Q26: [G11 Science #26] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A26: Acceleration
+
+Q27: [G11 Science #27] What unit is used to measure electrical resistance in a circuit?
+A27: Ohm (Ω)
+
+Q28: [G11 Science #28] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A28: Law of Conservation of Energy
+
+Q29: [G11 Science #29] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A29: Gamma rays
+
+Q30: [G11 Science #30] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A30: Momentum
+
+Q31: [G11 Science #31] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A31: Acceleration
+
+Q32: [G11 Science #32] What unit is used to measure electrical resistance in a circuit?
+A32: Ohm (Ω)
+
+Q33: [G11 Science #33] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A33: Law of Conservation of Energy
+
+Q34: [G11 Science #34] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A34: Gamma rays
+
+Q35: [G11 Science #35] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A35: Momentum
+
+Q36: [G11 Science #36] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A36: Acceleration
+
+Q37: [G11 Science #37] What unit is used to measure electrical resistance in a circuit?
+A37: Ohm (Ω)
+
+Q38: [G11 Science #38] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A38: Law of Conservation of Energy
+
+Q39: [G11 Science #39] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A39: Gamma rays
+
+Q40: [G11 Science #40] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A40: Momentum
+
+Q41: [G11 Science #41] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A41: Acceleration
+
+Q42: [G11 Science #42] What unit is used to measure electrical resistance in a circuit?
+A42: Ohm (Ω)
+
+Q43: [G11 Science #43] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A43: Law of Conservation of Energy
+
+Q44: [G11 Science #44] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A44: Gamma rays
+
+Q45: [G11 Science #45] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A45: Momentum
+
+Q46: [G11 Science #46] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A46: Acceleration
+
+Q47: [G11 Science #47] What unit is used to measure electrical resistance in a circuit?
+A47: Ohm (Ω)
+
+Q48: [G11 Science #48] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A48: Law of Conservation of Energy
+
+Q49: [G11 Science #49] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A49: Gamma rays
+
+Q50: [G11 Science #50] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A50: Momentum
+
+Q51: [G11 Science #51] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A51: Acceleration
+
+Q52: [G11 Science #52] What unit is used to measure electrical resistance in a circuit?
+A52: Ohm (Ω)
+
+Q53: [G11 Science #53] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A53: Law of Conservation of Energy
+
+Q54: [G11 Science #54] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A54: Gamma rays
+
+Q55: [G11 Science #55] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A55: Momentum
+
+Q56: [G11 Science #56] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A56: Acceleration
+
+Q57: [G11 Science #57] What unit is used to measure electrical resistance in a circuit?
+A57: Ohm (Ω)
+
+Q58: [G11 Science #58] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A58: Law of Conservation of Energy
+
+Q59: [G11 Science #59] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A59: Gamma rays
+
+Q60: [G11 Science #60] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A60: Momentum
+
+Q61: [G11 Science #61] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A61: Acceleration
+
+Q62: [G11 Science #62] What unit is used to measure electrical resistance in a circuit?
+A62: Ohm (Ω)
+
+Q63: [G11 Science #63] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A63: Law of Conservation of Energy
+
+Q64: [G11 Science #64] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A64: Gamma rays
+
+Q65: [G11 Science #65] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A65: Momentum
+
+Q66: [G11 Science #66] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A66: Acceleration
+
+Q67: [G11 Science #67] What unit is used to measure electrical resistance in a circuit?
+A67: Ohm (Ω)
+
+Q68: [G11 Science #68] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A68: Law of Conservation of Energy
+
+Q69: [G11 Science #69] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A69: Gamma rays
+
+Q70: [G11 Science #70] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A70: Momentum
+
+Q71: [G11 Science #71] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A71: Acceleration
+
+Q72: [G11 Science #72] What unit is used to measure electrical resistance in a circuit?
+A72: Ohm (Ω)
+
+Q73: [G11 Science #73] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A73: Law of Conservation of Energy
+
+Q74: [G11 Science #74] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A74: Gamma rays
+
+Q75: [G11 Science #75] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A75: Momentum
+
+Q76: [G11 Science #76] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A76: Acceleration
+
+Q77: [G11 Science #77] What unit is used to measure electrical resistance in a circuit?
+A77: Ohm (Ω)
+
+Q78: [G11 Science #78] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A78: Law of Conservation of Energy
+
+Q79: [G11 Science #79] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A79: Gamma rays
+
+Q80: [G11 Science #80] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A80: Momentum
+
+Q81: [G11 Science #81] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A81: Acceleration
+
+Q82: [G11 Science #82] What unit is used to measure electrical resistance in a circuit?
+A82: Ohm (Ω)
+
+Q83: [G11 Science #83] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A83: Law of Conservation of Energy
+
+Q84: [G11 Science #84] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A84: Gamma rays
+
+Q85: [G11 Science #85] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A85: Momentum
+
+Q86: [G11 Science #86] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A86: Acceleration
+
+Q87: [G11 Science #87] What unit is used to measure electrical resistance in a circuit?
+A87: Ohm (Ω)
+
+Q88: [G11 Science #88] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A88: Law of Conservation of Energy
+
+Q89: [G11 Science #89] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A89: Gamma rays
+
+Q90: [G11 Science #90] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A90: Momentum
+
+Q91: [G11 Science #91] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A91: Acceleration
+
+Q92: [G11 Science #92] What unit is used to measure electrical resistance in a circuit?
+A92: Ohm (Ω)
+
+Q93: [G11 Science #93] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A93: Law of Conservation of Energy
+
+Q94: [G11 Science #94] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A94: Gamma rays
+
+Q95: [G11 Science #95] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A95: Momentum
+
+Q96: [G11 Science #96] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A96: Acceleration
+
+Q97: [G11 Science #97] What unit is used to measure electrical resistance in a circuit?
+A97: Ohm (Ω)
+
+Q98: [G11 Science #98] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A98: Law of Conservation of Energy
+
+Q99: [G11 Science #99] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A99: Gamma rays
+
+Q100: [G11 Science #100] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A100: Momentum
+
+Q101: [G11 Science #101] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A101: Acceleration
+
+Q102: [G11 Science #102] What unit is used to measure electrical resistance in a circuit?
+A102: Ohm (Ω)
+
+Q103: [G11 Science #103] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A103: Law of Conservation of Energy
+
+Q104: [G11 Science #104] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A104: Gamma rays
+
+Q105: [G11 Science #105] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A105: Momentum
+
+Q106: [G11 Science #106] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A106: Acceleration
+
+Q107: [G11 Science #107] What unit is used to measure electrical resistance in a circuit?
+A107: Ohm (Ω)
+
+Q108: [G11 Science #108] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A108: Law of Conservation of Energy
+
+Q109: [G11 Science #109] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A109: Gamma rays
+
+Q110: [G11 Science #110] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A110: Momentum
+
+Q111: [G11 Science #111] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A111: Acceleration
+
+Q112: [G11 Science #112] What unit is used to measure electrical resistance in a circuit?
+A112: Ohm (Ω)
+
+Q113: [G11 Science #113] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A113: Law of Conservation of Energy
+
+Q114: [G11 Science #114] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A114: Gamma rays
+
+Q115: [G11 Science #115] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A115: Momentum
+
+Q116: [G11 Science #116] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A116: Acceleration
+
+Q117: [G11 Science #117] What unit is used to measure electrical resistance in a circuit?
+A117: Ohm (Ω)
+
+Q118: [G11 Science #118] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A118: Law of Conservation of Energy
+
+Q119: [G11 Science #119] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A119: Gamma rays
+
+Q120: [G11 Science #120] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A120: Momentum
+
+Q121: [G11 Science #121] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A121: Acceleration
+
+Q122: [G11 Science #122] What unit is used to measure electrical resistance in a circuit?
+A122: Ohm (Ω)
+
+Q123: [G11 Science #123] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A123: Law of Conservation of Energy
+
+Q124: [G11 Science #124] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A124: Gamma rays
+
+Q125: [G11 Science #125] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A125: Momentum
+
+Q126: [G11 Science #126] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A126: Acceleration
+
+Q127: [G11 Science #127] What unit is used to measure electrical resistance in a circuit?
+A127: Ohm (Ω)
+
+Q128: [G11 Science #128] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A128: Law of Conservation of Energy
+
+Q129: [G11 Science #129] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A129: Gamma rays
+
+Q130: [G11 Science #130] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A130: Momentum
+
+Q131: [G11 Science #131] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A131: Acceleration
+
+Q132: [G11 Science #132] What unit is used to measure electrical resistance in a circuit?
+A132: Ohm (Ω)
+
+Q133: [G11 Science #133] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A133: Law of Conservation of Energy
+
+Q134: [G11 Science #134] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A134: Gamma rays
+
+Q135: [G11 Science #135] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A135: Momentum
+
+Q136: [G11 Science #136] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A136: Acceleration
+
+Q137: [G11 Science #137] What unit is used to measure electrical resistance in a circuit?
+A137: Ohm (Ω)
+
+Q138: [G11 Science #138] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A138: Law of Conservation of Energy
+
+Q139: [G11 Science #139] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A139: Gamma rays
+
+Q140: [G11 Science #140] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A140: Momentum
+
+Q141: [G11 Science #141] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A141: Acceleration
+
+Q142: [G11 Science #142] What unit is used to measure electrical resistance in a circuit?
+A142: Ohm (Ω)
+
+Q143: [G11 Science #143] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A143: Law of Conservation of Energy
+
+Q144: [G11 Science #144] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A144: Gamma rays
+
+Q145: [G11 Science #145] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A145: Momentum
+
+Q146: [G11 Science #146] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A146: Acceleration
+
+Q147: [G11 Science #147] What unit is used to measure electrical resistance in a circuit?
+A147: Ohm (Ω)
+
+Q148: [G11 Science #148] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A148: Law of Conservation of Energy
+
+Q149: [G11 Science #149] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A149: Gamma rays
+
+Q150: [G11 Science #150] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A150: Momentum
+
+Q151: [G11 Science #151] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A151: Acceleration
+
+Q152: [G11 Science #152] What unit is used to measure electrical resistance in a circuit?
+A152: Ohm (Ω)
+
+Q153: [G11 Science #153] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A153: Law of Conservation of Energy
+
+Q154: [G11 Science #154] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A154: Gamma rays
+
+Q155: [G11 Science #155] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A155: Momentum
+
+Q156: [G11 Science #156] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A156: Acceleration
+
+Q157: [G11 Science #157] What unit is used to measure electrical resistance in a circuit?
+A157: Ohm (Ω)
+
+Q158: [G11 Science #158] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A158: Law of Conservation of Energy
+
+Q159: [G11 Science #159] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A159: Gamma rays
+
+Q160: [G11 Science #160] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A160: Momentum
+
+Q161: [G11 Science #161] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A161: Acceleration
+
+Q162: [G11 Science #162] What unit is used to measure electrical resistance in a circuit?
+A162: Ohm (Ω)
+
+Q163: [G11 Science #163] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A163: Law of Conservation of Energy
+
+Q164: [G11 Science #164] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A164: Gamma rays
+
+Q165: [G11 Science #165] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A165: Momentum
+
+Q166: [G11 Science #166] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A166: Acceleration
+
+Q167: [G11 Science #167] What unit is used to measure electrical resistance in a circuit?
+A167: Ohm (Ω)
+
+Q168: [G11 Science #168] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A168: Law of Conservation of Energy
+
+Q169: [G11 Science #169] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A169: Gamma rays
+
+Q170: [G11 Science #170] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A170: Momentum
+
+Q171: [G11 Science #171] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A171: Acceleration
+
+Q172: [G11 Science #172] What unit is used to measure electrical resistance in a circuit?
+A172: Ohm (Ω)
+
+Q173: [G11 Science #173] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A173: Law of Conservation of Energy
+
+Q174: [G11 Science #174] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A174: Gamma rays
+
+Q175: [G11 Science #175] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A175: Momentum
+
+Q176: [G11 Science #176] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A176: Acceleration
+
+Q177: [G11 Science #177] What unit is used to measure electrical resistance in a circuit?
+A177: Ohm (Ω)
+
+Q178: [G11 Science #178] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A178: Law of Conservation of Energy
+
+Q179: [G11 Science #179] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A179: Gamma rays
+
+Q180: [G11 Science #180] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A180: Momentum
+
+Q181: [G11 Science #181] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A181: Acceleration
+
+Q182: [G11 Science #182] What unit is used to measure electrical resistance in a circuit?
+A182: Ohm (Ω)
+
+Q183: [G11 Science #183] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A183: Law of Conservation of Energy
+
+Q184: [G11 Science #184] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A184: Gamma rays
+
+Q185: [G11 Science #185] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A185: Momentum
+
+Q186: [G11 Science #186] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A186: Acceleration
+
+Q187: [G11 Science #187] What unit is used to measure electrical resistance in a circuit?
+A187: Ohm (Ω)
+
+Q188: [G11 Science #188] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A188: Law of Conservation of Energy
+
+Q189: [G11 Science #189] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A189: Gamma rays
+
+Q190: [G11 Science #190] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A190: Momentum
+
+Q191: [G11 Science #191] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A191: Acceleration
+
+Q192: [G11 Science #192] What unit is used to measure electrical resistance in a circuit?
+A192: Ohm (Ω)
+
+Q193: [G11 Science #193] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A193: Law of Conservation of Energy
+
+Q194: [G11 Science #194] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A194: Gamma rays
+
+Q195: [G11 Science #195] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A195: Momentum
+
+Q196: [G11 Science #196] According to Newton's Second Law of Motion, force equals mass times what variable (F = m × a)?
+A196: Acceleration
+
+Q197: [G11 Science #197] What unit is used to measure electrical resistance in a circuit?
+A197: Ohm (Ω)
+
+Q198: [G11 Science #198] What law states that energy cannot be created or destroyed, only transformed from one form to another?
+A198: Law of Conservation of Energy
+
+Q199: [G11 Science #199] What component of the electromagnetic spectrum has the shortest wavelength and highest energy?
+A199: Gamma rays
+
+Q200: [G11 Science #200] What property of a moving object is calculated by multiplying its mass by its velocity (p = m × v)?
+A200: Momentum
+

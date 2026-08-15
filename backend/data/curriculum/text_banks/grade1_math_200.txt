@@ -1,0 +1,600 @@
+Q1: What is 4 + 6?
+A1: 10
+
+Q2: What is 7 + 3?
+A2: 10
+
+Q3: What is 10 + 8?
+A3: 18
+
+Q4: What is 1 + 5?
+A4: 6
+
+Q5: What is 4 + 2?
+A5: 6
+
+Q6: What is 7 + 7?
+A6: 14
+
+Q7: What is 10 + 4?
+A7: 14
+
+Q8: What is 1 + 1?
+A8: 2
+
+Q9: What is 4 + 6?
+A9: 10
+
+Q10: What is 7 + 3?
+A10: 10
+
+Q11: What is 10 + 8?
+A11: 18
+
+Q12: What is 1 + 5?
+A12: 6
+
+Q13: What is 4 + 2?
+A13: 6
+
+Q14: What is 7 + 7?
+A14: 14
+
+Q15: What is 10 + 4?
+A15: 14
+
+Q16: What is 1 + 1?
+A16: 2
+
+Q17: What is 4 + 6?
+A17: 10
+
+Q18: What is 7 + 3?
+A18: 10
+
+Q19: What is 10 + 8?
+A19: 18
+
+Q20: What is 1 + 5?
+A20: 6
+
+Q21: What is 4 + 2?
+A21: 6
+
+Q22: What is 7 + 7?
+A22: 14
+
+Q23: What is 10 + 4?
+A23: 14
+
+Q24: What is 1 + 1?
+A24: 2
+
+Q25: What is 4 + 6?
+A25: 10
+
+Q26: What is 7 + 3?
+A26: 10
+
+Q27: What is 10 + 8?
+A27: 18
+
+Q28: What is 1 + 5?
+A28: 6
+
+Q29: What is 4 + 2?
+A29: 6
+
+Q30: What is 7 + 7?
+A30: 14
+
+Q31: What is 10 + 4?
+A31: 14
+
+Q32: What is 1 + 1?
+A32: 2
+
+Q33: What is 4 + 6?
+A33: 10
+
+Q34: What is 7 + 3?
+A34: 10
+
+Q35: What is 10 + 8?
+A35: 18
+
+Q36: What is 1 + 5?
+A36: 6
+
+Q37: What is 4 + 2?
+A37: 6
+
+Q38: What is 7 + 7?
+A38: 14
+
+Q39: What is 10 + 4?
+A39: 14
+
+Q40: What is 1 + 1?
+A40: 2
+
+Q41: How many tens and ones are in the number 51?
+A41: 5 tens and 1 ones
+
+Q42: How many tens and ones are in the number 52?
+A42: 5 tens and 2 ones
+
+Q43: How many tens and ones are in the number 53?
+A43: 5 tens and 3 ones
+
+Q44: How many tens and ones are in the number 54?
+A44: 5 tens and 4 ones
+
+Q45: How many tens and ones are in the number 55?
+A45: 5 tens and 5 ones
+
+Q46: How many tens and ones are in the number 56?
+A46: 5 tens and 6 ones
+
+Q47: How many tens and ones are in the number 57?
+A47: 5 tens and 7 ones
+
+Q48: How many tens and ones are in the number 58?
+A48: 5 tens and 8 ones
+
+Q49: How many tens and ones are in the number 59?
+A49: 5 tens and 9 ones
+
+Q50: How many tens and ones are in the number 60?
+A50: 6 tens and 0 ones
+
+Q51: How many tens and ones are in the number 61?
+A51: 6 tens and 1 ones
+
+Q52: How many tens and ones are in the number 62?
+A52: 6 tens and 2 ones
+
+Q53: How many tens and ones are in the number 63?
+A53: 6 tens and 3 ones
+
+Q54: How many tens and ones are in the number 64?
+A54: 6 tens and 4 ones
+
+Q55: How many tens and ones are in the number 65?
+A55: 6 tens and 5 ones
+
+Q56: How many tens and ones are in the number 66?
+A56: 6 tens and 6 ones
+
+Q57: How many tens and ones are in the number 67?
+A57: 6 tens and 7 ones
+
+Q58: How many tens and ones are in the number 68?
+A58: 6 tens and 8 ones
+
+Q59: How many tens and ones are in the number 69?
+A59: 6 tens and 9 ones
+
+Q60: How many tens and ones are in the number 70?
+A60: 7 tens and 0 ones
+
+Q61: How many tens and ones are in the number 71?
+A61: 7 tens and 1 ones
+
+Q62: How many tens and ones are in the number 72?
+A62: 7 tens and 2 ones
+
+Q63: How many tens and ones are in the number 73?
+A63: 7 tens and 3 ones
+
+Q64: How many tens and ones are in the number 74?
+A64: 7 tens and 4 ones
+
+Q65: How many tens and ones are in the number 75?
+A65: 7 tens and 5 ones
+
+Q66: How many tens and ones are in the number 76?
+A66: 7 tens and 6 ones
+
+Q67: How many tens and ones are in the number 77?
+A67: 7 tens and 7 ones
+
+Q68: How many tens and ones are in the number 78?
+A68: 7 tens and 8 ones
+
+Q69: How many tens and ones are in the number 79?
+A69: 7 tens and 9 ones
+
+Q70: How many tens and ones are in the number 80?
+A70: 8 tens and 0 ones
+
+Q71: How many tens and ones are in the number 81?
+A71: 8 tens and 1 ones
+
+Q72: How many tens and ones are in the number 82?
+A72: 8 tens and 2 ones
+
+Q73: How many tens and ones are in the number 83?
+A73: 8 tens and 3 ones
+
+Q74: How many tens and ones are in the number 84?
+A74: 8 tens and 4 ones
+
+Q75: How many tens and ones are in the number 85?
+A75: 8 tens and 5 ones
+
+Q76: How many tens and ones are in the number 86?
+A76: 8 tens and 6 ones
+
+Q77: How many tens and ones are in the number 87?
+A77: 8 tens and 7 ones
+
+Q78: How many tens and ones are in the number 88?
+A78: 8 tens and 8 ones
+
+Q79: How many tens and ones are in the number 89?
+A79: 8 tens and 9 ones
+
+Q80: How many tens and ones are in the number 90?
+A80: 9 tens and 0 ones
+
+Q81: How many sides or faces does a hexagon have?
+A81: 6
+
+Q82: How many sides or faces does a cube have?
+A82: 6 faces
+
+Q83: How many sides or faces does a sphere have?
+A83: 0 corners
+
+Q84: How many sides or faces does a triangle have?
+A84: 3
+
+Q85: How many sides or faces does a square have?
+A85: 4
+
+Q86: How many sides or faces does a rectangle have?
+A86: 4
+
+Q87: How many sides or faces does a pentagon have?
+A87: 5
+
+Q88: How many sides or faces does a hexagon have?
+A88: 6
+
+Q89: How many sides or faces does a cube have?
+A89: 6 faces
+
+Q90: How many sides or faces does a sphere have?
+A90: 0 corners
+
+Q91: How many sides or faces does a triangle have?
+A91: 3
+
+Q92: How many sides or faces does a square have?
+A92: 4
+
+Q93: How many sides or faces does a rectangle have?
+A93: 4
+
+Q94: How many sides or faces does a pentagon have?
+A94: 5
+
+Q95: How many sides or faces does a hexagon have?
+A95: 6
+
+Q96: How many sides or faces does a cube have?
+A96: 6 faces
+
+Q97: How many sides or faces does a sphere have?
+A97: 0 corners
+
+Q98: How many sides or faces does a triangle have?
+A98: 3
+
+Q99: How many sides or faces does a square have?
+A99: 4
+
+Q100: How many sides or faces does a rectangle have?
+A100: 4
+
+Q101: How many sides or faces does a pentagon have?
+A101: 5
+
+Q102: How many sides or faces does a hexagon have?
+A102: 6
+
+Q103: How many sides or faces does a cube have?
+A103: 6 faces
+
+Q104: How many sides or faces does a sphere have?
+A104: 0 corners
+
+Q105: How many sides or faces does a triangle have?
+A105: 3
+
+Q106: How many sides or faces does a square have?
+A106: 4
+
+Q107: How many sides or faces does a rectangle have?
+A107: 4
+
+Q108: How many sides or faces does a pentagon have?
+A108: 5
+
+Q109: How many sides or faces does a hexagon have?
+A109: 6
+
+Q110: How many sides or faces does a cube have?
+A110: 6 faces
+
+Q111: How many sides or faces does a sphere have?
+A111: 0 corners
+
+Q112: How many sides or faces does a triangle have?
+A112: 3
+
+Q113: How many sides or faces does a square have?
+A113: 4
+
+Q114: How many sides or faces does a rectangle have?
+A114: 4
+
+Q115: How many sides or faces does a pentagon have?
+A115: 5
+
+Q116: How many sides or faces does a hexagon have?
+A116: 6
+
+Q117: How many sides or faces does a cube have?
+A117: 6 faces
+
+Q118: How many sides or faces does a sphere have?
+A118: 0 corners
+
+Q119: How many sides or faces does a triangle have?
+A119: 3
+
+Q120: How many sides or faces does a square have?
+A120: 4
+
+Q121: Leo has 4 red apples and buys 4 green apples. How many apples does he have in total?
+A121: 8 apples
+
+Q122: Leo has 5 red apples and buys 5 green apples. How many apples does he have in total?
+A122: 10 apples
+
+Q123: Leo has 6 red apples and buys 6 green apples. How many apples does he have in total?
+A123: 12 apples
+
+Q124: Leo has 7 red apples and buys 7 green apples. How many apples does he have in total?
+A124: 14 apples
+
+Q125: Leo has 8 red apples and buys 3 green apples. How many apples does he have in total?
+A125: 11 apples
+
+Q126: Leo has 2 red apples and buys 4 green apples. How many apples does he have in total?
+A126: 6 apples
+
+Q127: Leo has 3 red apples and buys 5 green apples. How many apples does he have in total?
+A127: 8 apples
+
+Q128: Leo has 4 red apples and buys 6 green apples. How many apples does he have in total?
+A128: 10 apples
+
+Q129: Leo has 5 red apples and buys 7 green apples. How many apples does he have in total?
+A129: 12 apples
+
+Q130: Leo has 6 red apples and buys 3 green apples. How many apples does he have in total?
+A130: 9 apples
+
+Q131: Leo has 7 red apples and buys 4 green apples. How many apples does he have in total?
+A131: 11 apples
+
+Q132: Leo has 8 red apples and buys 5 green apples. How many apples does he have in total?
+A132: 13 apples
+
+Q133: Leo has 2 red apples and buys 6 green apples. How many apples does he have in total?
+A133: 8 apples
+
+Q134: Leo has 3 red apples and buys 7 green apples. How many apples does he have in total?
+A134: 10 apples
+
+Q135: Leo has 4 red apples and buys 3 green apples. How many apples does he have in total?
+A135: 7 apples
+
+Q136: Leo has 5 red apples and buys 4 green apples. How many apples does he have in total?
+A136: 9 apples
+
+Q137: Leo has 6 red apples and buys 5 green apples. How many apples does he have in total?
+A137: 11 apples
+
+Q138: Leo has 7 red apples and buys 6 green apples. How many apples does he have in total?
+A138: 13 apples
+
+Q139: Leo has 8 red apples and buys 7 green apples. How many apples does he have in total?
+A139: 15 apples
+
+Q140: Leo has 2 red apples and buys 3 green apples. How many apples does he have in total?
+A140: 5 apples
+
+Q141: Leo has 3 red apples and buys 4 green apples. How many apples does he have in total?
+A141: 7 apples
+
+Q142: Leo has 4 red apples and buys 5 green apples. How many apples does he have in total?
+A142: 9 apples
+
+Q143: Leo has 5 red apples and buys 6 green apples. How many apples does he have in total?
+A143: 11 apples
+
+Q144: Leo has 6 red apples and buys 7 green apples. How many apples does he have in total?
+A144: 13 apples
+
+Q145: Leo has 7 red apples and buys 3 green apples. How many apples does he have in total?
+A145: 10 apples
+
+Q146: Leo has 8 red apples and buys 4 green apples. How many apples does he have in total?
+A146: 12 apples
+
+Q147: Leo has 2 red apples and buys 5 green apples. How many apples does he have in total?
+A147: 7 apples
+
+Q148: Leo has 3 red apples and buys 6 green apples. How many apples does he have in total?
+A148: 9 apples
+
+Q149: Leo has 4 red apples and buys 7 green apples. How many apples does he have in total?
+A149: 11 apples
+
+Q150: Leo has 5 red apples and buys 3 green apples. How many apples does he have in total?
+A150: 8 apples
+
+Q151: Leo has 6 red apples and buys 4 green apples. How many apples does he have in total?
+A151: 10 apples
+
+Q152: Leo has 7 red apples and buys 5 green apples. How many apples does he have in total?
+A152: 12 apples
+
+Q153: Leo has 8 red apples and buys 6 green apples. How many apples does he have in total?
+A153: 14 apples
+
+Q154: Leo has 2 red apples and buys 7 green apples. How many apples does he have in total?
+A154: 9 apples
+
+Q155: Leo has 3 red apples and buys 3 green apples. How many apples does he have in total?
+A155: 6 apples
+
+Q156: Leo has 4 red apples and buys 4 green apples. How many apples does he have in total?
+A156: 8 apples
+
+Q157: Leo has 5 red apples and buys 5 green apples. How many apples does he have in total?
+A157: 10 apples
+
+Q158: Leo has 6 red apples and buys 6 green apples. How many apples does he have in total?
+A158: 12 apples
+
+Q159: Leo has 7 red apples and buys 7 green apples. How many apples does he have in total?
+A159: 14 apples
+
+Q160: Leo has 8 red apples and buys 3 green apples. How many apples does he have in total?
+A160: 11 apples
+
+Q161: Which number is greater: 16 or 19?
+A161: 19
+
+Q162: Which number is greater: 17 or 20?
+A162: 20
+
+Q163: Which number is greater: 18 or 21?
+A163: 21
+
+Q164: Which number is greater: 19 or 22?
+A164: 22
+
+Q165: Which number is greater: 5 or 8?
+A165: 8
+
+Q166: Which number is greater: 6 or 9?
+A166: 9
+
+Q167: Which number is greater: 7 or 10?
+A167: 10
+
+Q168: Which number is greater: 8 or 11?
+A168: 11
+
+Q169: Which number is greater: 9 or 12?
+A169: 12
+
+Q170: Which number is greater: 10 or 13?
+A170: 13
+
+Q171: Which number is greater: 11 or 14?
+A171: 14
+
+Q172: Which number is greater: 12 or 15?
+A172: 15
+
+Q173: Which number is greater: 13 or 16?
+A173: 16
+
+Q174: Which number is greater: 14 or 17?
+A174: 17
+
+Q175: Which number is greater: 15 or 18?
+A175: 18
+
+Q176: Which number is greater: 16 or 19?
+A176: 19
+
+Q177: Which number is greater: 17 or 20?
+A177: 20
+
+Q178: Which number is greater: 18 or 21?
+A178: 21
+
+Q179: Which number is greater: 19 or 22?
+A179: 22
+
+Q180: Which number is greater: 5 or 8?
+A180: 8
+
+Q181: Which number is greater: 6 or 9?
+A181: 9
+
+Q182: Which number is greater: 7 or 10?
+A182: 10
+
+Q183: Which number is greater: 8 or 11?
+A183: 11
+
+Q184: Which number is greater: 9 or 12?
+A184: 12
+
+Q185: Which number is greater: 10 or 13?
+A185: 13
+
+Q186: Which number is greater: 11 or 14?
+A186: 14
+
+Q187: Which number is greater: 12 or 15?
+A187: 15
+
+Q188: Which number is greater: 13 or 16?
+A188: 16
+
+Q189: Which number is greater: 14 or 17?
+A189: 17
+
+Q190: Which number is greater: 15 or 18?
+A190: 18
+
+Q191: Which number is greater: 16 or 19?
+A191: 19
+
+Q192: Which number is greater: 17 or 20?
+A192: 20
+
+Q193: Which number is greater: 18 or 21?
+A193: 21
+
+Q194: Which number is greater: 19 or 22?
+A194: 22
+
+Q195: Which number is greater: 5 or 8?
+A195: 8
+
+Q196: Which number is greater: 6 or 9?
+A196: 9
+
+Q197: Which number is greater: 7 or 10?
+A197: 10
+
+Q198: Which number is greater: 8 or 11?
+A198: 11
+
+Q199: Which number is greater: 9 or 12?
+A199: 12
+
+Q200: Which number is greater: 10 or 13?
+A200: 13
+

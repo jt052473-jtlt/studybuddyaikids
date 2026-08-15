@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-grade3-001",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-002",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-003",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-004",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-005",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q5] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-006",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q6] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-007",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q7] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-008",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q8] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-009",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q9] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-010",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q10] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-011",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q11] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-012",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q12] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-013",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q13] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-014",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q14] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-015",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q15] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-016",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q16] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-017",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q17] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-018",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q18] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-019",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q19] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-020",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q20] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-021",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q21] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-022",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q22] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-023",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q23] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-024",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q24] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-025",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q25] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-026",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q26] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-027",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q27] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-028",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q28] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-029",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q29] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-030",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q30] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-031",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q31] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-032",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q32] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-033",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q33] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-034",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q34] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-035",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q35] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-036",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q36] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-037",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q37] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-038",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q38] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-039",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q39] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-040",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q40] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-041",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q41] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-042",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q42] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-043",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q43] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-044",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q44] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-045",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q45] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-046",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q46] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-047",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q47] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-048",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q48] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-049",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q49] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-050",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q50] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-051",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q51] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-052",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q52] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-053",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q53] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-054",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q54] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-055",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q55] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-056",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q56] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-057",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q57] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-058",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q58] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-059",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q59] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-060",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q60] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-061",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q61] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-062",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q62] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-063",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q63] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-064",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q64] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-065",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q65] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-066",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q66] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-067",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q67] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-068",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q68] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-069",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q69] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-070",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q70] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-071",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q71] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-072",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q72] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-073",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q73] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-074",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q74] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-075",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q75] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-076",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q76] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-077",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q77] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-078",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q78] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-079",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q79] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-080",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q80] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-081",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q81] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-082",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q82] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-083",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q83] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-084",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q84] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-085",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q85] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-086",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q86] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-087",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q87] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-088",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q88] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-089",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q89] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-090",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q90] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-091",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q91] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-092",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q92] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-093",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q93] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-094",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q94] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-095",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q95] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-096",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q96] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-097",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q97] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-098",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q98] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-099",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q99] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-100",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q100] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-101",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q101] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-102",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q102] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-103",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q103] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-104",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q104] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-105",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q105] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-106",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q106] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-107",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q107] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-108",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q108] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-109",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q109] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-110",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q110] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-111",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q111] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-112",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q112] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-113",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q113] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-114",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q114] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-115",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q115] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-116",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q116] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-117",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q117] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-118",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q118] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-119",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q119] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-120",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q120] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-121",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q121] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-122",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q122] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-123",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q123] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-124",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q124] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-125",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q125] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-126",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q126] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-127",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q127] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-128",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q128] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-129",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q129] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-130",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q130] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-131",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q131] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-132",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q132] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-133",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q133] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-134",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q134] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-135",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q135] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-136",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q136] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-137",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q137] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-138",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q138] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-139",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q139] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-140",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q140] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-141",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q141] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-142",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q142] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-143",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q143] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-144",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q144] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-145",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q145] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-146",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q146] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-147",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q147] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-148",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q148] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-149",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q149] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-150",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q150] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-151",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q151] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-152",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q152] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-153",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q153] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-154",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q154] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-155",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q155] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-156",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q156] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-157",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q157] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-158",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q158] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-159",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q159] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-160",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q160] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-161",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q161] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-162",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q162] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-163",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q163] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-164",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q164] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-165",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q165] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-166",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q166] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-167",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q167] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-168",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q168] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-169",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q169] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-170",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q170] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-171",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q171] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-172",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q172] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-173",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q173] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-174",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q174] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-175",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q175] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-176",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q176] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-177",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q177] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-178",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q178] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-179",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q179] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-180",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q180] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-181",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q181] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-182",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q182] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-183",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q183] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-184",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q184] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-185",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q185] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-186",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q186] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-187",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q187] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-188",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q188] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-189",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q189] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-190",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q190] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-191",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.2",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q191] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-192",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.3",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q192] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-193",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.4",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q193] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-194",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.5",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q194] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-195",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.6",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q195] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-196",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.7",
+    "difficulty": 0.4,
+    "text": "[Grade 3 GMAS Q196] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  },
+  {
+    "id": "gmas-grade3-197",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.8",
+    "difficulty": 0.5,
+    "text": "[Grade 3 GMAS Q197] (Math - Fractions) Which fraction represents 2 out of 4 equal parts?",
+    "choices": [
+      "2/4",
+      "1/4",
+      "3/4",
+      "4/4"
+    ],
+    "answer": "2/4",
+    "hint": "Think about fractions basics.",
+    "explanation": "Divide 2 numerator by 4 denominator."
+  },
+  {
+    "id": "gmas-grade3-198",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.9",
+    "difficulty": 0.6,
+    "text": "[Grade 3 GMAS Q198] (Math - Multiplication) What is 7 × 8?",
+    "choices": [
+      "56",
+      "48",
+      "64",
+      "54"
+    ],
+    "answer": "56",
+    "hint": "Think about multiplication basics.",
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": "gmas-grade3-199",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.10",
+    "difficulty": 0.7,
+    "text": "[Grade 3 GMAS Q199] (Reading - Main Idea) What is the main idea of a story?",
+    "choices": [
+      "What the story is mostly about",
+      "The names of the characters",
+      "Where the author lives",
+      "The last sentence"
+    ],
+    "answer": "What the story is mostly about",
+    "hint": "Think about main idea basics.",
+    "explanation": "Main idea summarizes the chief topic."
+  },
+  {
+    "id": "gmas-grade3-200",
+    "subject": "gmas",
+    "grade": "grade3",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE3.1",
+    "difficulty": 0.3,
+    "text": "[Grade 3 GMAS Q200] (Reading - Vocabulary) What does the word 'immense' mean in 'an immense elephant'?",
+    "choices": [
+      "Very large",
+      "Tiny",
+      "Fast",
+      "Quiet"
+    ],
+    "answer": "Very large",
+    "hint": "Think about vocabulary basics.",
+    "explanation": "Immense means huge or very large."
+  }
+]

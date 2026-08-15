@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mid_68_alg_01",
+    "grade_band": "6-8",
+    "subject": "math",
+    "question": "Solve for x: 3x + 7 = 22",
+    "options": ["x = 3", "x = 5", "x = 7", "x = 9"],
+    "answer": "x = 5",
+    "hint": "Subtract 7 from both sides first, then divide by 3!",
+    "voice_prompt": "Solve for x in the equation 3x plus 7 equals 22.",
+    "explanation": "22 - 7 = 15, then 15 / 3 = 5."
+  },
+  {
+    "id": "mid_68_alg_02",
+    "grade_band": "6-8",
+    "subject": "math",
+    "question": "What is the perimeter of a rectangle with length 8 cm and width 4 cm?",
+    "options": ["12 cm", "24 cm", "32 cm", "48 cm"],
+    "answer": "24 cm",
+    "hint": "Perimeter = 2 x (length + width)!",
+    "voice_prompt": "Find the perimeter of a rectangle with length 8 and width 4.",
+    "explanation": "2 * (8 + 4) = 2 * 12 = 24 cm."
+  }
+]

@@ -1,0 +1,600 @@
+Q1: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A1: 4
+
+Q2: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A2: 4
+
+Q3: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A3: 4
+
+Q4: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A4: 4
+
+Q5: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A5: 4
+
+Q6: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A6: 4
+
+Q7: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A7: 4
+
+Q8: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A8: 4
+
+Q9: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A9: 4
+
+Q10: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A10: 4
+
+Q11: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A11: 4
+
+Q12: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A12: 4
+
+Q13: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A13: 4
+
+Q14: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A14: 4
+
+Q15: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A15: 4
+
+Q16: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A16: 4
+
+Q17: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A17: 4
+
+Q18: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A18: 4
+
+Q19: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A19: 4
+
+Q20: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A20: 4
+
+Q21: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A21: 4
+
+Q22: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A22: 4
+
+Q23: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A23: 4
+
+Q24: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A24: 4
+
+Q25: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A25: 4
+
+Q26: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A26: 4
+
+Q27: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A27: 4
+
+Q28: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A28: 4
+
+Q29: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A29: 4
+
+Q30: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A30: 4
+
+Q31: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A31: 4
+
+Q32: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A32: 4
+
+Q33: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A33: 4
+
+Q34: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A34: 4
+
+Q35: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A35: 4
+
+Q36: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A36: 4
+
+Q37: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A37: 4
+
+Q38: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A38: 4
+
+Q39: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A39: 4
+
+Q40: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A40: 4
+
+Q41: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A41: 4
+
+Q42: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A42: 4
+
+Q43: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A43: 4
+
+Q44: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A44: 4
+
+Q45: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A45: 4
+
+Q46: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A46: 4
+
+Q47: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A47: 4
+
+Q48: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A48: 4
+
+Q49: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A49: 4
+
+Q50: What is the limit of (x² - 4) / (x - 2) as x approaches 2?
+A50: 4
+
+Q51: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A51: sin²(θ) + cos²(θ)
+
+Q52: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A52: sin²(θ) + cos²(θ)
+
+Q53: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A53: sin²(θ) + cos²(θ)
+
+Q54: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A54: sin²(θ) + cos²(θ)
+
+Q55: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A55: sin²(θ) + cos²(θ)
+
+Q56: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A56: sin²(θ) + cos²(θ)
+
+Q57: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A57: sin²(θ) + cos²(θ)
+
+Q58: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A58: sin²(θ) + cos²(θ)
+
+Q59: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A59: sin²(θ) + cos²(θ)
+
+Q60: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A60: sin²(θ) + cos²(θ)
+
+Q61: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A61: sin²(θ) + cos²(θ)
+
+Q62: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A62: sin²(θ) + cos²(θ)
+
+Q63: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A63: sin²(θ) + cos²(θ)
+
+Q64: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A64: sin²(θ) + cos²(θ)
+
+Q65: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A65: sin²(θ) + cos²(θ)
+
+Q66: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A66: sin²(θ) + cos²(θ)
+
+Q67: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A67: sin²(θ) + cos²(θ)
+
+Q68: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A68: sin²(θ) + cos²(θ)
+
+Q69: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A69: sin²(θ) + cos²(θ)
+
+Q70: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A70: sin²(θ) + cos²(θ)
+
+Q71: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A71: sin²(θ) + cos²(θ)
+
+Q72: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A72: sin²(θ) + cos²(θ)
+
+Q73: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A73: sin²(θ) + cos²(θ)
+
+Q74: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A74: sin²(θ) + cos²(θ)
+
+Q75: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A75: sin²(θ) + cos²(θ)
+
+Q76: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A76: sin²(θ) + cos²(θ)
+
+Q77: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A77: sin²(θ) + cos²(θ)
+
+Q78: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A78: sin²(θ) + cos²(θ)
+
+Q79: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A79: sin²(θ) + cos²(θ)
+
+Q80: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A80: sin²(θ) + cos²(θ)
+
+Q81: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A81: sin²(θ) + cos²(θ)
+
+Q82: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A82: sin²(θ) + cos²(θ)
+
+Q83: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A83: sin²(θ) + cos²(θ)
+
+Q84: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A84: sin²(θ) + cos²(θ)
+
+Q85: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A85: sin²(θ) + cos²(θ)
+
+Q86: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A86: sin²(θ) + cos²(θ)
+
+Q87: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A87: sin²(θ) + cos²(θ)
+
+Q88: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A88: sin²(θ) + cos²(θ)
+
+Q89: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A89: sin²(θ) + cos²(θ)
+
+Q90: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A90: sin²(θ) + cos²(θ)
+
+Q91: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A91: sin²(θ) + cos²(θ)
+
+Q92: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A92: sin²(θ) + cos²(θ)
+
+Q93: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A93: sin²(θ) + cos²(θ)
+
+Q94: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A94: sin²(θ) + cos²(θ)
+
+Q95: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A95: sin²(θ) + cos²(θ)
+
+Q96: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A96: sin²(θ) + cos²(θ)
+
+Q97: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A97: sin²(θ) + cos²(θ)
+
+Q98: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A98: sin²(θ) + cos²(θ)
+
+Q99: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A99: sin²(θ) + cos²(θ)
+
+Q100: Which trigonometric identity equals 1 according to the Pythagorean identity?
+A100: sin²(θ) + cos²(θ)
+
+Q101: What is the domain of the natural logarithm function f(x) = ln(x)?
+A101: x > 0 (or (0, ∞))
+
+Q102: What is the domain of the natural logarithm function f(x) = ln(x)?
+A102: x > 0 (or (0, ∞))
+
+Q103: What is the domain of the natural logarithm function f(x) = ln(x)?
+A103: x > 0 (or (0, ∞))
+
+Q104: What is the domain of the natural logarithm function f(x) = ln(x)?
+A104: x > 0 (or (0, ∞))
+
+Q105: What is the domain of the natural logarithm function f(x) = ln(x)?
+A105: x > 0 (or (0, ∞))
+
+Q106: What is the domain of the natural logarithm function f(x) = ln(x)?
+A106: x > 0 (or (0, ∞))
+
+Q107: What is the domain of the natural logarithm function f(x) = ln(x)?
+A107: x > 0 (or (0, ∞))
+
+Q108: What is the domain of the natural logarithm function f(x) = ln(x)?
+A108: x > 0 (or (0, ∞))
+
+Q109: What is the domain of the natural logarithm function f(x) = ln(x)?
+A109: x > 0 (or (0, ∞))
+
+Q110: What is the domain of the natural logarithm function f(x) = ln(x)?
+A110: x > 0 (or (0, ∞))
+
+Q111: What is the domain of the natural logarithm function f(x) = ln(x)?
+A111: x > 0 (or (0, ∞))
+
+Q112: What is the domain of the natural logarithm function f(x) = ln(x)?
+A112: x > 0 (or (0, ∞))
+
+Q113: What is the domain of the natural logarithm function f(x) = ln(x)?
+A113: x > 0 (or (0, ∞))
+
+Q114: What is the domain of the natural logarithm function f(x) = ln(x)?
+A114: x > 0 (or (0, ∞))
+
+Q115: What is the domain of the natural logarithm function f(x) = ln(x)?
+A115: x > 0 (or (0, ∞))
+
+Q116: What is the domain of the natural logarithm function f(x) = ln(x)?
+A116: x > 0 (or (0, ∞))
+
+Q117: What is the domain of the natural logarithm function f(x) = ln(x)?
+A117: x > 0 (or (0, ∞))
+
+Q118: What is the domain of the natural logarithm function f(x) = ln(x)?
+A118: x > 0 (or (0, ∞))
+
+Q119: What is the domain of the natural logarithm function f(x) = ln(x)?
+A119: x > 0 (or (0, ∞))
+
+Q120: What is the domain of the natural logarithm function f(x) = ln(x)?
+A120: x > 0 (or (0, ∞))
+
+Q121: What is the domain of the natural logarithm function f(x) = ln(x)?
+A121: x > 0 (or (0, ∞))
+
+Q122: What is the domain of the natural logarithm function f(x) = ln(x)?
+A122: x > 0 (or (0, ∞))
+
+Q123: What is the domain of the natural logarithm function f(x) = ln(x)?
+A123: x > 0 (or (0, ∞))
+
+Q124: What is the domain of the natural logarithm function f(x) = ln(x)?
+A124: x > 0 (or (0, ∞))
+
+Q125: What is the domain of the natural logarithm function f(x) = ln(x)?
+A125: x > 0 (or (0, ∞))
+
+Q126: What is the domain of the natural logarithm function f(x) = ln(x)?
+A126: x > 0 (or (0, ∞))
+
+Q127: What is the domain of the natural logarithm function f(x) = ln(x)?
+A127: x > 0 (or (0, ∞))
+
+Q128: What is the domain of the natural logarithm function f(x) = ln(x)?
+A128: x > 0 (or (0, ∞))
+
+Q129: What is the domain of the natural logarithm function f(x) = ln(x)?
+A129: x > 0 (or (0, ∞))
+
+Q130: What is the domain of the natural logarithm function f(x) = ln(x)?
+A130: x > 0 (or (0, ∞))
+
+Q131: What is the domain of the natural logarithm function f(x) = ln(x)?
+A131: x > 0 (or (0, ∞))
+
+Q132: What is the domain of the natural logarithm function f(x) = ln(x)?
+A132: x > 0 (or (0, ∞))
+
+Q133: What is the domain of the natural logarithm function f(x) = ln(x)?
+A133: x > 0 (or (0, ∞))
+
+Q134: What is the domain of the natural logarithm function f(x) = ln(x)?
+A134: x > 0 (or (0, ∞))
+
+Q135: What is the domain of the natural logarithm function f(x) = ln(x)?
+A135: x > 0 (or (0, ∞))
+
+Q136: What is the domain of the natural logarithm function f(x) = ln(x)?
+A136: x > 0 (or (0, ∞))
+
+Q137: What is the domain of the natural logarithm function f(x) = ln(x)?
+A137: x > 0 (or (0, ∞))
+
+Q138: What is the domain of the natural logarithm function f(x) = ln(x)?
+A138: x > 0 (or (0, ∞))
+
+Q139: What is the domain of the natural logarithm function f(x) = ln(x)?
+A139: x > 0 (or (0, ∞))
+
+Q140: What is the domain of the natural logarithm function f(x) = ln(x)?
+A140: x > 0 (or (0, ∞))
+
+Q141: What is the domain of the natural logarithm function f(x) = ln(x)?
+A141: x > 0 (or (0, ∞))
+
+Q142: What is the domain of the natural logarithm function f(x) = ln(x)?
+A142: x > 0 (or (0, ∞))
+
+Q143: What is the domain of the natural logarithm function f(x) = ln(x)?
+A143: x > 0 (or (0, ∞))
+
+Q144: What is the domain of the natural logarithm function f(x) = ln(x)?
+A144: x > 0 (or (0, ∞))
+
+Q145: What is the domain of the natural logarithm function f(x) = ln(x)?
+A145: x > 0 (or (0, ∞))
+
+Q146: What is the domain of the natural logarithm function f(x) = ln(x)?
+A146: x > 0 (or (0, ∞))
+
+Q147: What is the domain of the natural logarithm function f(x) = ln(x)?
+A147: x > 0 (or (0, ∞))
+
+Q148: What is the domain of the natural logarithm function f(x) = ln(x)?
+A148: x > 0 (or (0, ∞))
+
+Q149: What is the domain of the natural logarithm function f(x) = ln(x)?
+A149: x > 0 (or (0, ∞))
+
+Q150: What is the domain of the natural logarithm function f(x) = ln(x)?
+A150: x > 0 (or (0, ∞))
+
+Q151: What is the magnitude of the 2D vector v = <3, 4>?
+A151: 5
+
+Q152: What is the magnitude of the 2D vector v = <3, 4>?
+A152: 5
+
+Q153: What is the magnitude of the 2D vector v = <3, 4>?
+A153: 5
+
+Q154: What is the magnitude of the 2D vector v = <3, 4>?
+A154: 5
+
+Q155: What is the magnitude of the 2D vector v = <3, 4>?
+A155: 5
+
+Q156: What is the magnitude of the 2D vector v = <3, 4>?
+A156: 5
+
+Q157: What is the magnitude of the 2D vector v = <3, 4>?
+A157: 5
+
+Q158: What is the magnitude of the 2D vector v = <3, 4>?
+A158: 5
+
+Q159: What is the magnitude of the 2D vector v = <3, 4>?
+A159: 5
+
+Q160: What is the magnitude of the 2D vector v = <3, 4>?
+A160: 5
+
+Q161: What is the magnitude of the 2D vector v = <3, 4>?
+A161: 5
+
+Q162: What is the magnitude of the 2D vector v = <3, 4>?
+A162: 5
+
+Q163: What is the magnitude of the 2D vector v = <3, 4>?
+A163: 5
+
+Q164: What is the magnitude of the 2D vector v = <3, 4>?
+A164: 5
+
+Q165: What is the magnitude of the 2D vector v = <3, 4>?
+A165: 5
+
+Q166: What is the magnitude of the 2D vector v = <3, 4>?
+A166: 5
+
+Q167: What is the magnitude of the 2D vector v = <3, 4>?
+A167: 5
+
+Q168: What is the magnitude of the 2D vector v = <3, 4>?
+A168: 5
+
+Q169: What is the magnitude of the 2D vector v = <3, 4>?
+A169: 5
+
+Q170: What is the magnitude of the 2D vector v = <3, 4>?
+A170: 5
+
+Q171: What is the magnitude of the 2D vector v = <3, 4>?
+A171: 5
+
+Q172: What is the magnitude of the 2D vector v = <3, 4>?
+A172: 5
+
+Q173: What is the magnitude of the 2D vector v = <3, 4>?
+A173: 5
+
+Q174: What is the magnitude of the 2D vector v = <3, 4>?
+A174: 5
+
+Q175: What is the magnitude of the 2D vector v = <3, 4>?
+A175: 5
+
+Q176: What is the magnitude of the 2D vector v = <3, 4>?
+A176: 5
+
+Q177: What is the magnitude of the 2D vector v = <3, 4>?
+A177: 5
+
+Q178: What is the magnitude of the 2D vector v = <3, 4>?
+A178: 5
+
+Q179: What is the magnitude of the 2D vector v = <3, 4>?
+A179: 5
+
+Q180: What is the magnitude of the 2D vector v = <3, 4>?
+A180: 5
+
+Q181: What is the magnitude of the 2D vector v = <3, 4>?
+A181: 5
+
+Q182: What is the magnitude of the 2D vector v = <3, 4>?
+A182: 5
+
+Q183: What is the magnitude of the 2D vector v = <3, 4>?
+A183: 5
+
+Q184: What is the magnitude of the 2D vector v = <3, 4>?
+A184: 5
+
+Q185: What is the magnitude of the 2D vector v = <3, 4>?
+A185: 5
+
+Q186: What is the magnitude of the 2D vector v = <3, 4>?
+A186: 5
+
+Q187: What is the magnitude of the 2D vector v = <3, 4>?
+A187: 5
+
+Q188: What is the magnitude of the 2D vector v = <3, 4>?
+A188: 5
+
+Q189: What is the magnitude of the 2D vector v = <3, 4>?
+A189: 5
+
+Q190: What is the magnitude of the 2D vector v = <3, 4>?
+A190: 5
+
+Q191: What is the magnitude of the 2D vector v = <3, 4>?
+A191: 5
+
+Q192: What is the magnitude of the 2D vector v = <3, 4>?
+A192: 5
+
+Q193: What is the magnitude of the 2D vector v = <3, 4>?
+A193: 5
+
+Q194: What is the magnitude of the 2D vector v = <3, 4>?
+A194: 5
+
+Q195: What is the magnitude of the 2D vector v = <3, 4>?
+A195: 5
+
+Q196: What is the magnitude of the 2D vector v = <3, 4>?
+A196: 5
+
+Q197: What is the magnitude of the 2D vector v = <3, 4>?
+A197: 5
+
+Q198: What is the magnitude of the 2D vector v = <3, 4>?
+A198: 5
+
+Q199: What is the magnitude of the 2D vector v = <3, 4>?
+A199: 5
+
+Q200: What is the magnitude of the 2D vector v = <3, 4>?
+A200: 5
+

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-ushistory-001",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-002",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-003",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q3] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-004",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q4] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-005",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q5] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-006",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q6] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-007",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q7] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-008",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q8] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-009",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q9] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-010",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q10] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-011",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q11] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-012",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q12] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-013",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q13] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-014",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q14] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-015",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q15] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-016",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q16] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-017",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q17] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-018",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q18] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-019",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q19] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-020",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q20] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-021",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q21] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-022",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q22] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-023",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q23] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-024",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q24] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-025",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q25] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-026",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q26] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-027",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q27] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-028",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q28] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-029",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q29] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-030",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q30] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-031",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q31] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-032",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q32] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-033",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q33] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-034",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q34] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-035",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q35] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-036",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q36] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-037",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q37] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-038",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q38] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-039",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q39] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-040",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q40] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-041",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q41] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-042",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q42] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-043",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q43] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-044",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q44] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-045",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q45] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-046",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q46] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-047",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q47] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-048",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q48] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-049",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q49] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-050",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q50] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-051",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q51] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-052",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q52] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-053",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q53] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-054",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q54] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-055",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q55] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-056",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q56] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-057",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q57] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-058",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q58] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-059",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q59] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-060",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q60] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-061",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q61] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-062",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q62] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-063",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q63] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-064",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q64] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-065",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q65] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-066",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q66] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-067",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q67] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-068",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q68] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-069",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q69] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-070",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q70] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-071",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q71] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-072",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q72] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-073",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q73] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-074",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q74] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-075",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q75] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-076",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q76] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-077",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q77] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-078",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q78] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-079",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q79] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-080",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q80] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-081",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q81] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-082",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q82] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-083",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q83] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-084",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q84] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-085",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q85] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-086",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q86] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-087",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q87] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-088",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q88] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-089",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q89] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-090",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q90] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-091",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q91] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-092",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q92] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-093",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q93] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-094",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q94] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-095",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q95] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-096",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q96] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-097",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q97] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-098",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q98] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-099",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q99] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-100",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q100] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-101",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q101] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-102",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q102] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-103",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q103] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-104",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q104] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-105",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q105] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-106",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q106] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-107",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q107] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-108",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q108] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-109",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q109] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-110",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q110] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-111",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q111] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-112",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q112] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-113",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q113] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-114",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q114] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-115",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q115] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-116",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q116] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-117",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q117] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-118",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q118] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-119",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q119] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-120",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q120] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-121",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q121] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-122",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q122] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-123",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q123] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-124",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q124] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-125",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q125] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-126",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q126] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-127",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q127] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-128",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q128] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-129",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q129] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-130",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q130] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-131",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q131] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-132",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q132] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-133",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q133] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-134",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q134] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-135",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q135] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-136",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q136] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-137",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q137] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-138",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q138] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-139",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q139] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-140",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q140] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-141",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q141] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-142",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q142] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-143",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q143] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-144",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q144] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-145",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q145] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-146",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q146] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-147",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q147] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-148",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q148] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-149",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q149] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-150",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q150] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-151",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q151] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-152",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q152] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-153",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q153] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-154",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q154] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-155",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q155] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-156",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q156] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-157",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q157] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-158",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q158] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-159",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q159] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-160",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q160] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-161",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q161] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-162",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q162] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-163",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q163] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-164",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q164] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-165",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q165] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-166",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q166] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-167",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q167] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-168",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q168] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-169",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q169] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-170",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q170] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-171",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q171] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-172",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q172] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-173",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q173] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-174",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q174] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-175",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q175] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-176",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q176] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-177",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q177] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-178",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q178] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-179",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q179] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-180",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q180] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-181",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q181] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-182",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q182] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-183",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q183] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-184",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q184] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-185",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q185] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-186",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q186] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-187",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q187] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-188",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q188] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-189",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q189] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-190",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q190] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-191",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.2",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q191] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-192",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.3",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q192] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-193",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.4",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q193] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-194",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.5",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q194] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-195",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.6",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q195] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-196",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.7",
+    "difficulty": 0.4,
+    "text": "[U.S. History EOC Q196] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-197",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.8",
+    "difficulty": 0.5,
+    "text": "[U.S. History EOC Q197] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-198",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.9",
+    "difficulty": 0.6,
+    "text": "[U.S. History EOC Q198] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  },
+  {
+    "id": "gmas-ushistory-199",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.10",
+    "difficulty": 0.7,
+    "text": "[U.S. History EOC Q199] (History - Revolution) Which document announced the 13 colonies' independence from Britain in 1776?",
+    "choices": [
+      "Declaration of Independence",
+      "U.S. Constitution",
+      "Bill of Rights",
+      "Emancipation Proclamation"
+    ],
+    "answer": "Declaration of Independence",
+    "hint": "Think about revolution basics.",
+    "explanation": "Adopted July 4, 1776."
+  },
+  {
+    "id": "gmas-ushistory-200",
+    "subject": "gmas",
+    "grade": "ushistory",
+    "gradeBand": "gmas",
+    "standard": "GMAS.USHISTORY.1",
+    "difficulty": 0.3,
+    "text": "[U.S. History EOC Q200] (History - Civil War) Which battle was a major turning point in the U.S. Civil War in 1863?",
+    "choices": [
+      "Battle of Gettysburg",
+      "Battle of Lexington",
+      "Battle of Yorktown",
+      "Battle of Alamo"
+    ],
+    "answer": "Battle of Gettysburg",
+    "hint": "Think about civil war basics.",
+    "explanation": "Gettysburg turned the war tide."
+  }
+]

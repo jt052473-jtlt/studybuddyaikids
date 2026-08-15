@@ -1,0 +1,600 @@
+Q1: [G5 History #1] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A1: Thomas Jefferson
+
+Q2: [G5 History #2] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A2: The Bill of Rights
+
+Q3: [G5 History #3] What was the first permanent English settlement established in North America in 1607?
+A3: Jamestown
+
+Q4: [G5 History #4] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A4: Sequoyah
+
+Q5: [G5 History #5] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A5: The Louisiana Purchase
+
+Q6: [G5 History #6] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A6: The Emancipation Proclamation
+
+Q7: [G5 History #7] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A7: The Equator
+
+Q8: [G5 History #8] What economic term describes a physical item that is manufactured, bought, and sold?
+A8: Goods
+
+Q9: [G5 History #9] What fundamental civic duty do adult American citizens fulfill during government elections?
+A9: Voting
+
+Q10: [G5 History #10] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A10: Dr. Martin Luther King Jr.
+
+Q11: [G5 History #11] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A11: Thomas Jefferson
+
+Q12: [G5 History #12] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A12: The Bill of Rights
+
+Q13: [G5 History #13] What was the first permanent English settlement established in North America in 1607?
+A13: Jamestown
+
+Q14: [G5 History #14] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A14: Sequoyah
+
+Q15: [G5 History #15] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A15: The Louisiana Purchase
+
+Q16: [G5 History #16] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A16: The Emancipation Proclamation
+
+Q17: [G5 History #17] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A17: The Equator
+
+Q18: [G5 History #18] What economic term describes a physical item that is manufactured, bought, and sold?
+A18: Goods
+
+Q19: [G5 History #19] What fundamental civic duty do adult American citizens fulfill during government elections?
+A19: Voting
+
+Q20: [G5 History #20] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A20: Dr. Martin Luther King Jr.
+
+Q21: [G5 History #21] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A21: Thomas Jefferson
+
+Q22: [G5 History #22] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A22: The Bill of Rights
+
+Q23: [G5 History #23] What was the first permanent English settlement established in North America in 1607?
+A23: Jamestown
+
+Q24: [G5 History #24] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A24: Sequoyah
+
+Q25: [G5 History #25] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A25: The Louisiana Purchase
+
+Q26: [G5 History #26] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A26: The Emancipation Proclamation
+
+Q27: [G5 History #27] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A27: The Equator
+
+Q28: [G5 History #28] What economic term describes a physical item that is manufactured, bought, and sold?
+A28: Goods
+
+Q29: [G5 History #29] What fundamental civic duty do adult American citizens fulfill during government elections?
+A29: Voting
+
+Q30: [G5 History #30] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A30: Dr. Martin Luther King Jr.
+
+Q31: [G5 History #31] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A31: Thomas Jefferson
+
+Q32: [G5 History #32] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A32: The Bill of Rights
+
+Q33: [G5 History #33] What was the first permanent English settlement established in North America in 1607?
+A33: Jamestown
+
+Q34: [G5 History #34] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A34: Sequoyah
+
+Q35: [G5 History #35] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A35: The Louisiana Purchase
+
+Q36: [G5 History #36] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A36: The Emancipation Proclamation
+
+Q37: [G5 History #37] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A37: The Equator
+
+Q38: [G5 History #38] What economic term describes a physical item that is manufactured, bought, and sold?
+A38: Goods
+
+Q39: [G5 History #39] What fundamental civic duty do adult American citizens fulfill during government elections?
+A39: Voting
+
+Q40: [G5 History #40] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A40: Dr. Martin Luther King Jr.
+
+Q41: [G5 History #41] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A41: Thomas Jefferson
+
+Q42: [G5 History #42] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A42: The Bill of Rights
+
+Q43: [G5 History #43] What was the first permanent English settlement established in North America in 1607?
+A43: Jamestown
+
+Q44: [G5 History #44] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A44: Sequoyah
+
+Q45: [G5 History #45] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A45: The Louisiana Purchase
+
+Q46: [G5 History #46] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A46: The Emancipation Proclamation
+
+Q47: [G5 History #47] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A47: The Equator
+
+Q48: [G5 History #48] What economic term describes a physical item that is manufactured, bought, and sold?
+A48: Goods
+
+Q49: [G5 History #49] What fundamental civic duty do adult American citizens fulfill during government elections?
+A49: Voting
+
+Q50: [G5 History #50] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A50: Dr. Martin Luther King Jr.
+
+Q51: [G5 History #51] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A51: Thomas Jefferson
+
+Q52: [G5 History #52] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A52: The Bill of Rights
+
+Q53: [G5 History #53] What was the first permanent English settlement established in North America in 1607?
+A53: Jamestown
+
+Q54: [G5 History #54] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A54: Sequoyah
+
+Q55: [G5 History #55] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A55: The Louisiana Purchase
+
+Q56: [G5 History #56] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A56: The Emancipation Proclamation
+
+Q57: [G5 History #57] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A57: The Equator
+
+Q58: [G5 History #58] What economic term describes a physical item that is manufactured, bought, and sold?
+A58: Goods
+
+Q59: [G5 History #59] What fundamental civic duty do adult American citizens fulfill during government elections?
+A59: Voting
+
+Q60: [G5 History #60] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A60: Dr. Martin Luther King Jr.
+
+Q61: [G5 History #61] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A61: Thomas Jefferson
+
+Q62: [G5 History #62] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A62: The Bill of Rights
+
+Q63: [G5 History #63] What was the first permanent English settlement established in North America in 1607?
+A63: Jamestown
+
+Q64: [G5 History #64] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A64: Sequoyah
+
+Q65: [G5 History #65] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A65: The Louisiana Purchase
+
+Q66: [G5 History #66] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A66: The Emancipation Proclamation
+
+Q67: [G5 History #67] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A67: The Equator
+
+Q68: [G5 History #68] What economic term describes a physical item that is manufactured, bought, and sold?
+A68: Goods
+
+Q69: [G5 History #69] What fundamental civic duty do adult American citizens fulfill during government elections?
+A69: Voting
+
+Q70: [G5 History #70] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A70: Dr. Martin Luther King Jr.
+
+Q71: [G5 History #71] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A71: Thomas Jefferson
+
+Q72: [G5 History #72] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A72: The Bill of Rights
+
+Q73: [G5 History #73] What was the first permanent English settlement established in North America in 1607?
+A73: Jamestown
+
+Q74: [G5 History #74] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A74: Sequoyah
+
+Q75: [G5 History #75] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A75: The Louisiana Purchase
+
+Q76: [G5 History #76] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A76: The Emancipation Proclamation
+
+Q77: [G5 History #77] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A77: The Equator
+
+Q78: [G5 History #78] What economic term describes a physical item that is manufactured, bought, and sold?
+A78: Goods
+
+Q79: [G5 History #79] What fundamental civic duty do adult American citizens fulfill during government elections?
+A79: Voting
+
+Q80: [G5 History #80] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A80: Dr. Martin Luther King Jr.
+
+Q81: [G5 History #81] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A81: Thomas Jefferson
+
+Q82: [G5 History #82] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A82: The Bill of Rights
+
+Q83: [G5 History #83] What was the first permanent English settlement established in North America in 1607?
+A83: Jamestown
+
+Q84: [G5 History #84] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A84: Sequoyah
+
+Q85: [G5 History #85] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A85: The Louisiana Purchase
+
+Q86: [G5 History #86] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A86: The Emancipation Proclamation
+
+Q87: [G5 History #87] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A87: The Equator
+
+Q88: [G5 History #88] What economic term describes a physical item that is manufactured, bought, and sold?
+A88: Goods
+
+Q89: [G5 History #89] What fundamental civic duty do adult American citizens fulfill during government elections?
+A89: Voting
+
+Q90: [G5 History #90] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A90: Dr. Martin Luther King Jr.
+
+Q91: [G5 History #91] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A91: Thomas Jefferson
+
+Q92: [G5 History #92] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A92: The Bill of Rights
+
+Q93: [G5 History #93] What was the first permanent English settlement established in North America in 1607?
+A93: Jamestown
+
+Q94: [G5 History #94] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A94: Sequoyah
+
+Q95: [G5 History #95] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A95: The Louisiana Purchase
+
+Q96: [G5 History #96] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A96: The Emancipation Proclamation
+
+Q97: [G5 History #97] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A97: The Equator
+
+Q98: [G5 History #98] What economic term describes a physical item that is manufactured, bought, and sold?
+A98: Goods
+
+Q99: [G5 History #99] What fundamental civic duty do adult American citizens fulfill during government elections?
+A99: Voting
+
+Q100: [G5 History #100] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A100: Dr. Martin Luther King Jr.
+
+Q101: [G5 History #101] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A101: Thomas Jefferson
+
+Q102: [G5 History #102] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A102: The Bill of Rights
+
+Q103: [G5 History #103] What was the first permanent English settlement established in North America in 1607?
+A103: Jamestown
+
+Q104: [G5 History #104] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A104: Sequoyah
+
+Q105: [G5 History #105] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A105: The Louisiana Purchase
+
+Q106: [G5 History #106] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A106: The Emancipation Proclamation
+
+Q107: [G5 History #107] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A107: The Equator
+
+Q108: [G5 History #108] What economic term describes a physical item that is manufactured, bought, and sold?
+A108: Goods
+
+Q109: [G5 History #109] What fundamental civic duty do adult American citizens fulfill during government elections?
+A109: Voting
+
+Q110: [G5 History #110] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A110: Dr. Martin Luther King Jr.
+
+Q111: [G5 History #111] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A111: Thomas Jefferson
+
+Q112: [G5 History #112] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A112: The Bill of Rights
+
+Q113: [G5 History #113] What was the first permanent English settlement established in North America in 1607?
+A113: Jamestown
+
+Q114: [G5 History #114] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A114: Sequoyah
+
+Q115: [G5 History #115] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A115: The Louisiana Purchase
+
+Q116: [G5 History #116] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A116: The Emancipation Proclamation
+
+Q117: [G5 History #117] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A117: The Equator
+
+Q118: [G5 History #118] What economic term describes a physical item that is manufactured, bought, and sold?
+A118: Goods
+
+Q119: [G5 History #119] What fundamental civic duty do adult American citizens fulfill during government elections?
+A119: Voting
+
+Q120: [G5 History #120] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A120: Dr. Martin Luther King Jr.
+
+Q121: [G5 History #121] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A121: Thomas Jefferson
+
+Q122: [G5 History #122] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A122: The Bill of Rights
+
+Q123: [G5 History #123] What was the first permanent English settlement established in North America in 1607?
+A123: Jamestown
+
+Q124: [G5 History #124] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A124: Sequoyah
+
+Q125: [G5 History #125] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A125: The Louisiana Purchase
+
+Q126: [G5 History #126] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A126: The Emancipation Proclamation
+
+Q127: [G5 History #127] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A127: The Equator
+
+Q128: [G5 History #128] What economic term describes a physical item that is manufactured, bought, and sold?
+A128: Goods
+
+Q129: [G5 History #129] What fundamental civic duty do adult American citizens fulfill during government elections?
+A129: Voting
+
+Q130: [G5 History #130] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A130: Dr. Martin Luther King Jr.
+
+Q131: [G5 History #131] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A131: Thomas Jefferson
+
+Q132: [G5 History #132] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A132: The Bill of Rights
+
+Q133: [G5 History #133] What was the first permanent English settlement established in North America in 1607?
+A133: Jamestown
+
+Q134: [G5 History #134] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A134: Sequoyah
+
+Q135: [G5 History #135] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A135: The Louisiana Purchase
+
+Q136: [G5 History #136] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A136: The Emancipation Proclamation
+
+Q137: [G5 History #137] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A137: The Equator
+
+Q138: [G5 History #138] What economic term describes a physical item that is manufactured, bought, and sold?
+A138: Goods
+
+Q139: [G5 History #139] What fundamental civic duty do adult American citizens fulfill during government elections?
+A139: Voting
+
+Q140: [G5 History #140] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A140: Dr. Martin Luther King Jr.
+
+Q141: [G5 History #141] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A141: Thomas Jefferson
+
+Q142: [G5 History #142] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A142: The Bill of Rights
+
+Q143: [G5 History #143] What was the first permanent English settlement established in North America in 1607?
+A143: Jamestown
+
+Q144: [G5 History #144] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A144: Sequoyah
+
+Q145: [G5 History #145] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A145: The Louisiana Purchase
+
+Q146: [G5 History #146] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A146: The Emancipation Proclamation
+
+Q147: [G5 History #147] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A147: The Equator
+
+Q148: [G5 History #148] What economic term describes a physical item that is manufactured, bought, and sold?
+A148: Goods
+
+Q149: [G5 History #149] What fundamental civic duty do adult American citizens fulfill during government elections?
+A149: Voting
+
+Q150: [G5 History #150] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A150: Dr. Martin Luther King Jr.
+
+Q151: [G5 History #151] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A151: Thomas Jefferson
+
+Q152: [G5 History #152] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A152: The Bill of Rights
+
+Q153: [G5 History #153] What was the first permanent English settlement established in North America in 1607?
+A153: Jamestown
+
+Q154: [G5 History #154] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A154: Sequoyah
+
+Q155: [G5 History #155] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A155: The Louisiana Purchase
+
+Q156: [G5 History #156] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A156: The Emancipation Proclamation
+
+Q157: [G5 History #157] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A157: The Equator
+
+Q158: [G5 History #158] What economic term describes a physical item that is manufactured, bought, and sold?
+A158: Goods
+
+Q159: [G5 History #159] What fundamental civic duty do adult American citizens fulfill during government elections?
+A159: Voting
+
+Q160: [G5 History #160] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A160: Dr. Martin Luther King Jr.
+
+Q161: [G5 History #161] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A161: Thomas Jefferson
+
+Q162: [G5 History #162] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A162: The Bill of Rights
+
+Q163: [G5 History #163] What was the first permanent English settlement established in North America in 1607?
+A163: Jamestown
+
+Q164: [G5 History #164] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A164: Sequoyah
+
+Q165: [G5 History #165] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A165: The Louisiana Purchase
+
+Q166: [G5 History #166] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A166: The Emancipation Proclamation
+
+Q167: [G5 History #167] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A167: The Equator
+
+Q168: [G5 History #168] What economic term describes a physical item that is manufactured, bought, and sold?
+A168: Goods
+
+Q169: [G5 History #169] What fundamental civic duty do adult American citizens fulfill during government elections?
+A169: Voting
+
+Q170: [G5 History #170] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A170: Dr. Martin Luther King Jr.
+
+Q171: [G5 History #171] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A171: Thomas Jefferson
+
+Q172: [G5 History #172] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A172: The Bill of Rights
+
+Q173: [G5 History #173] What was the first permanent English settlement established in North America in 1607?
+A173: Jamestown
+
+Q174: [G5 History #174] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A174: Sequoyah
+
+Q175: [G5 History #175] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A175: The Louisiana Purchase
+
+Q176: [G5 History #176] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A176: The Emancipation Proclamation
+
+Q177: [G5 History #177] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A177: The Equator
+
+Q178: [G5 History #178] What economic term describes a physical item that is manufactured, bought, and sold?
+A178: Goods
+
+Q179: [G5 History #179] What fundamental civic duty do adult American citizens fulfill during government elections?
+A179: Voting
+
+Q180: [G5 History #180] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A180: Dr. Martin Luther King Jr.
+
+Q181: [G5 History #181] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A181: Thomas Jefferson
+
+Q182: [G5 History #182] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A182: The Bill of Rights
+
+Q183: [G5 History #183] What was the first permanent English settlement established in North America in 1607?
+A183: Jamestown
+
+Q184: [G5 History #184] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A184: Sequoyah
+
+Q185: [G5 History #185] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A185: The Louisiana Purchase
+
+Q186: [G5 History #186] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A186: The Emancipation Proclamation
+
+Q187: [G5 History #187] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A187: The Equator
+
+Q188: [G5 History #188] What economic term describes a physical item that is manufactured, bought, and sold?
+A188: Goods
+
+Q189: [G5 History #189] What fundamental civic duty do adult American citizens fulfill during government elections?
+A189: Voting
+
+Q190: [G5 History #190] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A190: Dr. Martin Luther King Jr.
+
+Q191: [G5 History #191] Who was the principal author of the Declaration of Independence adopted on July 4, 1776?
+A191: Thomas Jefferson
+
+Q192: [G5 History #192] What are the first ten amendments to the U.S. Constitution that protect individual rights called?
+A192: The Bill of Rights
+
+Q193: [G5 History #193] What was the first permanent English settlement established in North America in 1607?
+A193: Jamestown
+
+Q194: [G5 History #194] Which Cherokee leader developed the written Cherokee syllabary alphabet of 85 symbols?
+A194: Sequoyah
+
+Q195: [G5 History #195] What 1803 land agreement doubled the size of the United States under President Thomas Jefferson?
+A195: The Louisiana Purchase
+
+Q196: [G5 History #196] Which 1863 Lincoln document declared freedom for enslaved people in Confederate states?
+A196: The Emancipation Proclamation
+
+Q197: [G5 History #197] What imaginary horizontal line around the middle of Earth divides it into Northern and Southern Hemispheres?
+A197: The Equator
+
+Q198: [G5 History #198] What economic term describes a physical item that is manufactured, bought, and sold?
+A198: Goods
+
+Q199: [G5 History #199] What fundamental civic duty do adult American citizens fulfill during government elections?
+A199: Voting
+
+Q200: [G5 History #200] Which civil rights leader delivered the famous 'I Have a Dream' speech in Washington D.C. in 1963?
+A200: Dr. Martin Luther King Jr.
+

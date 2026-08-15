@@ -1,0 +1,600 @@
+Q1: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A1: 6.4
+
+Q2: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A2: 7.81
+
+Q3: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A3: 9.22
+
+Q4: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A4: 10.63
+
+Q5: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A5: 12.04
+
+Q6: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A6: 5.0
+
+Q7: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A7: 6.4
+
+Q8: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A8: 7.81
+
+Q9: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A9: 9.22
+
+Q10: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A10: 10.63
+
+Q11: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A11: 12.04
+
+Q12: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A12: 5.0
+
+Q13: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A13: 6.4
+
+Q14: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A14: 7.81
+
+Q15: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A15: 9.22
+
+Q16: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A16: 10.63
+
+Q17: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A17: 12.04
+
+Q18: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A18: 5.0
+
+Q19: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A19: 6.4
+
+Q20: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A20: 7.81
+
+Q21: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A21: 9.22
+
+Q22: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A22: 10.63
+
+Q23: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A23: 12.04
+
+Q24: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A24: 5.0
+
+Q25: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A25: 6.4
+
+Q26: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A26: 7.81
+
+Q27: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A27: 9.22
+
+Q28: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A28: 10.63
+
+Q29: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A29: 12.04
+
+Q30: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A30: 5.0
+
+Q31: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A31: 6.4
+
+Q32: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A32: 7.81
+
+Q33: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A33: 9.22
+
+Q34: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A34: 10.63
+
+Q35: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A35: 12.04
+
+Q36: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A36: 5.0
+
+Q37: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A37: 6.4
+
+Q38: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A38: 7.81
+
+Q39: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A39: 9.22
+
+Q40: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A40: 10.63
+
+Q41: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A41: 12.04
+
+Q42: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A42: 5.0
+
+Q43: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A43: 6.4
+
+Q44: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A44: 7.81
+
+Q45: In right triangle ABC, leg a = 6 and leg b = 7. What is the length of hypotenuse c?
+A45: 9.22
+
+Q46: In right triangle ABC, leg a = 7 and leg b = 8. What is the length of hypotenuse c?
+A46: 10.63
+
+Q47: In right triangle ABC, leg a = 8 and leg b = 9. What is the length of hypotenuse c?
+A47: 12.04
+
+Q48: In right triangle ABC, leg a = 3 and leg b = 4. What is the length of hypotenuse c?
+A48: 5.0
+
+Q49: In right triangle ABC, leg a = 4 and leg b = 5. What is the length of hypotenuse c?
+A49: 6.4
+
+Q50: In right triangle ABC, leg a = 5 and leg b = 6. What is the length of hypotenuse c?
+A50: 7.81
+
+Q51: What is the sum of the interior angles of a convex polygon with 4 sides?
+A51: 360°
+
+Q52: What is the sum of the interior angles of a convex polygon with 5 sides?
+A52: 540°
+
+Q53: What is the sum of the interior angles of a convex polygon with 6 sides?
+A53: 720°
+
+Q54: What is the sum of the interior angles of a convex polygon with 7 sides?
+A54: 900°
+
+Q55: What is the sum of the interior angles of a convex polygon with 3 sides?
+A55: 180°
+
+Q56: What is the sum of the interior angles of a convex polygon with 4 sides?
+A56: 360°
+
+Q57: What is the sum of the interior angles of a convex polygon with 5 sides?
+A57: 540°
+
+Q58: What is the sum of the interior angles of a convex polygon with 6 sides?
+A58: 720°
+
+Q59: What is the sum of the interior angles of a convex polygon with 7 sides?
+A59: 900°
+
+Q60: What is the sum of the interior angles of a convex polygon with 3 sides?
+A60: 180°
+
+Q61: What is the sum of the interior angles of a convex polygon with 4 sides?
+A61: 360°
+
+Q62: What is the sum of the interior angles of a convex polygon with 5 sides?
+A62: 540°
+
+Q63: What is the sum of the interior angles of a convex polygon with 6 sides?
+A63: 720°
+
+Q64: What is the sum of the interior angles of a convex polygon with 7 sides?
+A64: 900°
+
+Q65: What is the sum of the interior angles of a convex polygon with 3 sides?
+A65: 180°
+
+Q66: What is the sum of the interior angles of a convex polygon with 4 sides?
+A66: 360°
+
+Q67: What is the sum of the interior angles of a convex polygon with 5 sides?
+A67: 540°
+
+Q68: What is the sum of the interior angles of a convex polygon with 6 sides?
+A68: 720°
+
+Q69: What is the sum of the interior angles of a convex polygon with 7 sides?
+A69: 900°
+
+Q70: What is the sum of the interior angles of a convex polygon with 3 sides?
+A70: 180°
+
+Q71: What is the sum of the interior angles of a convex polygon with 4 sides?
+A71: 360°
+
+Q72: What is the sum of the interior angles of a convex polygon with 5 sides?
+A72: 540°
+
+Q73: What is the sum of the interior angles of a convex polygon with 6 sides?
+A73: 720°
+
+Q74: What is the sum of the interior angles of a convex polygon with 7 sides?
+A74: 900°
+
+Q75: What is the sum of the interior angles of a convex polygon with 3 sides?
+A75: 180°
+
+Q76: What is the sum of the interior angles of a convex polygon with 4 sides?
+A76: 360°
+
+Q77: What is the sum of the interior angles of a convex polygon with 5 sides?
+A77: 540°
+
+Q78: What is the sum of the interior angles of a convex polygon with 6 sides?
+A78: 720°
+
+Q79: What is the sum of the interior angles of a convex polygon with 7 sides?
+A79: 900°
+
+Q80: What is the sum of the interior angles of a convex polygon with 3 sides?
+A80: 180°
+
+Q81: What is the sum of the interior angles of a convex polygon with 4 sides?
+A81: 360°
+
+Q82: What is the sum of the interior angles of a convex polygon with 5 sides?
+A82: 540°
+
+Q83: What is the sum of the interior angles of a convex polygon with 6 sides?
+A83: 720°
+
+Q84: What is the sum of the interior angles of a convex polygon with 7 sides?
+A84: 900°
+
+Q85: What is the sum of the interior angles of a convex polygon with 3 sides?
+A85: 180°
+
+Q86: What is the sum of the interior angles of a convex polygon with 4 sides?
+A86: 360°
+
+Q87: What is the sum of the interior angles of a convex polygon with 5 sides?
+A87: 540°
+
+Q88: What is the sum of the interior angles of a convex polygon with 6 sides?
+A88: 720°
+
+Q89: What is the sum of the interior angles of a convex polygon with 7 sides?
+A89: 900°
+
+Q90: What is the sum of the interior angles of a convex polygon with 3 sides?
+A90: 180°
+
+Q91: What is the sum of the interior angles of a convex polygon with 4 sides?
+A91: 360°
+
+Q92: What is the sum of the interior angles of a convex polygon with 5 sides?
+A92: 540°
+
+Q93: What is the sum of the interior angles of a convex polygon with 6 sides?
+A93: 720°
+
+Q94: What is the sum of the interior angles of a convex polygon with 7 sides?
+A94: 900°
+
+Q95: What is the sum of the interior angles of a convex polygon with 3 sides?
+A95: 180°
+
+Q96: What is the sum of the interior angles of a convex polygon with 4 sides?
+A96: 360°
+
+Q97: What is the sum of the interior angles of a convex polygon with 5 sides?
+A97: 540°
+
+Q98: What is the sum of the interior angles of a convex polygon with 6 sides?
+A98: 720°
+
+Q99: What is the sum of the interior angles of a convex polygon with 7 sides?
+A99: 900°
+
+Q100: What is the sum of the interior angles of a convex polygon with 3 sides?
+A100: 180°
+
+Q101: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A101: 523.6 cm³
+
+Q102: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A102: 904.78 cm³
+
+Q103: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A103: 1436.75 cm³
+
+Q104: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A104: 2144.66 cm³
+
+Q105: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A105: 33.51 cm³
+
+Q106: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A106: 113.1 cm³
+
+Q107: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A107: 268.08 cm³
+
+Q108: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A108: 523.6 cm³
+
+Q109: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A109: 904.78 cm³
+
+Q110: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A110: 1436.75 cm³
+
+Q111: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A111: 2144.66 cm³
+
+Q112: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A112: 33.51 cm³
+
+Q113: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A113: 113.1 cm³
+
+Q114: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A114: 268.08 cm³
+
+Q115: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A115: 523.6 cm³
+
+Q116: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A116: 904.78 cm³
+
+Q117: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A117: 1436.75 cm³
+
+Q118: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A118: 2144.66 cm³
+
+Q119: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A119: 33.51 cm³
+
+Q120: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A120: 113.1 cm³
+
+Q121: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A121: 268.08 cm³
+
+Q122: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A122: 523.6 cm³
+
+Q123: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A123: 904.78 cm³
+
+Q124: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A124: 1436.75 cm³
+
+Q125: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A125: 2144.66 cm³
+
+Q126: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A126: 33.51 cm³
+
+Q127: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A127: 113.1 cm³
+
+Q128: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A128: 268.08 cm³
+
+Q129: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A129: 523.6 cm³
+
+Q130: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A130: 904.78 cm³
+
+Q131: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A131: 1436.75 cm³
+
+Q132: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A132: 2144.66 cm³
+
+Q133: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A133: 33.51 cm³
+
+Q134: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A134: 113.1 cm³
+
+Q135: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A135: 268.08 cm³
+
+Q136: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A136: 523.6 cm³
+
+Q137: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A137: 904.78 cm³
+
+Q138: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A138: 1436.75 cm³
+
+Q139: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A139: 2144.66 cm³
+
+Q140: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A140: 33.51 cm³
+
+Q141: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A141: 113.1 cm³
+
+Q142: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A142: 268.08 cm³
+
+Q143: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A143: 523.6 cm³
+
+Q144: Find the volume of a sphere with radius r = 6 cm (use V = 4/3 π r³).
+A144: 904.78 cm³
+
+Q145: Find the volume of a sphere with radius r = 7 cm (use V = 4/3 π r³).
+A145: 1436.75 cm³
+
+Q146: Find the volume of a sphere with radius r = 8 cm (use V = 4/3 π r³).
+A146: 2144.66 cm³
+
+Q147: Find the volume of a sphere with radius r = 2 cm (use V = 4/3 π r³).
+A147: 33.51 cm³
+
+Q148: Find the volume of a sphere with radius r = 3 cm (use V = 4/3 π r³).
+A148: 113.1 cm³
+
+Q149: Find the volume of a sphere with radius r = 4 cm (use V = 4/3 π r³).
+A149: 268.08 cm³
+
+Q150: Find the volume of a sphere with radius r = 5 cm (use V = 4/3 π r³).
+A150: 523.6 cm³
+
+Q151: Convert an angle of 60° into radians in terms of π.
+A151: 2π/6
+
+Q152: Convert an angle of 90° into radians in terms of π.
+A152: π/2
+
+Q153: Convert an angle of 120° into radians in terms of π.
+A153: 4π/6
+
+Q154: Convert an angle of 150° into radians in terms of π.
+A154: 5π/6
+
+Q155: Convert an angle of 180° into radians in terms of π.
+A155: π
+
+Q156: Convert an angle of 30° into radians in terms of π.
+A156: 1π/6
+
+Q157: Convert an angle of 60° into radians in terms of π.
+A157: 2π/6
+
+Q158: Convert an angle of 90° into radians in terms of π.
+A158: π/2
+
+Q159: Convert an angle of 120° into radians in terms of π.
+A159: 4π/6
+
+Q160: Convert an angle of 150° into radians in terms of π.
+A160: 5π/6
+
+Q161: Convert an angle of 180° into radians in terms of π.
+A161: π
+
+Q162: Convert an angle of 30° into radians in terms of π.
+A162: 1π/6
+
+Q163: Convert an angle of 60° into radians in terms of π.
+A163: 2π/6
+
+Q164: Convert an angle of 90° into radians in terms of π.
+A164: π/2
+
+Q165: Convert an angle of 120° into radians in terms of π.
+A165: 4π/6
+
+Q166: Convert an angle of 150° into radians in terms of π.
+A166: 5π/6
+
+Q167: Convert an angle of 180° into radians in terms of π.
+A167: π
+
+Q168: Convert an angle of 30° into radians in terms of π.
+A168: 1π/6
+
+Q169: Convert an angle of 60° into radians in terms of π.
+A169: 2π/6
+
+Q170: Convert an angle of 90° into radians in terms of π.
+A170: π/2
+
+Q171: Convert an angle of 120° into radians in terms of π.
+A171: 4π/6
+
+Q172: Convert an angle of 150° into radians in terms of π.
+A172: 5π/6
+
+Q173: Convert an angle of 180° into radians in terms of π.
+A173: π
+
+Q174: Convert an angle of 30° into radians in terms of π.
+A174: 1π/6
+
+Q175: Convert an angle of 60° into radians in terms of π.
+A175: 2π/6
+
+Q176: Convert an angle of 90° into radians in terms of π.
+A176: π/2
+
+Q177: Convert an angle of 120° into radians in terms of π.
+A177: 4π/6
+
+Q178: Convert an angle of 150° into radians in terms of π.
+A178: 5π/6
+
+Q179: Convert an angle of 180° into radians in terms of π.
+A179: π
+
+Q180: Convert an angle of 30° into radians in terms of π.
+A180: 1π/6
+
+Q181: Convert an angle of 60° into radians in terms of π.
+A181: 2π/6
+
+Q182: Convert an angle of 90° into radians in terms of π.
+A182: π/2
+
+Q183: Convert an angle of 120° into radians in terms of π.
+A183: 4π/6
+
+Q184: Convert an angle of 150° into radians in terms of π.
+A184: 5π/6
+
+Q185: Convert an angle of 180° into radians in terms of π.
+A185: π
+
+Q186: Convert an angle of 30° into radians in terms of π.
+A186: 1π/6
+
+Q187: Convert an angle of 60° into radians in terms of π.
+A187: 2π/6
+
+Q188: Convert an angle of 90° into radians in terms of π.
+A188: π/2
+
+Q189: Convert an angle of 120° into radians in terms of π.
+A189: 4π/6
+
+Q190: Convert an angle of 150° into radians in terms of π.
+A190: 5π/6
+
+Q191: Convert an angle of 180° into radians in terms of π.
+A191: π
+
+Q192: Convert an angle of 30° into radians in terms of π.
+A192: 1π/6
+
+Q193: Convert an angle of 60° into radians in terms of π.
+A193: 2π/6
+
+Q194: Convert an angle of 90° into radians in terms of π.
+A194: π/2
+
+Q195: Convert an angle of 120° into radians in terms of π.
+A195: 4π/6
+
+Q196: Convert an angle of 150° into radians in terms of π.
+A196: 5π/6
+
+Q197: Convert an angle of 180° into radians in terms of π.
+A197: π
+
+Q198: Convert an angle of 30° into radians in terms of π.
+A198: 1π/6
+
+Q199: Convert an angle of 60° into radians in terms of π.
+A199: 2π/6
+
+Q200: Convert an angle of 90° into radians in terms of π.
+A200: π/2
+

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-grade7-001",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-002",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-003",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q3] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-004",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q4] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-005",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q5] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-006",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q6] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-007",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q7] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-008",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q8] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-009",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q9] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-010",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q10] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-011",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q11] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-012",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q12] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-013",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q13] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-014",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q14] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-015",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q15] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-016",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q16] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-017",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q17] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-018",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q18] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-019",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q19] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-020",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q20] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-021",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q21] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-022",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q22] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-023",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q23] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-024",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q24] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-025",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q25] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-026",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q26] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-027",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q27] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-028",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q28] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-029",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q29] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-030",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q30] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-031",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q31] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-032",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q32] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-033",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q33] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-034",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q34] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-035",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q35] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-036",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q36] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-037",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q37] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-038",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q38] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-039",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q39] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-040",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q40] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-041",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q41] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-042",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q42] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-043",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q43] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-044",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q44] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-045",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q45] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-046",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q46] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-047",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q47] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-048",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q48] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-049",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q49] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-050",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q50] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-051",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q51] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-052",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q52] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-053",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q53] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-054",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q54] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-055",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q55] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-056",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q56] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-057",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q57] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-058",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q58] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-059",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q59] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-060",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q60] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-061",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q61] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-062",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q62] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-063",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q63] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-064",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q64] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-065",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q65] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-066",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q66] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-067",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q67] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-068",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q68] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-069",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q69] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-070",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q70] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-071",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q71] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-072",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q72] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-073",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q73] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-074",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q74] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-075",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q75] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-076",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q76] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-077",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q77] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-078",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q78] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-079",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q79] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-080",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q80] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-081",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q81] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-082",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q82] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-083",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q83] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-084",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q84] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-085",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q85] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-086",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q86] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-087",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q87] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-088",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q88] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-089",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q89] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-090",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q90] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-091",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q91] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-092",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q92] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-093",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q93] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-094",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q94] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-095",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q95] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-096",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q96] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-097",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q97] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-098",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q98] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-099",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q99] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-100",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q100] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-101",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q101] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-102",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q102] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-103",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q103] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-104",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q104] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-105",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q105] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-106",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q106] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-107",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q107] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-108",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q108] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-109",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q109] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-110",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q110] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-111",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q111] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-112",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q112] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-113",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q113] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-114",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q114] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-115",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q115] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-116",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q116] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-117",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q117] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-118",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q118] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-119",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q119] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-120",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q120] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-121",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q121] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-122",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q122] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-123",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q123] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-124",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q124] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-125",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q125] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-126",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q126] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-127",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q127] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-128",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q128] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-129",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q129] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-130",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q130] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-131",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q131] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-132",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q132] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-133",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q133] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-134",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q134] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-135",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q135] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-136",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q136] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-137",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q137] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-138",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q138] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-139",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q139] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-140",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q140] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-141",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q141] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-142",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q142] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-143",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q143] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-144",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q144] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-145",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q145] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-146",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q146] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-147",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q147] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-148",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q148] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-149",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q149] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-150",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q150] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-151",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q151] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-152",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q152] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-153",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q153] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-154",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q154] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-155",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q155] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-156",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q156] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-157",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q157] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-158",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q158] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-159",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q159] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-160",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q160] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-161",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q161] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-162",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q162] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-163",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q163] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-164",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q164] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-165",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q165] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-166",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q166] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-167",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q167] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-168",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q168] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-169",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q169] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-170",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q170] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-171",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q171] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-172",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q172] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-173",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q173] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-174",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q174] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-175",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q175] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-176",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q176] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-177",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q177] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-178",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q178] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-179",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q179] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-180",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q180] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-181",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q181] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-182",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q182] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-183",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q183] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-184",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q184] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-185",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q185] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-186",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q186] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-187",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q187] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-188",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q188] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-189",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q189] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-190",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q190] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-191",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.2",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q191] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-192",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.3",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q192] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-193",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.4",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q193] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-194",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.5",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q194] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-195",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.6",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q195] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-196",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.7",
+    "difficulty": 0.4,
+    "text": "[Grade 7 GMAS Q196] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-197",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.8",
+    "difficulty": 0.5,
+    "text": "[Grade 7 GMAS Q197] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-198",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.9",
+    "difficulty": 0.6,
+    "text": "[Grade 7 GMAS Q198] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  },
+  {
+    "id": "gmas-grade7-199",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.10",
+    "difficulty": 0.7,
+    "text": "[Grade 7 GMAS Q199] (Math - Probability) What is the probability of flipping a fair coin and landing on heads?",
+    "choices": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Think about probability basics.",
+    "explanation": "Coin has 2 sides, 1 head -> 1/2."
+  },
+  {
+    "id": "gmas-grade7-200",
+    "subject": "gmas",
+    "grade": "grade7",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE7.1",
+    "difficulty": 0.3,
+    "text": "[Grade 7 GMAS Q200] (ELA - Author's Purpose) Why would an author write a persuasive essay?",
+    "choices": [
+      "To convince the reader",
+      "To entertain with a tale",
+      "To explain a science lab",
+      "To list a recipe"
+    ],
+    "answer": "To convince the reader",
+    "hint": "Think about author's purpose basics.",
+    "explanation": "Persuasive writing aims to convince."
+  }
+]

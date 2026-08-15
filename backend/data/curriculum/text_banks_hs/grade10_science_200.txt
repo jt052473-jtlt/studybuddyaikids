@@ -1,0 +1,600 @@
+Q1: [G10 Science #1] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A1: Electron
+
+Q2: [G10 Science #2] What table organizes chemical elements by increasing atomic number and similar properties?
+A2: Periodic Table
+
+Q3: [G10 Science #3] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A3: Covalent bond
+
+Q4: [G10 Science #4] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A4: pH scale
+
+Q5: [G10 Science #5] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A5: Gas
+
+Q6: [G10 Science #6] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A6: Electron
+
+Q7: [G10 Science #7] What table organizes chemical elements by increasing atomic number and similar properties?
+A7: Periodic Table
+
+Q8: [G10 Science #8] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A8: Covalent bond
+
+Q9: [G10 Science #9] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A9: pH scale
+
+Q10: [G10 Science #10] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A10: Gas
+
+Q11: [G10 Science #11] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A11: Electron
+
+Q12: [G10 Science #12] What table organizes chemical elements by increasing atomic number and similar properties?
+A12: Periodic Table
+
+Q13: [G10 Science #13] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A13: Covalent bond
+
+Q14: [G10 Science #14] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A14: pH scale
+
+Q15: [G10 Science #15] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A15: Gas
+
+Q16: [G10 Science #16] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A16: Electron
+
+Q17: [G10 Science #17] What table organizes chemical elements by increasing atomic number and similar properties?
+A17: Periodic Table
+
+Q18: [G10 Science #18] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A18: Covalent bond
+
+Q19: [G10 Science #19] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A19: pH scale
+
+Q20: [G10 Science #20] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A20: Gas
+
+Q21: [G10 Science #21] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A21: Electron
+
+Q22: [G10 Science #22] What table organizes chemical elements by increasing atomic number and similar properties?
+A22: Periodic Table
+
+Q23: [G10 Science #23] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A23: Covalent bond
+
+Q24: [G10 Science #24] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A24: pH scale
+
+Q25: [G10 Science #25] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A25: Gas
+
+Q26: [G10 Science #26] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A26: Electron
+
+Q27: [G10 Science #27] What table organizes chemical elements by increasing atomic number and similar properties?
+A27: Periodic Table
+
+Q28: [G10 Science #28] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A28: Covalent bond
+
+Q29: [G10 Science #29] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A29: pH scale
+
+Q30: [G10 Science #30] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A30: Gas
+
+Q31: [G10 Science #31] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A31: Electron
+
+Q32: [G10 Science #32] What table organizes chemical elements by increasing atomic number and similar properties?
+A32: Periodic Table
+
+Q33: [G10 Science #33] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A33: Covalent bond
+
+Q34: [G10 Science #34] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A34: pH scale
+
+Q35: [G10 Science #35] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A35: Gas
+
+Q36: [G10 Science #36] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A36: Electron
+
+Q37: [G10 Science #37] What table organizes chemical elements by increasing atomic number and similar properties?
+A37: Periodic Table
+
+Q38: [G10 Science #38] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A38: Covalent bond
+
+Q39: [G10 Science #39] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A39: pH scale
+
+Q40: [G10 Science #40] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A40: Gas
+
+Q41: [G10 Science #41] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A41: Electron
+
+Q42: [G10 Science #42] What table organizes chemical elements by increasing atomic number and similar properties?
+A42: Periodic Table
+
+Q43: [G10 Science #43] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A43: Covalent bond
+
+Q44: [G10 Science #44] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A44: pH scale
+
+Q45: [G10 Science #45] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A45: Gas
+
+Q46: [G10 Science #46] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A46: Electron
+
+Q47: [G10 Science #47] What table organizes chemical elements by increasing atomic number and similar properties?
+A47: Periodic Table
+
+Q48: [G10 Science #48] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A48: Covalent bond
+
+Q49: [G10 Science #49] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A49: pH scale
+
+Q50: [G10 Science #50] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A50: Gas
+
+Q51: [G10 Science #51] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A51: Electron
+
+Q52: [G10 Science #52] What table organizes chemical elements by increasing atomic number and similar properties?
+A52: Periodic Table
+
+Q53: [G10 Science #53] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A53: Covalent bond
+
+Q54: [G10 Science #54] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A54: pH scale
+
+Q55: [G10 Science #55] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A55: Gas
+
+Q56: [G10 Science #56] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A56: Electron
+
+Q57: [G10 Science #57] What table organizes chemical elements by increasing atomic number and similar properties?
+A57: Periodic Table
+
+Q58: [G10 Science #58] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A58: Covalent bond
+
+Q59: [G10 Science #59] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A59: pH scale
+
+Q60: [G10 Science #60] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A60: Gas
+
+Q61: [G10 Science #61] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A61: Electron
+
+Q62: [G10 Science #62] What table organizes chemical elements by increasing atomic number and similar properties?
+A62: Periodic Table
+
+Q63: [G10 Science #63] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A63: Covalent bond
+
+Q64: [G10 Science #64] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A64: pH scale
+
+Q65: [G10 Science #65] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A65: Gas
+
+Q66: [G10 Science #66] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A66: Electron
+
+Q67: [G10 Science #67] What table organizes chemical elements by increasing atomic number and similar properties?
+A67: Periodic Table
+
+Q68: [G10 Science #68] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A68: Covalent bond
+
+Q69: [G10 Science #69] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A69: pH scale
+
+Q70: [G10 Science #70] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A70: Gas
+
+Q71: [G10 Science #71] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A71: Electron
+
+Q72: [G10 Science #72] What table organizes chemical elements by increasing atomic number and similar properties?
+A72: Periodic Table
+
+Q73: [G10 Science #73] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A73: Covalent bond
+
+Q74: [G10 Science #74] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A74: pH scale
+
+Q75: [G10 Science #75] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A75: Gas
+
+Q76: [G10 Science #76] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A76: Electron
+
+Q77: [G10 Science #77] What table organizes chemical elements by increasing atomic number and similar properties?
+A77: Periodic Table
+
+Q78: [G10 Science #78] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A78: Covalent bond
+
+Q79: [G10 Science #79] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A79: pH scale
+
+Q80: [G10 Science #80] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A80: Gas
+
+Q81: [G10 Science #81] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A81: Electron
+
+Q82: [G10 Science #82] What table organizes chemical elements by increasing atomic number and similar properties?
+A82: Periodic Table
+
+Q83: [G10 Science #83] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A83: Covalent bond
+
+Q84: [G10 Science #84] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A84: pH scale
+
+Q85: [G10 Science #85] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A85: Gas
+
+Q86: [G10 Science #86] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A86: Electron
+
+Q87: [G10 Science #87] What table organizes chemical elements by increasing atomic number and similar properties?
+A87: Periodic Table
+
+Q88: [G10 Science #88] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A88: Covalent bond
+
+Q89: [G10 Science #89] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A89: pH scale
+
+Q90: [G10 Science #90] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A90: Gas
+
+Q91: [G10 Science #91] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A91: Electron
+
+Q92: [G10 Science #92] What table organizes chemical elements by increasing atomic number and similar properties?
+A92: Periodic Table
+
+Q93: [G10 Science #93] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A93: Covalent bond
+
+Q94: [G10 Science #94] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A94: pH scale
+
+Q95: [G10 Science #95] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A95: Gas
+
+Q96: [G10 Science #96] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A96: Electron
+
+Q97: [G10 Science #97] What table organizes chemical elements by increasing atomic number and similar properties?
+A97: Periodic Table
+
+Q98: [G10 Science #98] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A98: Covalent bond
+
+Q99: [G10 Science #99] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A99: pH scale
+
+Q100: [G10 Science #100] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A100: Gas
+
+Q101: [G10 Science #101] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A101: Electron
+
+Q102: [G10 Science #102] What table organizes chemical elements by increasing atomic number and similar properties?
+A102: Periodic Table
+
+Q103: [G10 Science #103] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A103: Covalent bond
+
+Q104: [G10 Science #104] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A104: pH scale
+
+Q105: [G10 Science #105] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A105: Gas
+
+Q106: [G10 Science #106] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A106: Electron
+
+Q107: [G10 Science #107] What table organizes chemical elements by increasing atomic number and similar properties?
+A107: Periodic Table
+
+Q108: [G10 Science #108] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A108: Covalent bond
+
+Q109: [G10 Science #109] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A109: pH scale
+
+Q110: [G10 Science #110] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A110: Gas
+
+Q111: [G10 Science #111] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A111: Electron
+
+Q112: [G10 Science #112] What table organizes chemical elements by increasing atomic number and similar properties?
+A112: Periodic Table
+
+Q113: [G10 Science #113] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A113: Covalent bond
+
+Q114: [G10 Science #114] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A114: pH scale
+
+Q115: [G10 Science #115] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A115: Gas
+
+Q116: [G10 Science #116] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A116: Electron
+
+Q117: [G10 Science #117] What table organizes chemical elements by increasing atomic number and similar properties?
+A117: Periodic Table
+
+Q118: [G10 Science #118] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A118: Covalent bond
+
+Q119: [G10 Science #119] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A119: pH scale
+
+Q120: [G10 Science #120] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A120: Gas
+
+Q121: [G10 Science #121] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A121: Electron
+
+Q122: [G10 Science #122] What table organizes chemical elements by increasing atomic number and similar properties?
+A122: Periodic Table
+
+Q123: [G10 Science #123] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A123: Covalent bond
+
+Q124: [G10 Science #124] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A124: pH scale
+
+Q125: [G10 Science #125] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A125: Gas
+
+Q126: [G10 Science #126] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A126: Electron
+
+Q127: [G10 Science #127] What table organizes chemical elements by increasing atomic number and similar properties?
+A127: Periodic Table
+
+Q128: [G10 Science #128] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A128: Covalent bond
+
+Q129: [G10 Science #129] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A129: pH scale
+
+Q130: [G10 Science #130] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A130: Gas
+
+Q131: [G10 Science #131] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A131: Electron
+
+Q132: [G10 Science #132] What table organizes chemical elements by increasing atomic number and similar properties?
+A132: Periodic Table
+
+Q133: [G10 Science #133] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A133: Covalent bond
+
+Q134: [G10 Science #134] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A134: pH scale
+
+Q135: [G10 Science #135] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A135: Gas
+
+Q136: [G10 Science #136] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A136: Electron
+
+Q137: [G10 Science #137] What table organizes chemical elements by increasing atomic number and similar properties?
+A137: Periodic Table
+
+Q138: [G10 Science #138] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A138: Covalent bond
+
+Q139: [G10 Science #139] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A139: pH scale
+
+Q140: [G10 Science #140] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A140: Gas
+
+Q141: [G10 Science #141] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A141: Electron
+
+Q142: [G10 Science #142] What table organizes chemical elements by increasing atomic number and similar properties?
+A142: Periodic Table
+
+Q143: [G10 Science #143] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A143: Covalent bond
+
+Q144: [G10 Science #144] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A144: pH scale
+
+Q145: [G10 Science #145] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A145: Gas
+
+Q146: [G10 Science #146] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A146: Electron
+
+Q147: [G10 Science #147] What table organizes chemical elements by increasing atomic number and similar properties?
+A147: Periodic Table
+
+Q148: [G10 Science #148] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A148: Covalent bond
+
+Q149: [G10 Science #149] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A149: pH scale
+
+Q150: [G10 Science #150] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A150: Gas
+
+Q151: [G10 Science #151] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A151: Electron
+
+Q152: [G10 Science #152] What table organizes chemical elements by increasing atomic number and similar properties?
+A152: Periodic Table
+
+Q153: [G10 Science #153] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A153: Covalent bond
+
+Q154: [G10 Science #154] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A154: pH scale
+
+Q155: [G10 Science #155] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A155: Gas
+
+Q156: [G10 Science #156] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A156: Electron
+
+Q157: [G10 Science #157] What table organizes chemical elements by increasing atomic number and similar properties?
+A157: Periodic Table
+
+Q158: [G10 Science #158] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A158: Covalent bond
+
+Q159: [G10 Science #159] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A159: pH scale
+
+Q160: [G10 Science #160] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A160: Gas
+
+Q161: [G10 Science #161] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A161: Electron
+
+Q162: [G10 Science #162] What table organizes chemical elements by increasing atomic number and similar properties?
+A162: Periodic Table
+
+Q163: [G10 Science #163] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A163: Covalent bond
+
+Q164: [G10 Science #164] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A164: pH scale
+
+Q165: [G10 Science #165] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A165: Gas
+
+Q166: [G10 Science #166] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A166: Electron
+
+Q167: [G10 Science #167] What table organizes chemical elements by increasing atomic number and similar properties?
+A167: Periodic Table
+
+Q168: [G10 Science #168] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A168: Covalent bond
+
+Q169: [G10 Science #169] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A169: pH scale
+
+Q170: [G10 Science #170] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A170: Gas
+
+Q171: [G10 Science #171] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A171: Electron
+
+Q172: [G10 Science #172] What table organizes chemical elements by increasing atomic number and similar properties?
+A172: Periodic Table
+
+Q173: [G10 Science #173] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A173: Covalent bond
+
+Q174: [G10 Science #174] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A174: pH scale
+
+Q175: [G10 Science #175] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A175: Gas
+
+Q176: [G10 Science #176] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A176: Electron
+
+Q177: [G10 Science #177] What table organizes chemical elements by increasing atomic number and similar properties?
+A177: Periodic Table
+
+Q178: [G10 Science #178] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A178: Covalent bond
+
+Q179: [G10 Science #179] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A179: pH scale
+
+Q180: [G10 Science #180] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A180: Gas
+
+Q181: [G10 Science #181] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A181: Electron
+
+Q182: [G10 Science #182] What table organizes chemical elements by increasing atomic number and similar properties?
+A182: Periodic Table
+
+Q183: [G10 Science #183] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A183: Covalent bond
+
+Q184: [G10 Science #184] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A184: pH scale
+
+Q185: [G10 Science #185] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A185: Gas
+
+Q186: [G10 Science #186] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A186: Electron
+
+Q187: [G10 Science #187] What table organizes chemical elements by increasing atomic number and similar properties?
+A187: Periodic Table
+
+Q188: [G10 Science #188] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A188: Covalent bond
+
+Q189: [G10 Science #189] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A189: pH scale
+
+Q190: [G10 Science #190] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A190: Gas
+
+Q191: [G10 Science #191] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A191: Electron
+
+Q192: [G10 Science #192] What table organizes chemical elements by increasing atomic number and similar properties?
+A192: Periodic Table
+
+Q193: [G10 Science #193] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A193: Covalent bond
+
+Q194: [G10 Science #194] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A194: pH scale
+
+Q195: [G10 Science #195] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A195: Gas
+
+Q196: [G10 Science #196] What subatomic particle carries a negative electrical charge and orbits the atomic nucleus?
+A196: Electron
+
+Q197: [G10 Science #197] What table organizes chemical elements by increasing atomic number and similar properties?
+A197: Periodic Table
+
+Q198: [G10 Science #198] What type of chemical bond involves the sharing of electron pairs between nonmetal atoms?
+A198: Covalent bond
+
+Q199: [G10 Science #199] What is the measure of hydrogen ion concentration in a solution used to determine acidity or alkalinity?
+A199: pH scale
+
+Q200: [G10 Science #200] What state of matter has neither a definite shape nor a definite volume and expands to fill its container?
+A200: Gas
+

@@ -1,0 +1,600 @@
+Q1: If y is proportional to x with constant k = 4, find y when x = 3.
+A1: 12
+
+Q2: If y is proportional to x with constant k = 5, find y when x = 4.
+A2: 20
+
+Q3: If y is proportional to x with constant k = 6, find y when x = 5.
+A3: 30
+
+Q4: If y is proportional to x with constant k = 7, find y when x = 6.
+A4: 42
+
+Q5: If y is proportional to x with constant k = 3, find y when x = 7.
+A5: 21
+
+Q6: If y is proportional to x with constant k = 4, find y when x = 8.
+A6: 32
+
+Q7: If y is proportional to x with constant k = 5, find y when x = 9.
+A7: 45
+
+Q8: If y is proportional to x with constant k = 6, find y when x = 2.
+A8: 12
+
+Q9: If y is proportional to x with constant k = 7, find y when x = 3.
+A9: 21
+
+Q10: If y is proportional to x with constant k = 3, find y when x = 4.
+A10: 12
+
+Q11: If y is proportional to x with constant k = 4, find y when x = 5.
+A11: 20
+
+Q12: If y is proportional to x with constant k = 5, find y when x = 6.
+A12: 30
+
+Q13: If y is proportional to x with constant k = 6, find y when x = 7.
+A13: 42
+
+Q14: If y is proportional to x with constant k = 7, find y when x = 8.
+A14: 56
+
+Q15: If y is proportional to x with constant k = 3, find y when x = 9.
+A15: 27
+
+Q16: If y is proportional to x with constant k = 4, find y when x = 2.
+A16: 8
+
+Q17: If y is proportional to x with constant k = 5, find y when x = 3.
+A17: 15
+
+Q18: If y is proportional to x with constant k = 6, find y when x = 4.
+A18: 24
+
+Q19: If y is proportional to x with constant k = 7, find y when x = 5.
+A19: 35
+
+Q20: If y is proportional to x with constant k = 3, find y when x = 6.
+A20: 18
+
+Q21: If y is proportional to x with constant k = 4, find y when x = 7.
+A21: 28
+
+Q22: If y is proportional to x with constant k = 5, find y when x = 8.
+A22: 40
+
+Q23: If y is proportional to x with constant k = 6, find y when x = 9.
+A23: 54
+
+Q24: If y is proportional to x with constant k = 7, find y when x = 2.
+A24: 14
+
+Q25: If y is proportional to x with constant k = 3, find y when x = 3.
+A25: 9
+
+Q26: If y is proportional to x with constant k = 4, find y when x = 4.
+A26: 16
+
+Q27: If y is proportional to x with constant k = 5, find y when x = 5.
+A27: 25
+
+Q28: If y is proportional to x with constant k = 6, find y when x = 6.
+A28: 36
+
+Q29: If y is proportional to x with constant k = 7, find y when x = 7.
+A29: 49
+
+Q30: If y is proportional to x with constant k = 3, find y when x = 8.
+A30: 24
+
+Q31: If y is proportional to x with constant k = 4, find y when x = 9.
+A31: 36
+
+Q32: If y is proportional to x with constant k = 5, find y when x = 2.
+A32: 10
+
+Q33: If y is proportional to x with constant k = 6, find y when x = 3.
+A33: 18
+
+Q34: If y is proportional to x with constant k = 7, find y when x = 4.
+A34: 28
+
+Q35: If y is proportional to x with constant k = 3, find y when x = 5.
+A35: 15
+
+Q36: If y is proportional to x with constant k = 4, find y when x = 6.
+A36: 24
+
+Q37: If y is proportional to x with constant k = 5, find y when x = 7.
+A37: 35
+
+Q38: If y is proportional to x with constant k = 6, find y when x = 8.
+A38: 48
+
+Q39: If y is proportional to x with constant k = 7, find y when x = 9.
+A39: 63
+
+Q40: If y is proportional to x with constant k = 3, find y when x = 2.
+A40: 6
+
+Q41: Evaluate: -13 + 6
+A41: -7
+
+Q42: Evaluate: -14 + 7
+A42: -7
+
+Q43: Evaluate: -15 + 8
+A43: -7
+
+Q44: Evaluate: -16 + 9
+A44: -7
+
+Q45: Evaluate: -2 + 10
+A45: 8
+
+Q46: Evaluate: -3 + 11
+A46: 8
+
+Q47: Evaluate: -4 + 12
+A47: 8
+
+Q48: Evaluate: -5 + 13
+A48: 8
+
+Q49: Evaluate: -6 + 14
+A49: 8
+
+Q50: Evaluate: -7 + 15
+A50: 8
+
+Q51: Evaluate: -8 + 16
+A51: 8
+
+Q52: Evaluate: -9 + 17
+A52: 8
+
+Q53: Evaluate: -10 + 18
+A53: 8
+
+Q54: Evaluate: -11 + 19
+A54: 8
+
+Q55: Evaluate: -12 + 20
+A55: 8
+
+Q56: Evaluate: -13 + 21
+A56: 8
+
+Q57: Evaluate: -14 + 22
+A57: 8
+
+Q58: Evaluate: -15 + 23
+A58: 8
+
+Q59: Evaluate: -16 + 24
+A59: 8
+
+Q60: Evaluate: -2 + 5
+A60: 3
+
+Q61: Evaluate: -3 + 6
+A61: 3
+
+Q62: Evaluate: -4 + 7
+A62: 3
+
+Q63: Evaluate: -5 + 8
+A63: 3
+
+Q64: Evaluate: -6 + 9
+A64: 3
+
+Q65: Evaluate: -7 + 10
+A65: 3
+
+Q66: Evaluate: -8 + 11
+A66: 3
+
+Q67: Evaluate: -9 + 12
+A67: 3
+
+Q68: Evaluate: -10 + 13
+A68: 3
+
+Q69: Evaluate: -11 + 14
+A69: 3
+
+Q70: Evaluate: -12 + 15
+A70: 3
+
+Q71: Evaluate: -13 + 16
+A71: 3
+
+Q72: Evaluate: -14 + 17
+A72: 3
+
+Q73: Evaluate: -15 + 18
+A73: 3
+
+Q74: Evaluate: -16 + 19
+A74: 3
+
+Q75: Evaluate: -2 + 20
+A75: 18
+
+Q76: Evaluate: -3 + 21
+A76: 18
+
+Q77: Evaluate: -4 + 22
+A77: 18
+
+Q78: Evaluate: -5 + 23
+A78: 18
+
+Q79: Evaluate: -6 + 24
+A79: 18
+
+Q80: Evaluate: -7 + 5
+A80: -2
+
+Q81: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A81: 78.5 sq cm
+
+Q82: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A82: 113.04 sq cm
+
+Q83: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A83: 153.86 sq cm
+
+Q84: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A84: 3.14 sq cm
+
+Q85: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A85: 12.56 sq cm
+
+Q86: What is the area of a circle with radius 3 cm? (Use π ≈ 3.14)
+A86: 28.26 sq cm
+
+Q87: What is the area of a circle with radius 4 cm? (Use π ≈ 3.14)
+A87: 50.24 sq cm
+
+Q88: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A88: 78.5 sq cm
+
+Q89: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A89: 113.04 sq cm
+
+Q90: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A90: 153.86 sq cm
+
+Q91: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A91: 3.14 sq cm
+
+Q92: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A92: 12.56 sq cm
+
+Q93: What is the area of a circle with radius 3 cm? (Use π ≈ 3.14)
+A93: 28.26 sq cm
+
+Q94: What is the area of a circle with radius 4 cm? (Use π ≈ 3.14)
+A94: 50.24 sq cm
+
+Q95: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A95: 78.5 sq cm
+
+Q96: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A96: 113.04 sq cm
+
+Q97: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A97: 153.86 sq cm
+
+Q98: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A98: 3.14 sq cm
+
+Q99: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A99: 12.56 sq cm
+
+Q100: What is the area of a circle with radius 3 cm? (Use π ≈ 3.14)
+A100: 28.26 sq cm
+
+Q101: What is the area of a circle with radius 4 cm? (Use π ≈ 3.14)
+A101: 50.24 sq cm
+
+Q102: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A102: 78.5 sq cm
+
+Q103: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A103: 113.04 sq cm
+
+Q104: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A104: 153.86 sq cm
+
+Q105: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A105: 3.14 sq cm
+
+Q106: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A106: 12.56 sq cm
+
+Q107: What is the area of a circle with radius 3 cm? (Use π ≈ 3.14)
+A107: 28.26 sq cm
+
+Q108: What is the area of a circle with radius 4 cm? (Use π ≈ 3.14)
+A108: 50.24 sq cm
+
+Q109: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A109: 78.5 sq cm
+
+Q110: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A110: 113.04 sq cm
+
+Q111: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A111: 153.86 sq cm
+
+Q112: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A112: 3.14 sq cm
+
+Q113: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A113: 12.56 sq cm
+
+Q114: What is the area of a circle with radius 3 cm? (Use π ≈ 3.14)
+A114: 28.26 sq cm
+
+Q115: What is the area of a circle with radius 4 cm? (Use π ≈ 3.14)
+A115: 50.24 sq cm
+
+Q116: What is the area of a circle with radius 5 cm? (Use π ≈ 3.14)
+A116: 78.5 sq cm
+
+Q117: What is the area of a circle with radius 6 cm? (Use π ≈ 3.14)
+A117: 113.04 sq cm
+
+Q118: What is the area of a circle with radius 7 cm? (Use π ≈ 3.14)
+A118: 153.86 sq cm
+
+Q119: What is the area of a circle with radius 1 cm? (Use π ≈ 3.14)
+A119: 3.14 sq cm
+
+Q120: What is the area of a circle with radius 2 cm? (Use π ≈ 3.14)
+A120: 12.56 sq cm
+
+Q121: Solve for x: 2x - 3 > 7
+A121: x > 5
+
+Q122: Solve for x: 2x - 3 > 7
+A122: x > 5
+
+Q123: Solve for x: 2x - 3 > 7
+A123: x > 5
+
+Q124: Solve for x: 2x - 3 > 7
+A124: x > 5
+
+Q125: Solve for x: 2x - 3 > 7
+A125: x > 5
+
+Q126: Solve for x: 2x - 3 > 7
+A126: x > 5
+
+Q127: Solve for x: 2x - 3 > 7
+A127: x > 5
+
+Q128: Solve for x: 2x - 3 > 7
+A128: x > 5
+
+Q129: Solve for x: 2x - 3 > 7
+A129: x > 5
+
+Q130: Solve for x: 2x - 3 > 7
+A130: x > 5
+
+Q131: Solve for x: 2x - 3 > 7
+A131: x > 5
+
+Q132: Solve for x: 2x - 3 > 7
+A132: x > 5
+
+Q133: Solve for x: 2x - 3 > 7
+A133: x > 5
+
+Q134: Solve for x: 2x - 3 > 7
+A134: x > 5
+
+Q135: Solve for x: 2x - 3 > 7
+A135: x > 5
+
+Q136: Solve for x: 2x - 3 > 7
+A136: x > 5
+
+Q137: Solve for x: 2x - 3 > 7
+A137: x > 5
+
+Q138: Solve for x: 2x - 3 > 7
+A138: x > 5
+
+Q139: Solve for x: 2x - 3 > 7
+A139: x > 5
+
+Q140: Solve for x: 2x - 3 > 7
+A140: x > 5
+
+Q141: Solve for x: 2x - 3 > 7
+A141: x > 5
+
+Q142: Solve for x: 2x - 3 > 7
+A142: x > 5
+
+Q143: Solve for x: 2x - 3 > 7
+A143: x > 5
+
+Q144: Solve for x: 2x - 3 > 7
+A144: x > 5
+
+Q145: Solve for x: 2x - 3 > 7
+A145: x > 5
+
+Q146: Solve for x: 2x - 3 > 7
+A146: x > 5
+
+Q147: Solve for x: 2x - 3 > 7
+A147: x > 5
+
+Q148: Solve for x: 2x - 3 > 7
+A148: x > 5
+
+Q149: Solve for x: 2x - 3 > 7
+A149: x > 5
+
+Q150: Solve for x: 2x - 3 > 7
+A150: x > 5
+
+Q151: Solve for x: 2x - 3 > 7
+A151: x > 5
+
+Q152: Solve for x: 2x - 3 > 7
+A152: x > 5
+
+Q153: Solve for x: 2x - 3 > 7
+A153: x > 5
+
+Q154: Solve for x: 2x - 3 > 7
+A154: x > 5
+
+Q155: Solve for x: 2x - 3 > 7
+A155: x > 5
+
+Q156: Solve for x: 2x - 3 > 7
+A156: x > 5
+
+Q157: Solve for x: 2x - 3 > 7
+A157: x > 5
+
+Q158: Solve for x: 2x - 3 > 7
+A158: x > 5
+
+Q159: Solve for x: 2x - 3 > 7
+A159: x > 5
+
+Q160: Solve for x: 2x - 3 > 7
+A160: x > 5
+
+Q161: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A161: 3/10 (or 30%)
+
+Q162: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A162: 3/10 (or 30%)
+
+Q163: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A163: 3/10 (or 30%)
+
+Q164: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A164: 3/10 (or 30%)
+
+Q165: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A165: 3/10 (or 30%)
+
+Q166: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A166: 3/10 (or 30%)
+
+Q167: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A167: 3/10 (or 30%)
+
+Q168: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A168: 3/10 (or 30%)
+
+Q169: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A169: 3/10 (or 30%)
+
+Q170: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A170: 3/10 (or 30%)
+
+Q171: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A171: 3/10 (or 30%)
+
+Q172: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A172: 3/10 (or 30%)
+
+Q173: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A173: 3/10 (or 30%)
+
+Q174: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A174: 3/10 (or 30%)
+
+Q175: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A175: 3/10 (or 30%)
+
+Q176: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A176: 3/10 (or 30%)
+
+Q177: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A177: 3/10 (or 30%)
+
+Q178: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A178: 3/10 (or 30%)
+
+Q179: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A179: 3/10 (or 30%)
+
+Q180: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A180: 3/10 (or 30%)
+
+Q181: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A181: 3/10 (or 30%)
+
+Q182: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A182: 3/10 (or 30%)
+
+Q183: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A183: 3/10 (or 30%)
+
+Q184: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A184: 3/10 (or 30%)
+
+Q185: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A185: 3/10 (or 30%)
+
+Q186: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A186: 3/10 (or 30%)
+
+Q187: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A187: 3/10 (or 30%)
+
+Q188: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A188: 3/10 (or 30%)
+
+Q189: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A189: 3/10 (or 30%)
+
+Q190: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A190: 3/10 (or 30%)
+
+Q191: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A191: 3/10 (or 30%)
+
+Q192: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A192: 3/10 (or 30%)
+
+Q193: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A193: 3/10 (or 30%)
+
+Q194: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A194: 3/10 (or 30%)
+
+Q195: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A195: 3/10 (or 30%)
+
+Q196: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A196: 3/10 (or 30%)
+
+Q197: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A197: 3/10 (or 30%)
+
+Q198: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A198: 3/10 (or 30%)
+
+Q199: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A199: 3/10 (or 30%)
+
+Q200: A bag contains 3 red marbles and 7 blue marbles. What is the probability of picking a red marble?
+A200: 3/10 (or 30%)
+

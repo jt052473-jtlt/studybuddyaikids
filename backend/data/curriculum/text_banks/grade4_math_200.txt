@@ -1,0 +1,600 @@
+Q1: What is 117 × 3?
+A1: 351
+
+Q2: What is 134 × 4?
+A2: 536
+
+Q3: What is 151 × 5?
+A3: 755
+
+Q4: What is 168 × 6?
+A4: 1,008
+
+Q5: What is 185 × 7?
+A5: 1,295
+
+Q6: What is 202 × 8?
+A6: 1,616
+
+Q7: What is 219 × 9?
+A7: 1,971
+
+Q8: What is 236 × 2?
+A8: 472
+
+Q9: What is 253 × 3?
+A9: 759
+
+Q10: What is 270 × 4?
+A10: 1,080
+
+Q11: What is 287 × 5?
+A11: 1,435
+
+Q12: What is 304 × 6?
+A12: 1,824
+
+Q13: What is 321 × 7?
+A13: 2,247
+
+Q14: What is 338 × 8?
+A14: 2,704
+
+Q15: What is 355 × 9?
+A15: 3,195
+
+Q16: What is 372 × 2?
+A16: 744
+
+Q17: What is 389 × 3?
+A17: 1,167
+
+Q18: What is 406 × 4?
+A18: 1,624
+
+Q19: What is 423 × 5?
+A19: 2,115
+
+Q20: What is 440 × 6?
+A20: 2,640
+
+Q21: What is 457 × 7?
+A21: 3,199
+
+Q22: What is 474 × 8?
+A22: 3,792
+
+Q23: What is 491 × 9?
+A23: 4,419
+
+Q24: What is 508 × 2?
+A24: 1,016
+
+Q25: What is 525 × 3?
+A25: 1,575
+
+Q26: What is 542 × 4?
+A26: 2,168
+
+Q27: What is 559 × 5?
+A27: 2,795
+
+Q28: What is 576 × 6?
+A28: 3,456
+
+Q29: What is 593 × 7?
+A29: 4,151
+
+Q30: What is 610 × 8?
+A30: 4,880
+
+Q31: What is 627 × 9?
+A31: 5,643
+
+Q32: What is 644 × 2?
+A32: 1,288
+
+Q33: What is 661 × 3?
+A33: 1,983
+
+Q34: What is 678 × 4?
+A34: 2,712
+
+Q35: What is 695 × 5?
+A35: 3,475
+
+Q36: What is 712 × 6?
+A36: 4,272
+
+Q37: What is 729 × 7?
+A37: 5,103
+
+Q38: What is 746 × 8?
+A38: 5,968
+
+Q39: What is 763 × 9?
+A39: 6,867
+
+Q40: What is 780 × 2?
+A40: 1,560
+
+Q41: Which fraction is equivalent to 2/5?
+A41: 8/20
+
+Q42: Which fraction is equivalent to 3/5?
+A42: 6/10
+
+Q43: Which fraction is equivalent to 4/5?
+A43: 12/15
+
+Q44: Which fraction is equivalent to 1/5?
+A44: 4/20
+
+Q45: Which fraction is equivalent to 2/5?
+A45: 4/10
+
+Q46: Which fraction is equivalent to 3/5?
+A46: 9/15
+
+Q47: Which fraction is equivalent to 4/5?
+A47: 16/20
+
+Q48: Which fraction is equivalent to 1/5?
+A48: 2/10
+
+Q49: Which fraction is equivalent to 2/5?
+A49: 6/15
+
+Q50: Which fraction is equivalent to 3/5?
+A50: 12/20
+
+Q51: Which fraction is equivalent to 4/5?
+A51: 8/10
+
+Q52: Which fraction is equivalent to 1/5?
+A52: 3/15
+
+Q53: Which fraction is equivalent to 2/5?
+A53: 8/20
+
+Q54: Which fraction is equivalent to 3/5?
+A54: 6/10
+
+Q55: Which fraction is equivalent to 4/5?
+A55: 12/15
+
+Q56: Which fraction is equivalent to 1/5?
+A56: 4/20
+
+Q57: Which fraction is equivalent to 2/5?
+A57: 4/10
+
+Q58: Which fraction is equivalent to 3/5?
+A58: 9/15
+
+Q59: Which fraction is equivalent to 4/5?
+A59: 16/20
+
+Q60: Which fraction is equivalent to 1/5?
+A60: 2/10
+
+Q61: Which fraction is equivalent to 2/5?
+A61: 6/15
+
+Q62: Which fraction is equivalent to 3/5?
+A62: 12/20
+
+Q63: Which fraction is equivalent to 4/5?
+A63: 8/10
+
+Q64: Which fraction is equivalent to 1/5?
+A64: 3/15
+
+Q65: Which fraction is equivalent to 2/5?
+A65: 8/20
+
+Q66: Which fraction is equivalent to 3/5?
+A66: 6/10
+
+Q67: Which fraction is equivalent to 4/5?
+A67: 12/15
+
+Q68: Which fraction is equivalent to 1/5?
+A68: 4/20
+
+Q69: Which fraction is equivalent to 2/5?
+A69: 4/10
+
+Q70: Which fraction is equivalent to 3/5?
+A70: 9/15
+
+Q71: Which fraction is equivalent to 4/5?
+A71: 16/20
+
+Q72: Which fraction is equivalent to 1/5?
+A72: 2/10
+
+Q73: Which fraction is equivalent to 2/5?
+A73: 6/15
+
+Q74: Which fraction is equivalent to 3/5?
+A74: 12/20
+
+Q75: Which fraction is equivalent to 4/5?
+A75: 8/10
+
+Q76: Which fraction is equivalent to 1/5?
+A76: 3/15
+
+Q77: Which fraction is equivalent to 2/5?
+A77: 8/20
+
+Q78: Which fraction is equivalent to 3/5?
+A78: 6/10
+
+Q79: Which fraction is equivalent to 4/5?
+A79: 12/15
+
+Q80: Which fraction is equivalent to 1/5?
+A80: 4/20
+
+Q81: What is the measure of a acute angle?
+A81: less than 90 degrees
+
+Q82: What is the measure of a obtuse angle?
+A82: greater than 90 degrees
+
+Q83: What is the measure of a straight angle?
+A83: 180 degrees
+
+Q84: What is the measure of a right angle?
+A84: 90 degrees
+
+Q85: What is the measure of a acute angle?
+A85: less than 90 degrees
+
+Q86: What is the measure of a obtuse angle?
+A86: greater than 90 degrees
+
+Q87: What is the measure of a straight angle?
+A87: 180 degrees
+
+Q88: What is the measure of a right angle?
+A88: 90 degrees
+
+Q89: What is the measure of a acute angle?
+A89: less than 90 degrees
+
+Q90: What is the measure of a obtuse angle?
+A90: greater than 90 degrees
+
+Q91: What is the measure of a straight angle?
+A91: 180 degrees
+
+Q92: What is the measure of a right angle?
+A92: 90 degrees
+
+Q93: What is the measure of a acute angle?
+A93: less than 90 degrees
+
+Q94: What is the measure of a obtuse angle?
+A94: greater than 90 degrees
+
+Q95: What is the measure of a straight angle?
+A95: 180 degrees
+
+Q96: What is the measure of a right angle?
+A96: 90 degrees
+
+Q97: What is the measure of a acute angle?
+A97: less than 90 degrees
+
+Q98: What is the measure of a obtuse angle?
+A98: greater than 90 degrees
+
+Q99: What is the measure of a straight angle?
+A99: 180 degrees
+
+Q100: What is the measure of a right angle?
+A100: 90 degrees
+
+Q101: What is the measure of a acute angle?
+A101: less than 90 degrees
+
+Q102: What is the measure of a obtuse angle?
+A102: greater than 90 degrees
+
+Q103: What is the measure of a straight angle?
+A103: 180 degrees
+
+Q104: What is the measure of a right angle?
+A104: 90 degrees
+
+Q105: What is the measure of a acute angle?
+A105: less than 90 degrees
+
+Q106: What is the measure of a obtuse angle?
+A106: greater than 90 degrees
+
+Q107: What is the measure of a straight angle?
+A107: 180 degrees
+
+Q108: What is the measure of a right angle?
+A108: 90 degrees
+
+Q109: What is the measure of a acute angle?
+A109: less than 90 degrees
+
+Q110: What is the measure of a obtuse angle?
+A110: greater than 90 degrees
+
+Q111: What is the measure of a straight angle?
+A111: 180 degrees
+
+Q112: What is the measure of a right angle?
+A112: 90 degrees
+
+Q113: What is the measure of a acute angle?
+A113: less than 90 degrees
+
+Q114: What is the measure of a obtuse angle?
+A114: greater than 90 degrees
+
+Q115: What is the measure of a straight angle?
+A115: 180 degrees
+
+Q116: What is the measure of a right angle?
+A116: 90 degrees
+
+Q117: What is the measure of a acute angle?
+A117: less than 90 degrees
+
+Q118: What is the measure of a obtuse angle?
+A118: greater than 90 degrees
+
+Q119: What is the measure of a straight angle?
+A119: 180 degrees
+
+Q120: What is the measure of a right angle?
+A120: 90 degrees
+
+Q121: What is 0.36 written as a fraction?
+A121: 36/100
+
+Q122: What is 0.37 written as a fraction?
+A122: 37/100
+
+Q123: What is 0.38 written as a fraction?
+A123: 38/100
+
+Q124: What is 0.39 written as a fraction?
+A124: 39/100
+
+Q125: What is 0.40 written as a fraction?
+A125: 40/100
+
+Q126: What is 0.41 written as a fraction?
+A126: 41/100
+
+Q127: What is 0.42 written as a fraction?
+A127: 42/100
+
+Q128: What is 0.43 written as a fraction?
+A128: 43/100
+
+Q129: What is 0.44 written as a fraction?
+A129: 44/100
+
+Q130: What is 0.45 written as a fraction?
+A130: 45/100
+
+Q131: What is 0.46 written as a fraction?
+A131: 46/100
+
+Q132: What is 0.47 written as a fraction?
+A132: 47/100
+
+Q133: What is 0.48 written as a fraction?
+A133: 48/100
+
+Q134: What is 0.49 written as a fraction?
+A134: 49/100
+
+Q135: What is 0.50 written as a fraction?
+A135: 50/100
+
+Q136: What is 0.51 written as a fraction?
+A136: 51/100
+
+Q137: What is 0.52 written as a fraction?
+A137: 52/100
+
+Q138: What is 0.53 written as a fraction?
+A138: 53/100
+
+Q139: What is 0.54 written as a fraction?
+A139: 54/100
+
+Q140: What is 0.55 written as a fraction?
+A140: 55/100
+
+Q141: What is 0.56 written as a fraction?
+A141: 56/100
+
+Q142: What is 0.57 written as a fraction?
+A142: 57/100
+
+Q143: What is 0.58 written as a fraction?
+A143: 58/100
+
+Q144: What is 0.59 written as a fraction?
+A144: 59/100
+
+Q145: What is 0.60 written as a fraction?
+A145: 60/100
+
+Q146: What is 0.61 written as a fraction?
+A146: 61/100
+
+Q147: What is 0.62 written as a fraction?
+A147: 62/100
+
+Q148: What is 0.63 written as a fraction?
+A148: 63/100
+
+Q149: What is 0.64 written as a fraction?
+A149: 64/100
+
+Q150: What is 0.65 written as a fraction?
+A150: 65/100
+
+Q151: What is 0.66 written as a fraction?
+A151: 66/100
+
+Q152: What is 0.67 written as a fraction?
+A152: 67/100
+
+Q153: What is 0.68 written as a fraction?
+A153: 68/100
+
+Q154: What is 0.69 written as a fraction?
+A154: 69/100
+
+Q155: What is 0.70 written as a fraction?
+A155: 70/100
+
+Q156: What is 0.71 written as a fraction?
+A156: 71/100
+
+Q157: What is 0.72 written as a fraction?
+A157: 72/100
+
+Q158: What is 0.73 written as a fraction?
+A158: 73/100
+
+Q159: What is 0.74 written as a fraction?
+A159: 74/100
+
+Q160: What is 0.75 written as a fraction?
+A160: 75/100
+
+Q161: A train travels 282 miles in 3 hours. What is its speed in miles per hour?
+A161: 94 mph
+
+Q162: A train travels 292 miles in 4 hours. What is its speed in miles per hour?
+A162: 73 mph
+
+Q163: A train travels 305 miles in 5 hours. What is its speed in miles per hour?
+A163: 61 mph
+
+Q164: A train travels 318 miles in 2 hours. What is its speed in miles per hour?
+A164: 159 mph
+
+Q165: A train travels 330 miles in 3 hours. What is its speed in miles per hour?
+A165: 110 mph
+
+Q166: A train travels 340 miles in 4 hours. What is its speed in miles per hour?
+A166: 85 mph
+
+Q167: A train travels 350 miles in 5 hours. What is its speed in miles per hour?
+A167: 70 mph
+
+Q168: A train travels 366 miles in 2 hours. What is its speed in miles per hour?
+A168: 183 mph
+
+Q169: A train travels 378 miles in 3 hours. What is its speed in miles per hour?
+A169: 126 mph
+
+Q170: A train travels 388 miles in 4 hours. What is its speed in miles per hour?
+A170: 97 mph
+
+Q171: A train travels 400 miles in 5 hours. What is its speed in miles per hour?
+A171: 80 mph
+
+Q172: A train travels 414 miles in 2 hours. What is its speed in miles per hour?
+A172: 207 mph
+
+Q173: A train travels 426 miles in 3 hours. What is its speed in miles per hour?
+A173: 142 mph
+
+Q174: A train travels 436 miles in 4 hours. What is its speed in miles per hour?
+A174: 109 mph
+
+Q175: A train travels 150 miles in 5 hours. What is its speed in miles per hour?
+A175: 30 mph
+
+Q176: A train travels 162 miles in 2 hours. What is its speed in miles per hour?
+A176: 81 mph
+
+Q177: A train travels 174 miles in 3 hours. What is its speed in miles per hour?
+A177: 58 mph
+
+Q178: A train travels 184 miles in 4 hours. What is its speed in miles per hour?
+A178: 46 mph
+
+Q179: A train travels 195 miles in 5 hours. What is its speed in miles per hour?
+A179: 39 mph
+
+Q180: A train travels 210 miles in 2 hours. What is its speed in miles per hour?
+A180: 105 mph
+
+Q181: A train travels 222 miles in 3 hours. What is its speed in miles per hour?
+A181: 74 mph
+
+Q182: A train travels 232 miles in 4 hours. What is its speed in miles per hour?
+A182: 58 mph
+
+Q183: A train travels 245 miles in 5 hours. What is its speed in miles per hour?
+A183: 49 mph
+
+Q184: A train travels 258 miles in 2 hours. What is its speed in miles per hour?
+A184: 129 mph
+
+Q185: A train travels 270 miles in 3 hours. What is its speed in miles per hour?
+A185: 90 mph
+
+Q186: A train travels 280 miles in 4 hours. What is its speed in miles per hour?
+A186: 70 mph
+
+Q187: A train travels 290 miles in 5 hours. What is its speed in miles per hour?
+A187: 58 mph
+
+Q188: A train travels 306 miles in 2 hours. What is its speed in miles per hour?
+A188: 153 mph
+
+Q189: A train travels 318 miles in 3 hours. What is its speed in miles per hour?
+A189: 106 mph
+
+Q190: A train travels 328 miles in 4 hours. What is its speed in miles per hour?
+A190: 82 mph
+
+Q191: A train travels 340 miles in 5 hours. What is its speed in miles per hour?
+A191: 68 mph
+
+Q192: A train travels 354 miles in 2 hours. What is its speed in miles per hour?
+A192: 177 mph
+
+Q193: A train travels 366 miles in 3 hours. What is its speed in miles per hour?
+A193: 122 mph
+
+Q194: A train travels 376 miles in 4 hours. What is its speed in miles per hour?
+A194: 94 mph
+
+Q195: A train travels 390 miles in 5 hours. What is its speed in miles per hour?
+A195: 78 mph
+
+Q196: A train travels 402 miles in 2 hours. What is its speed in miles per hour?
+A196: 201 mph
+
+Q197: A train travels 414 miles in 3 hours. What is its speed in miles per hour?
+A197: 138 mph
+
+Q198: A train travels 424 miles in 4 hours. What is its speed in miles per hour?
+A198: 106 mph
+
+Q199: A train travels 435 miles in 5 hours. What is its speed in miles per hour?
+A199: 87 mph
+
+Q200: A train travels 150 miles in 2 hours. What is its speed in miles per hour?
+A200: 75 mph
+

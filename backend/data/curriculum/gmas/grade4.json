@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-grade4-001",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-002",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-003",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-004",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q4] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-005",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q5] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-006",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q6] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-007",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q7] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-008",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q8] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-009",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q9] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-010",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q10] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-011",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q11] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-012",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q12] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-013",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q13] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-014",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q14] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-015",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q15] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-016",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q16] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-017",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q17] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-018",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q18] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-019",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q19] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-020",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q20] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-021",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q21] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-022",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q22] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-023",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q23] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-024",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q24] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-025",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q25] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-026",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q26] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-027",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q27] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-028",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q28] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-029",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q29] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-030",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q30] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-031",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q31] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-032",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q32] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-033",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q33] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-034",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q34] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-035",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q35] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-036",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q36] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-037",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q37] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-038",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q38] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-039",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q39] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-040",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q40] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-041",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q41] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-042",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q42] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-043",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q43] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-044",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q44] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-045",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q45] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-046",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q46] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-047",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q47] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-048",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q48] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-049",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q49] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-050",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q50] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-051",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q51] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-052",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q52] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-053",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q53] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-054",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q54] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-055",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q55] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-056",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q56] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-057",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q57] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-058",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q58] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-059",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q59] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-060",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q60] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-061",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q61] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-062",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q62] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-063",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q63] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-064",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q64] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-065",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q65] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-066",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q66] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-067",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q67] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-068",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q68] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-069",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q69] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-070",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q70] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-071",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q71] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-072",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q72] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-073",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q73] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-074",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q74] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-075",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q75] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-076",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q76] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-077",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q77] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-078",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q78] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-079",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q79] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-080",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q80] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-081",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q81] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-082",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q82] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-083",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q83] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-084",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q84] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-085",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q85] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-086",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q86] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-087",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q87] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-088",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q88] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-089",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q89] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-090",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q90] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-091",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q91] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-092",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q92] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-093",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q93] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-094",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q94] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-095",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q95] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-096",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q96] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-097",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q97] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-098",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q98] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-099",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q99] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-100",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q100] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-101",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q101] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-102",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q102] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-103",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q103] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-104",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q104] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-105",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q105] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-106",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q106] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-107",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q107] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-108",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q108] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-109",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q109] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-110",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q110] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-111",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q111] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-112",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q112] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-113",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q113] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-114",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q114] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-115",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q115] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-116",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q116] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-117",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q117] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-118",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q118] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-119",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q119] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-120",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q120] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-121",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q121] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-122",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q122] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-123",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q123] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-124",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q124] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-125",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q125] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-126",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q126] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-127",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q127] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-128",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q128] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-129",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q129] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-130",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q130] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-131",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q131] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-132",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q132] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-133",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q133] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-134",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q134] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-135",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q135] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-136",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q136] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-137",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q137] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-138",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q138] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-139",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q139] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-140",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q140] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-141",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q141] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-142",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q142] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-143",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q143] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-144",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q144] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-145",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q145] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-146",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q146] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-147",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q147] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-148",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q148] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-149",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q149] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-150",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q150] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-151",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q151] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-152",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q152] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-153",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q153] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-154",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q154] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-155",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q155] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-156",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q156] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-157",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q157] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-158",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q158] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-159",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q159] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-160",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q160] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-161",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q161] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-162",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q162] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-163",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q163] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-164",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q164] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-165",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q165] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-166",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q166] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-167",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q167] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-168",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q168] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-169",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q169] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-170",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q170] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-171",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q171] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-172",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q172] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-173",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q173] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-174",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q174] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-175",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q175] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-176",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q176] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-177",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q177] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-178",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q178] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-179",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q179] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-180",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q180] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-181",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q181] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-182",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q182] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-183",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q183] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-184",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q184] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-185",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q185] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-186",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q186] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-187",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q187] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-188",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q188] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-189",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q189] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-190",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q190] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-191",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.2",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q191] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-192",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.3",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q192] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-193",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.4",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q193] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-194",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.5",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q194] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-195",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.6",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q195] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-196",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.7",
+    "difficulty": 0.4,
+    "text": "[Grade 4 GMAS Q196] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-197",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.8",
+    "difficulty": 0.5,
+    "text": "[Grade 4 GMAS Q197] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  },
+  {
+    "id": "gmas-grade4-198",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.9",
+    "difficulty": 0.6,
+    "text": "[Grade 4 GMAS Q198] (Reading - Context Clues) In 'The nocturnal owl hunts at night', what does 'nocturnal' mean?",
+    "choices": [
+      "Active at night",
+      "Sleeps all night",
+      "Flies fast",
+      "Eats seeds"
+    ],
+    "answer": "Active at night",
+    "hint": "Think about context clues basics.",
+    "explanation": "Nocturnal animals are active at night."
+  },
+  {
+    "id": "gmas-grade4-199",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.10",
+    "difficulty": 0.7,
+    "text": "[Grade 4 GMAS Q199] (Math - Place Value) What is the value of 5 in 452,190?",
+    "choices": [
+      "50,000",
+      "5,000",
+      "500",
+      "50"
+    ],
+    "answer": "50,000",
+    "hint": "Think about place value basics.",
+    "explanation": "5 is in the ten-thousands place."
+  },
+  {
+    "id": "gmas-grade4-200",
+    "subject": "gmas",
+    "grade": "grade4",
+    "gradeBand": "gmas",
+    "standard": "GMAS.GRADE4.1",
+    "difficulty": 0.3,
+    "text": "[Grade 4 GMAS Q200] (Math - Division) What is 144 ÷ 12?",
+    "choices": [
+      "12",
+      "14",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Think about division basics.",
+    "explanation": "12 times 12 equals 144."
+  }
+]

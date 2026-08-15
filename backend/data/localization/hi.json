@@ -1,0 +1,28 @@
+{
+  "lang": "hi",
+  "name": "हिन्दी",
+  "dir": "ltr",
+  "translations": {
+    "appTitle": "स्टडीबडी AI किड्स",
+    "tagline": "आपका वॉइस-पावर्ड लर्निंग साथी",
+    "selectGrade": "कक्षा का चयन करें",
+    "selectSubject": "विषय का चयन करें",
+    "selectPlushie": "अपना पसंदीदा प्लशी चुनें",
+    "listening": "सुन रहा हूँ... अब बोलें!",
+    "speaking": "प्लशी बोल रहा है...",
+    "paused": "वॉइस रुकी हुई है",
+    "micOff": "माइक बंद है",
+    "submitAnswer": "उत्तर सबमिट करें",
+    "askHint": "संकेत लें 💡",
+    "nextQuestion": "अगला प्रश्न ➡️",
+    "makeMeLaugh": "चुटकुला सुनाएं 😄",
+    "streak": "लगातार दिन",
+    "stars": "इकट्ठा किए तारे",
+    "openMysteryBox": "रहस्यमई बॉक्स खोलें! 🎁",
+    "congratulations": "शानदार काम! 🎉",
+    "correct": "बिल्कुल सही!",
+    "tryAgain": "अच्छा प्रयास! फिर से कोशिश करें!",
+    "unlockedSticker": "आपने नया स्टीकर अनलॉक किया!",
+    "close": "बंद करें"
+  }
+}

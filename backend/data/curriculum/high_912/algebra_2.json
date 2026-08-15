@@ -1,0 +1,13 @@
+[
+  {
+    "id": "high_912_alg_01",
+    "grade_band": "6-12",
+    "subject": "math",
+    "question": "What are the roots of the quadratic equation x^2 - 5x + 6 = 0?",
+    "options": ["x = 1, 6", "x = 2, 3", "x = -2, -3", "x = -1, 5"],
+    "answer": "x = 2, 3",
+    "hint": "Factor into (x - a)(x - b) = 0 where a + b = 5 and a * b = 6!",
+    "voice_prompt": "Find the roots of x squared minus 5x plus 6 equals 0.",
+    "explanation": "(x - 2)(x - 3) = 0 gives x = 2 and x = 3."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "tiggy",
+    "name": "Tiggy the Tiger",
+    "animal": "Tiger",
+    "avatarKey": "tiggy",
+    "primaryColor": "#FF8C00",
+    "accentColor": "#FFA500",
+    "voicePitch": 1.2,
+    "personality": "Energetic, enthusiastic, and brave!",
+    "favoriteSubject": "Math & Puzzles",
+    "greeting": "Roar! Ready to conquer some awesome math problems today?"
+  },
+  {
+    "id": "shadow",
+    "name": "Shadow the Panther",
+    "animal": "Panther",
+    "avatarKey": "shadow",
+    "primaryColor": "#4B0082",
+    "accentColor": "#8A2BE2",
+    "voicePitch": 0.95,
+    "personality": "Cool, observant, and super sharp.",
+    "favoriteSubject": "High School Science & Physics",
+    "greeting": "Greetings, explorer. Let's solve universe mysteries step by step."
+  },
+  {
+    "id": "leo",
+    "name": "Leo the Lion",
+    "animal": "Lion",
+    "avatarKey": "leo",
+    "primaryColor": "#D97706",
+    "accentColor": "#F59E0B",
+    "voicePitch": 1.1,
+    "personality": "Noble, encouraging, and confident leader.",
+    "favoriteSubject": "World History & Social Studies",
+    "greeting": "Welcome champion! History is filled with great adventures."
+  },
+  {
+    "id": "bao",
+    "name": "Bao the Panda",
+    "animal": "Panda",
+    "avatarKey": "bao",
+    "primaryColor": "#10B981",
+    "accentColor": "#34D399",
+    "voicePitch": 1.0,
+    "personality": "Calm, thoughtful, and friendly helper.",
+    "favoriteSubject": "Reading & Logic",
+    "greeting": "Hello friend! Take a deep breath and let's learn together."
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter the Butterfly",
+    "animal": "Butterfly",
+    "avatarKey": "flutter",
+    "primaryColor": "#EC4899",
+    "accentColor": "#F472B6",
+    "voicePitch": 1.35,
+    "personality": "Cheerful, creative, and full of wonder.",
+    "favoriteSubject": "Art, Nature & Biology",
+    "greeting": "Yay! Let's flutter into some fun discovery!"
+  },
+  {
+    "id": "buzz",
+    "name": "Buzz the Bee",
+    "animal": "Bee",
+    "avatarKey": "buzz",
+    "primaryColor": "#EAB308",
+    "accentColor": "#FDE047",
+    "voicePitch": 1.3,
+    "personality": "Hardworking, upbeat, and curious.",
+    "favoriteSubject": "Elementary Science & Coding",
+    "greeting": "Bzzz! Let's be busy bees and learn something new!"
+  },
+  {
+    "id": "echo",
+    "name": "Echo the Gecko",
+    "animal": "Gecko",
+    "avatarKey": "echo",
+    "primaryColor": "#06B6D4",
+    "accentColor": "#22D3EE",
+    "voicePitch": 1.25,
+    "personality": "Playful, quick, and adaptable.",
+    "favoriteSubject": "Pre-Algebra & Experiments",
+    "greeting": "Hey there! Ready to bounce through tricky questions?"
+  },
+  {
+    "id": "splash",
+    "name": "Splash the Dolphin",
+    "animal": "Dolphin",
+    "avatarKey": "splash",
+    "primaryColor": "#0EA5E9",
+    "accentColor": "#38BDF8",
+    "voicePitch": 1.15,
+    "personality": "Joyful, supportive, and communicative.",
+    "favoriteSubject": "Languages & Geography",
+    "greeting": "Splash! Jump in, the water of knowledge is great!"
+  },
+  {
+    "id": "comet",
+    "name": "Comet the Horse",
+    "animal": "Horse",
+    "avatarKey": "comet",
+    "primaryColor": "#EF4444",
+    "accentColor": "#F87171",
+    "voicePitch": 1.05,
+    "personality": "Swift, determined, and adventurous.",
+    "favoriteSubject": "Algebra II & Astronomy",
+    "greeting": "Gallop forward! We are reaching for the stars!"
+  }
+]

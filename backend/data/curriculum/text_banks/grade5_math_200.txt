@@ -1,0 +1,600 @@
+Q1: What is 1.5 + 0.7?
+A1: 2.2
+
+Q2: What is 1.8 + 0.9?
+A2: 2.7
+
+Q3: What is 2.1 + 1.1?
+A3: 3.2
+
+Q4: What is 2.4 + 1.3?
+A4: 3.7
+
+Q5: What is 2.7 + 1.5?
+A5: 4.2
+
+Q6: What is 3.0 + 1.7?
+A6: 4.7
+
+Q7: What is 3.3 + 1.9?
+A7: 5.2
+
+Q8: What is 3.6 + 2.1?
+A8: 5.7
+
+Q9: What is 3.9 + 2.3?
+A9: 6.2
+
+Q10: What is 4.2 + 2.5?
+A10: 6.7
+
+Q11: What is 4.5 + 2.7?
+A11: 7.2
+
+Q12: What is 4.8 + 2.9?
+A12: 7.7
+
+Q13: What is 5.1 + 3.1?
+A13: 8.2
+
+Q14: What is 5.4 + 3.3?
+A14: 8.7
+
+Q15: What is 5.7 + 0.5?
+A15: 6.2
+
+Q16: What is 6.0 + 0.7?
+A16: 6.7
+
+Q17: What is 6.3 + 0.9?
+A17: 7.2
+
+Q18: What is 6.6 + 1.1?
+A18: 7.7
+
+Q19: What is 6.9 + 1.3?
+A19: 8.2
+
+Q20: What is 1.2 + 1.5?
+A20: 2.7
+
+Q21: What is 1.5 + 1.7?
+A21: 3.2
+
+Q22: What is 1.8 + 1.9?
+A22: 3.7
+
+Q23: What is 2.1 + 2.1?
+A23: 4.2
+
+Q24: What is 2.4 + 2.3?
+A24: 4.7
+
+Q25: What is 2.7 + 2.5?
+A25: 5.2
+
+Q26: What is 3.0 + 2.7?
+A26: 5.7
+
+Q27: What is 3.3 + 2.9?
+A27: 6.2
+
+Q28: What is 3.6 + 3.1?
+A28: 6.7
+
+Q29: What is 3.9 + 3.3?
+A29: 7.2
+
+Q30: What is 4.2 + 0.5?
+A30: 4.7
+
+Q31: What is 4.5 + 0.7?
+A31: 5.2
+
+Q32: What is 4.8 + 0.9?
+A32: 5.7
+
+Q33: What is 5.1 + 1.1?
+A33: 6.2
+
+Q34: What is 5.4 + 1.3?
+A34: 6.7
+
+Q35: What is 5.7 + 1.5?
+A35: 7.2
+
+Q36: What is 6.0 + 1.7?
+A36: 7.7
+
+Q37: What is 6.3 + 1.9?
+A37: 8.2
+
+Q38: What is 6.6 + 2.1?
+A38: 8.7
+
+Q39: What is 6.9 + 2.3?
+A39: 9.2
+
+Q40: What is 1.2 + 2.5?
+A40: 3.7
+
+Q41: What is 1/2 + 1/3?
+A41: 5/6
+
+Q42: What is 1/2 + 1/3?
+A42: 5/6
+
+Q43: What is 1/2 + 1/3?
+A43: 5/6
+
+Q44: What is 1/2 + 1/3?
+A44: 5/6
+
+Q45: What is 1/2 + 1/3?
+A45: 5/6
+
+Q46: What is 1/2 + 1/3?
+A46: 5/6
+
+Q47: What is 1/2 + 1/3?
+A47: 5/6
+
+Q48: What is 1/2 + 1/3?
+A48: 5/6
+
+Q49: What is 1/2 + 1/3?
+A49: 5/6
+
+Q50: What is 1/2 + 1/3?
+A50: 5/6
+
+Q51: What is 1/2 + 1/3?
+A51: 5/6
+
+Q52: What is 1/2 + 1/3?
+A52: 5/6
+
+Q53: What is 1/2 + 1/3?
+A53: 5/6
+
+Q54: What is 1/2 + 1/3?
+A54: 5/6
+
+Q55: What is 1/2 + 1/3?
+A55: 5/6
+
+Q56: What is 1/2 + 1/3?
+A56: 5/6
+
+Q57: What is 1/2 + 1/3?
+A57: 5/6
+
+Q58: What is 1/2 + 1/3?
+A58: 5/6
+
+Q59: What is 1/2 + 1/3?
+A59: 5/6
+
+Q60: What is 1/2 + 1/3?
+A60: 5/6
+
+Q61: What is 1/2 + 1/3?
+A61: 5/6
+
+Q62: What is 1/2 + 1/3?
+A62: 5/6
+
+Q63: What is 1/2 + 1/3?
+A63: 5/6
+
+Q64: What is 1/2 + 1/3?
+A64: 5/6
+
+Q65: What is 1/2 + 1/3?
+A65: 5/6
+
+Q66: What is 1/2 + 1/3?
+A66: 5/6
+
+Q67: What is 1/2 + 1/3?
+A67: 5/6
+
+Q68: What is 1/2 + 1/3?
+A68: 5/6
+
+Q69: What is 1/2 + 1/3?
+A69: 5/6
+
+Q70: What is 1/2 + 1/3?
+A70: 5/6
+
+Q71: What is 1/2 + 1/3?
+A71: 5/6
+
+Q72: What is 1/2 + 1/3?
+A72: 5/6
+
+Q73: What is 1/2 + 1/3?
+A73: 5/6
+
+Q74: What is 1/2 + 1/3?
+A74: 5/6
+
+Q75: What is 1/2 + 1/3?
+A75: 5/6
+
+Q76: What is 1/2 + 1/3?
+A76: 5/6
+
+Q77: What is 1/2 + 1/3?
+A77: 5/6
+
+Q78: What is 1/2 + 1/3?
+A78: 5/6
+
+Q79: What is 1/2 + 1/3?
+A79: 5/6
+
+Q80: What is 1/2 + 1/3?
+A80: 5/6
+
+Q81: A rectangular box has length 3 cm, width 3 cm, and height 5 cm. What is its volume?
+A81: 45 cm³
+
+Q82: A rectangular box has length 4 cm, width 4 cm, and height 6 cm. What is its volume?
+A82: 96 cm³
+
+Q83: A rectangular box has length 5 cm, width 5 cm, and height 7 cm. What is its volume?
+A83: 175 cm³
+
+Q84: A rectangular box has length 6 cm, width 6 cm, and height 2 cm. What is its volume?
+A84: 72 cm³
+
+Q85: A rectangular box has length 7 cm, width 2 cm, and height 3 cm. What is its volume?
+A85: 42 cm³
+
+Q86: A rectangular box has length 8 cm, width 3 cm, and height 4 cm. What is its volume?
+A86: 96 cm³
+
+Q87: A rectangular box has length 9 cm, width 4 cm, and height 5 cm. What is its volume?
+A87: 180 cm³
+
+Q88: A rectangular box has length 2 cm, width 5 cm, and height 6 cm. What is its volume?
+A88: 60 cm³
+
+Q89: A rectangular box has length 3 cm, width 6 cm, and height 7 cm. What is its volume?
+A89: 126 cm³
+
+Q90: A rectangular box has length 4 cm, width 2 cm, and height 2 cm. What is its volume?
+A90: 16 cm³
+
+Q91: A rectangular box has length 5 cm, width 3 cm, and height 3 cm. What is its volume?
+A91: 45 cm³
+
+Q92: A rectangular box has length 6 cm, width 4 cm, and height 4 cm. What is its volume?
+A92: 96 cm³
+
+Q93: A rectangular box has length 7 cm, width 5 cm, and height 5 cm. What is its volume?
+A93: 175 cm³
+
+Q94: A rectangular box has length 8 cm, width 6 cm, and height 6 cm. What is its volume?
+A94: 288 cm³
+
+Q95: A rectangular box has length 9 cm, width 2 cm, and height 7 cm. What is its volume?
+A95: 126 cm³
+
+Q96: A rectangular box has length 2 cm, width 3 cm, and height 2 cm. What is its volume?
+A96: 12 cm³
+
+Q97: A rectangular box has length 3 cm, width 4 cm, and height 3 cm. What is its volume?
+A97: 36 cm³
+
+Q98: A rectangular box has length 4 cm, width 5 cm, and height 4 cm. What is its volume?
+A98: 80 cm³
+
+Q99: A rectangular box has length 5 cm, width 6 cm, and height 5 cm. What is its volume?
+A99: 150 cm³
+
+Q100: A rectangular box has length 6 cm, width 2 cm, and height 6 cm. What is its volume?
+A100: 72 cm³
+
+Q101: A rectangular box has length 7 cm, width 3 cm, and height 7 cm. What is its volume?
+A101: 147 cm³
+
+Q102: A rectangular box has length 8 cm, width 4 cm, and height 2 cm. What is its volume?
+A102: 64 cm³
+
+Q103: A rectangular box has length 9 cm, width 5 cm, and height 3 cm. What is its volume?
+A103: 135 cm³
+
+Q104: A rectangular box has length 2 cm, width 6 cm, and height 4 cm. What is its volume?
+A104: 48 cm³
+
+Q105: A rectangular box has length 3 cm, width 2 cm, and height 5 cm. What is its volume?
+A105: 30 cm³
+
+Q106: A rectangular box has length 4 cm, width 3 cm, and height 6 cm. What is its volume?
+A106: 72 cm³
+
+Q107: A rectangular box has length 5 cm, width 4 cm, and height 7 cm. What is its volume?
+A107: 140 cm³
+
+Q108: A rectangular box has length 6 cm, width 5 cm, and height 2 cm. What is its volume?
+A108: 60 cm³
+
+Q109: A rectangular box has length 7 cm, width 6 cm, and height 3 cm. What is its volume?
+A109: 126 cm³
+
+Q110: A rectangular box has length 8 cm, width 2 cm, and height 4 cm. What is its volume?
+A110: 64 cm³
+
+Q111: A rectangular box has length 9 cm, width 3 cm, and height 5 cm. What is its volume?
+A111: 135 cm³
+
+Q112: A rectangular box has length 2 cm, width 4 cm, and height 6 cm. What is its volume?
+A112: 48 cm³
+
+Q113: A rectangular box has length 3 cm, width 5 cm, and height 7 cm. What is its volume?
+A113: 105 cm³
+
+Q114: A rectangular box has length 4 cm, width 6 cm, and height 2 cm. What is its volume?
+A114: 48 cm³
+
+Q115: A rectangular box has length 5 cm, width 2 cm, and height 3 cm. What is its volume?
+A115: 30 cm³
+
+Q116: A rectangular box has length 6 cm, width 3 cm, and height 4 cm. What is its volume?
+A116: 72 cm³
+
+Q117: A rectangular box has length 7 cm, width 4 cm, and height 5 cm. What is its volume?
+A117: 140 cm³
+
+Q118: A rectangular box has length 8 cm, width 5 cm, and height 6 cm. What is its volume?
+A118: 240 cm³
+
+Q119: A rectangular box has length 9 cm, width 6 cm, and height 7 cm. What is its volume?
+A119: 378 cm³
+
+Q120: A rectangular box has length 2 cm, width 2 cm, and height 2 cm. What is its volume?
+A120: 8 cm³
+
+Q121: Evaluate the expression: (3 + 4) × 2
+A121: 14
+
+Q122: Evaluate the expression: (4 + 5) × 3
+A122: 27
+
+Q123: Evaluate the expression: (5 + 6) × 4
+A123: 44
+
+Q124: Evaluate the expression: (6 + 3) × 5
+A124: 45
+
+Q125: Evaluate the expression: (2 + 4) × 6
+A125: 36
+
+Q126: Evaluate the expression: (3 + 5) × 1
+A126: 8
+
+Q127: Evaluate the expression: (4 + 6) × 2
+A127: 20
+
+Q128: Evaluate the expression: (5 + 3) × 3
+A128: 24
+
+Q129: Evaluate the expression: (6 + 4) × 4
+A129: 40
+
+Q130: Evaluate the expression: (2 + 5) × 5
+A130: 35
+
+Q131: Evaluate the expression: (3 + 6) × 6
+A131: 54
+
+Q132: Evaluate the expression: (4 + 3) × 1
+A132: 7
+
+Q133: Evaluate the expression: (5 + 4) × 2
+A133: 18
+
+Q134: Evaluate the expression: (6 + 5) × 3
+A134: 33
+
+Q135: Evaluate the expression: (2 + 6) × 4
+A135: 32
+
+Q136: Evaluate the expression: (3 + 3) × 5
+A136: 30
+
+Q137: Evaluate the expression: (4 + 4) × 6
+A137: 48
+
+Q138: Evaluate the expression: (5 + 5) × 1
+A138: 10
+
+Q139: Evaluate the expression: (6 + 6) × 2
+A139: 24
+
+Q140: Evaluate the expression: (2 + 3) × 3
+A140: 15
+
+Q141: Evaluate the expression: (3 + 4) × 4
+A141: 28
+
+Q142: Evaluate the expression: (4 + 5) × 5
+A142: 45
+
+Q143: Evaluate the expression: (5 + 6) × 6
+A143: 66
+
+Q144: Evaluate the expression: (6 + 3) × 1
+A144: 9
+
+Q145: Evaluate the expression: (2 + 4) × 2
+A145: 12
+
+Q146: Evaluate the expression: (3 + 5) × 3
+A146: 24
+
+Q147: Evaluate the expression: (4 + 6) × 4
+A147: 40
+
+Q148: Evaluate the expression: (5 + 3) × 5
+A148: 40
+
+Q149: Evaluate the expression: (6 + 4) × 6
+A149: 60
+
+Q150: Evaluate the expression: (2 + 5) × 1
+A150: 7
+
+Q151: Evaluate the expression: (3 + 6) × 2
+A151: 18
+
+Q152: Evaluate the expression: (4 + 3) × 3
+A152: 21
+
+Q153: Evaluate the expression: (5 + 4) × 4
+A153: 36
+
+Q154: Evaluate the expression: (6 + 5) × 5
+A154: 55
+
+Q155: Evaluate the expression: (2 + 6) × 6
+A155: 48
+
+Q156: Evaluate the expression: (3 + 3) × 1
+A156: 6
+
+Q157: Evaluate the expression: (4 + 4) × 2
+A157: 16
+
+Q158: Evaluate the expression: (5 + 5) × 3
+A158: 30
+
+Q159: Evaluate the expression: (6 + 6) × 4
+A159: 48
+
+Q160: Evaluate the expression: (2 + 3) × 5
+A160: 25
+
+Q161: Starting at origin (0,0), if you move 9 units right and 9 units up, what is the point?
+A161: (9, 9)
+
+Q162: Starting at origin (0,0), if you move 1 units right and 1 units up, what is the point?
+A162: (1, 1)
+
+Q163: Starting at origin (0,0), if you move 2 units right and 2 units up, what is the point?
+A163: (2, 2)
+
+Q164: Starting at origin (0,0), if you move 3 units right and 3 units up, what is the point?
+A164: (3, 3)
+
+Q165: Starting at origin (0,0), if you move 4 units right and 4 units up, what is the point?
+A165: (4, 4)
+
+Q166: Starting at origin (0,0), if you move 5 units right and 5 units up, what is the point?
+A166: (5, 5)
+
+Q167: Starting at origin (0,0), if you move 6 units right and 6 units up, what is the point?
+A167: (6, 6)
+
+Q168: Starting at origin (0,0), if you move 7 units right and 7 units up, what is the point?
+A168: (7, 7)
+
+Q169: Starting at origin (0,0), if you move 8 units right and 8 units up, what is the point?
+A169: (8, 8)
+
+Q170: Starting at origin (0,0), if you move 9 units right and 9 units up, what is the point?
+A170: (9, 9)
+
+Q171: Starting at origin (0,0), if you move 1 units right and 1 units up, what is the point?
+A171: (1, 1)
+
+Q172: Starting at origin (0,0), if you move 2 units right and 2 units up, what is the point?
+A172: (2, 2)
+
+Q173: Starting at origin (0,0), if you move 3 units right and 3 units up, what is the point?
+A173: (3, 3)
+
+Q174: Starting at origin (0,0), if you move 4 units right and 4 units up, what is the point?
+A174: (4, 4)
+
+Q175: Starting at origin (0,0), if you move 5 units right and 5 units up, what is the point?
+A175: (5, 5)
+
+Q176: Starting at origin (0,0), if you move 6 units right and 6 units up, what is the point?
+A176: (6, 6)
+
+Q177: Starting at origin (0,0), if you move 7 units right and 7 units up, what is the point?
+A177: (7, 7)
+
+Q178: Starting at origin (0,0), if you move 8 units right and 8 units up, what is the point?
+A178: (8, 8)
+
+Q179: Starting at origin (0,0), if you move 9 units right and 9 units up, what is the point?
+A179: (9, 9)
+
+Q180: Starting at origin (0,0), if you move 1 units right and 1 units up, what is the point?
+A180: (1, 1)
+
+Q181: Starting at origin (0,0), if you move 2 units right and 2 units up, what is the point?
+A181: (2, 2)
+
+Q182: Starting at origin (0,0), if you move 3 units right and 3 units up, what is the point?
+A182: (3, 3)
+
+Q183: Starting at origin (0,0), if you move 4 units right and 4 units up, what is the point?
+A183: (4, 4)
+
+Q184: Starting at origin (0,0), if you move 5 units right and 5 units up, what is the point?
+A184: (5, 5)
+
+Q185: Starting at origin (0,0), if you move 6 units right and 6 units up, what is the point?
+A185: (6, 6)
+
+Q186: Starting at origin (0,0), if you move 7 units right and 7 units up, what is the point?
+A186: (7, 7)
+
+Q187: Starting at origin (0,0), if you move 8 units right and 8 units up, what is the point?
+A187: (8, 8)
+
+Q188: Starting at origin (0,0), if you move 9 units right and 9 units up, what is the point?
+A188: (9, 9)
+
+Q189: Starting at origin (0,0), if you move 1 units right and 1 units up, what is the point?
+A189: (1, 1)
+
+Q190: Starting at origin (0,0), if you move 2 units right and 2 units up, what is the point?
+A190: (2, 2)
+
+Q191: Starting at origin (0,0), if you move 3 units right and 3 units up, what is the point?
+A191: (3, 3)
+
+Q192: Starting at origin (0,0), if you move 4 units right and 4 units up, what is the point?
+A192: (4, 4)
+
+Q193: Starting at origin (0,0), if you move 5 units right and 5 units up, what is the point?
+A193: (5, 5)
+
+Q194: Starting at origin (0,0), if you move 6 units right and 6 units up, what is the point?
+A194: (6, 6)
+
+Q195: Starting at origin (0,0), if you move 7 units right and 7 units up, what is the point?
+A195: (7, 7)
+
+Q196: Starting at origin (0,0), if you move 8 units right and 8 units up, what is the point?
+A196: (8, 8)
+
+Q197: Starting at origin (0,0), if you move 9 units right and 9 units up, what is the point?
+A197: (9, 9)
+
+Q198: Starting at origin (0,0), if you move 1 units right and 1 units up, what is the point?
+A198: (1, 1)
+
+Q199: Starting at origin (0,0), if you move 2 units right and 2 units up, what is the point?
+A199: (2, 2)
+
+Q200: Starting at origin (0,0), if you move 3 units right and 3 units up, what is the point?
+A200: (3, 3)
+

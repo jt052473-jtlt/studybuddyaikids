@@ -1,0 +1,6 @@
+{
+  "name": "studybuddy-frontend",
+  "version": "1.0.0",
+  "description": "Frontend static app for StudyBuddy AI Kids",
+  "type": "module"
+}

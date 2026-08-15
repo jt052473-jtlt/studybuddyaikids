@@ -1,0 +1,28 @@
+{
+  "lang": "en",
+  "name": "English",
+  "dir": "ltr",
+  "translations": {
+    "appTitle": "StudyBuddy AI Kids",
+    "tagline": "Your Voice-Powered Learning Companion",
+    "selectGrade": "Select Grade Band",
+    "selectSubject": "Select Subject",
+    "selectPlushie": "Choose Your Plushie Companion",
+    "listening": "Listening... Speak now!",
+    "speaking": "Plushie is speaking...",
+    "paused": "Voice paused",
+    "micOff": "Microphone off",
+    "submitAnswer": "Submit Answer",
+    "askHint": "Ask for Hint 💡",
+    "nextQuestion": "Next Question ➡️",
+    "makeMeLaugh": "Tell Me a Joke 😄",
+    "streak": "Day Streak",
+    "stars": "Stars Collected",
+    "openMysteryBox": "Open Mystery Box! 🎁",
+    "congratulations": "Awesome Job! 🎉",
+    "correct": "That's Correct!",
+    "tryAgain": "Good try! Give it another shot!",
+    "unlockedSticker": "You unlocked a new sticker!",
+    "close": "Close"
+  }
+}

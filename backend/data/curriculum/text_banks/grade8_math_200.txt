@@ -1,0 +1,600 @@
+Q1: Simplify: (2^3) × (2^3)
+A1: 2^6
+
+Q2: Simplify: (2^4) × (2^3)
+A2: 2^7
+
+Q3: Simplify: (2^5) × (2^3)
+A3: 2^8
+
+Q4: Simplify: (2^6) × (2^3)
+A4: 2^9
+
+Q5: Simplify: (2^2) × (2^3)
+A5: 2^5
+
+Q6: Simplify: (2^3) × (2^3)
+A6: 2^6
+
+Q7: Simplify: (2^4) × (2^3)
+A7: 2^7
+
+Q8: Simplify: (2^5) × (2^3)
+A8: 2^8
+
+Q9: Simplify: (2^6) × (2^3)
+A9: 2^9
+
+Q10: Simplify: (2^2) × (2^3)
+A10: 2^5
+
+Q11: Simplify: (2^3) × (2^3)
+A11: 2^6
+
+Q12: Simplify: (2^4) × (2^3)
+A12: 2^7
+
+Q13: Simplify: (2^5) × (2^3)
+A13: 2^8
+
+Q14: Simplify: (2^6) × (2^3)
+A14: 2^9
+
+Q15: Simplify: (2^2) × (2^3)
+A15: 2^5
+
+Q16: Simplify: (2^3) × (2^3)
+A16: 2^6
+
+Q17: Simplify: (2^4) × (2^3)
+A17: 2^7
+
+Q18: Simplify: (2^5) × (2^3)
+A18: 2^8
+
+Q19: Simplify: (2^6) × (2^3)
+A19: 2^9
+
+Q20: Simplify: (2^2) × (2^3)
+A20: 2^5
+
+Q21: Simplify: (2^3) × (2^3)
+A21: 2^6
+
+Q22: Simplify: (2^4) × (2^3)
+A22: 2^7
+
+Q23: Simplify: (2^5) × (2^3)
+A23: 2^8
+
+Q24: Simplify: (2^6) × (2^3)
+A24: 2^9
+
+Q25: Simplify: (2^2) × (2^3)
+A25: 2^5
+
+Q26: Simplify: (2^3) × (2^3)
+A26: 2^6
+
+Q27: Simplify: (2^4) × (2^3)
+A27: 2^7
+
+Q28: Simplify: (2^5) × (2^3)
+A28: 2^8
+
+Q29: Simplify: (2^6) × (2^3)
+A29: 2^9
+
+Q30: Simplify: (2^2) × (2^3)
+A30: 2^5
+
+Q31: Simplify: (2^3) × (2^3)
+A31: 2^6
+
+Q32: Simplify: (2^4) × (2^3)
+A32: 2^7
+
+Q33: Simplify: (2^5) × (2^3)
+A33: 2^8
+
+Q34: Simplify: (2^6) × (2^3)
+A34: 2^9
+
+Q35: Simplify: (2^2) × (2^3)
+A35: 2^5
+
+Q36: Simplify: (2^3) × (2^3)
+A36: 2^6
+
+Q37: Simplify: (2^4) × (2^3)
+A37: 2^7
+
+Q38: Simplify: (2^5) × (2^3)
+A38: 2^8
+
+Q39: Simplify: (2^6) × (2^3)
+A39: 2^9
+
+Q40: Simplify: (2^2) × (2^3)
+A40: 2^5
+
+Q41: In the linear equation y = 6x + 2, what is the slope of the line?
+A41: 6
+
+Q42: In the linear equation y = 1x + 3, what is the slope of the line?
+A42: 1
+
+Q43: In the linear equation y = 2x + 4, what is the slope of the line?
+A43: 2
+
+Q44: In the linear equation y = 3x + 5, what is the slope of the line?
+A44: 3
+
+Q45: In the linear equation y = 4x + 1, what is the slope of the line?
+A45: 4
+
+Q46: In the linear equation y = 5x + 2, what is the slope of the line?
+A46: 5
+
+Q47: In the linear equation y = 6x + 3, what is the slope of the line?
+A47: 6
+
+Q48: In the linear equation y = 1x + 4, what is the slope of the line?
+A48: 1
+
+Q49: In the linear equation y = 2x + 5, what is the slope of the line?
+A49: 2
+
+Q50: In the linear equation y = 3x + 1, what is the slope of the line?
+A50: 3
+
+Q51: In the linear equation y = 4x + 2, what is the slope of the line?
+A51: 4
+
+Q52: In the linear equation y = 5x + 3, what is the slope of the line?
+A52: 5
+
+Q53: In the linear equation y = 6x + 4, what is the slope of the line?
+A53: 6
+
+Q54: In the linear equation y = 1x + 5, what is the slope of the line?
+A54: 1
+
+Q55: In the linear equation y = 2x + 1, what is the slope of the line?
+A55: 2
+
+Q56: In the linear equation y = 3x + 2, what is the slope of the line?
+A56: 3
+
+Q57: In the linear equation y = 4x + 3, what is the slope of the line?
+A57: 4
+
+Q58: In the linear equation y = 5x + 4, what is the slope of the line?
+A58: 5
+
+Q59: In the linear equation y = 6x + 5, what is the slope of the line?
+A59: 6
+
+Q60: In the linear equation y = 1x + 1, what is the slope of the line?
+A60: 1
+
+Q61: In the linear equation y = 2x + 2, what is the slope of the line?
+A61: 2
+
+Q62: In the linear equation y = 3x + 3, what is the slope of the line?
+A62: 3
+
+Q63: In the linear equation y = 4x + 4, what is the slope of the line?
+A63: 4
+
+Q64: In the linear equation y = 5x + 5, what is the slope of the line?
+A64: 5
+
+Q65: In the linear equation y = 6x + 1, what is the slope of the line?
+A65: 6
+
+Q66: In the linear equation y = 1x + 2, what is the slope of the line?
+A66: 1
+
+Q67: In the linear equation y = 2x + 3, what is the slope of the line?
+A67: 2
+
+Q68: In the linear equation y = 3x + 4, what is the slope of the line?
+A68: 3
+
+Q69: In the linear equation y = 4x + 5, what is the slope of the line?
+A69: 4
+
+Q70: In the linear equation y = 5x + 1, what is the slope of the line?
+A70: 5
+
+Q71: In the linear equation y = 6x + 2, what is the slope of the line?
+A71: 6
+
+Q72: In the linear equation y = 1x + 3, what is the slope of the line?
+A72: 1
+
+Q73: In the linear equation y = 2x + 4, what is the slope of the line?
+A73: 2
+
+Q74: In the linear equation y = 3x + 5, what is the slope of the line?
+A74: 3
+
+Q75: In the linear equation y = 4x + 1, what is the slope of the line?
+A75: 4
+
+Q76: In the linear equation y = 5x + 2, what is the slope of the line?
+A76: 5
+
+Q77: In the linear equation y = 6x + 3, what is the slope of the line?
+A77: 6
+
+Q78: In the linear equation y = 1x + 4, what is the slope of the line?
+A78: 1
+
+Q79: In the linear equation y = 2x + 5, what is the slope of the line?
+A79: 2
+
+Q80: In the linear equation y = 3x + 1, what is the slope of the line?
+A80: 3
+
+Q81: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A81: 5 cm
+
+Q82: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A82: 10 cm
+
+Q83: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A83: 5 cm
+
+Q84: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A84: 10 cm
+
+Q85: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A85: 5 cm
+
+Q86: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A86: 10 cm
+
+Q87: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A87: 5 cm
+
+Q88: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A88: 10 cm
+
+Q89: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A89: 5 cm
+
+Q90: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A90: 10 cm
+
+Q91: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A91: 5 cm
+
+Q92: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A92: 10 cm
+
+Q93: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A93: 5 cm
+
+Q94: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A94: 10 cm
+
+Q95: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A95: 5 cm
+
+Q96: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A96: 10 cm
+
+Q97: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A97: 5 cm
+
+Q98: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A98: 10 cm
+
+Q99: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A99: 5 cm
+
+Q100: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A100: 10 cm
+
+Q101: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A101: 5 cm
+
+Q102: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A102: 10 cm
+
+Q103: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A103: 5 cm
+
+Q104: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A104: 10 cm
+
+Q105: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A105: 5 cm
+
+Q106: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A106: 10 cm
+
+Q107: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A107: 5 cm
+
+Q108: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A108: 10 cm
+
+Q109: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A109: 5 cm
+
+Q110: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A110: 10 cm
+
+Q111: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A111: 5 cm
+
+Q112: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A112: 10 cm
+
+Q113: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A113: 5 cm
+
+Q114: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A114: 10 cm
+
+Q115: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A115: 5 cm
+
+Q116: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A116: 10 cm
+
+Q117: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A117: 5 cm
+
+Q118: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A118: 10 cm
+
+Q119: In a right triangle with legs a = 3 cm and b = 4 cm, find hypotenuse c using a² + b² = c².
+A119: 5 cm
+
+Q120: In a right triangle with legs a = 6 cm and b = 8 cm, find hypotenuse c using a² + b² = c².
+A120: 10 cm
+
+Q121: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A121: (2, 4)
+
+Q122: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A122: (2, 4)
+
+Q123: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A123: (2, 4)
+
+Q124: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A124: (2, 4)
+
+Q125: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A125: (2, 4)
+
+Q126: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A126: (2, 4)
+
+Q127: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A127: (2, 4)
+
+Q128: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A128: (2, 4)
+
+Q129: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A129: (2, 4)
+
+Q130: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A130: (2, 4)
+
+Q131: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A131: (2, 4)
+
+Q132: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A132: (2, 4)
+
+Q133: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A133: (2, 4)
+
+Q134: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A134: (2, 4)
+
+Q135: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A135: (2, 4)
+
+Q136: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A136: (2, 4)
+
+Q137: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A137: (2, 4)
+
+Q138: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A138: (2, 4)
+
+Q139: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A139: (2, 4)
+
+Q140: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A140: (2, 4)
+
+Q141: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A141: (2, 4)
+
+Q142: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A142: (2, 4)
+
+Q143: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A143: (2, 4)
+
+Q144: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A144: (2, 4)
+
+Q145: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A145: (2, 4)
+
+Q146: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A146: (2, 4)
+
+Q147: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A147: (2, 4)
+
+Q148: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A148: (2, 4)
+
+Q149: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A149: (2, 4)
+
+Q150: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A150: (2, 4)
+
+Q151: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A151: (2, 4)
+
+Q152: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A152: (2, 4)
+
+Q153: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A153: (2, 4)
+
+Q154: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A154: (2, 4)
+
+Q155: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A155: (2, 4)
+
+Q156: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A156: (2, 4)
+
+Q157: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A157: (2, 4)
+
+Q158: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A158: (2, 4)
+
+Q159: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A159: (2, 4)
+
+Q160: Which ordered pair is a solution to the system: y = x + 2 and y = 2x?
+A160: (2, 4)
+
+Q161: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A161: 197.82 cm³
+
+Q162: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A162: 197.82 cm³
+
+Q163: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A163: 197.82 cm³
+
+Q164: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A164: 197.82 cm³
+
+Q165: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A165: 197.82 cm³
+
+Q166: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A166: 197.82 cm³
+
+Q167: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A167: 197.82 cm³
+
+Q168: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A168: 197.82 cm³
+
+Q169: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A169: 197.82 cm³
+
+Q170: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A170: 197.82 cm³
+
+Q171: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A171: 197.82 cm³
+
+Q172: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A172: 197.82 cm³
+
+Q173: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A173: 197.82 cm³
+
+Q174: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A174: 197.82 cm³
+
+Q175: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A175: 197.82 cm³
+
+Q176: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A176: 197.82 cm³
+
+Q177: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A177: 197.82 cm³
+
+Q178: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A178: 197.82 cm³
+
+Q179: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A179: 197.82 cm³
+
+Q180: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A180: 197.82 cm³
+
+Q181: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A181: 197.82 cm³
+
+Q182: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A182: 197.82 cm³
+
+Q183: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A183: 197.82 cm³
+
+Q184: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A184: 197.82 cm³
+
+Q185: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A185: 197.82 cm³
+
+Q186: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A186: 197.82 cm³
+
+Q187: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A187: 197.82 cm³
+
+Q188: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A188: 197.82 cm³
+
+Q189: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A189: 197.82 cm³
+
+Q190: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A190: 197.82 cm³
+
+Q191: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A191: 197.82 cm³
+
+Q192: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A192: 197.82 cm³
+
+Q193: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A193: 197.82 cm³
+
+Q194: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A194: 197.82 cm³
+
+Q195: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A195: 197.82 cm³
+
+Q196: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A196: 197.82 cm³
+
+Q197: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A197: 197.82 cm³
+
+Q198: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A198: 197.82 cm³
+
+Q199: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A199: 197.82 cm³
+
+Q200: Find the volume of a cylinder with radius 3 cm and height 7 cm (V = πr²h, π ≈ 3.14).
+A200: 197.82 cm³
+

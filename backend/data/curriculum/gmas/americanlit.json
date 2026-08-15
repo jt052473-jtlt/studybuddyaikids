@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-americanlit-001",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-002",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-003",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q3] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-004",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q4] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-005",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q5] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-006",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q6] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-007",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q7] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-008",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q8] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-009",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q9] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-010",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q10] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-011",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q11] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-012",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q12] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-013",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q13] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-014",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q14] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-015",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q15] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-016",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q16] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-017",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q17] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-018",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q18] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-019",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q19] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-020",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q20] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-021",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q21] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-022",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q22] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-023",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q23] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-024",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q24] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-025",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q25] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-026",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q26] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-027",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q27] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-028",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q28] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-029",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q29] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-030",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q30] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-031",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q31] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-032",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q32] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-033",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q33] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-034",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q34] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-035",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q35] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-036",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q36] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-037",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q37] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-038",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q38] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-039",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q39] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-040",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q40] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-041",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q41] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-042",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q42] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-043",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q43] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-044",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q44] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-045",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q45] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-046",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q46] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-047",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q47] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-048",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q48] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-049",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q49] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-050",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q50] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-051",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q51] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-052",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q52] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-053",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q53] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-054",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q54] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-055",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q55] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-056",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q56] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-057",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q57] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-058",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q58] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-059",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q59] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-060",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q60] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-061",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q61] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-062",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q62] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-063",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q63] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-064",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q64] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-065",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q65] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-066",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q66] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-067",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q67] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-068",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q68] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-069",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q69] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-070",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q70] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-071",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q71] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-072",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q72] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-073",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q73] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-074",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q74] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-075",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q75] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-076",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q76] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-077",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q77] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-078",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q78] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-079",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q79] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-080",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q80] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-081",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q81] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-082",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q82] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-083",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q83] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-084",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q84] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-085",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q85] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-086",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q86] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-087",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q87] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-088",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q88] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-089",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q89] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-090",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q90] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-091",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q91] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-092",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q92] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-093",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q93] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-094",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q94] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-095",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q95] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-096",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q96] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-097",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q97] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-098",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q98] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-099",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q99] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-100",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q100] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-101",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q101] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-102",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q102] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-103",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q103] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-104",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q104] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-105",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q105] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-106",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q106] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-107",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q107] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-108",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q108] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-109",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q109] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-110",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q110] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-111",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q111] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-112",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q112] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-113",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q113] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-114",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q114] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-115",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q115] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-116",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q116] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-117",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q117] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-118",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q118] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-119",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q119] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-120",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q120] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-121",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q121] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-122",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q122] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-123",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q123] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-124",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q124] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-125",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q125] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-126",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q126] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-127",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q127] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-128",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q128] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-129",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q129] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-130",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q130] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-131",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q131] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-132",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q132] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-133",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q133] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-134",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q134] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-135",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q135] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-136",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q136] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-137",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q137] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-138",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q138] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-139",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q139] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-140",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q140] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-141",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q141] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-142",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q142] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-143",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q143] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-144",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q144] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-145",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q145] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-146",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q146] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-147",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q147] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-148",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q148] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-149",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q149] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-150",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q150] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-151",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q151] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-152",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q152] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-153",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q153] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-154",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q154] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-155",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q155] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-156",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q156] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-157",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q157] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-158",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q158] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-159",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q159] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-160",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q160] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-161",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q161] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-162",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q162] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-163",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q163] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-164",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q164] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-165",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q165] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-166",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q166] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-167",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q167] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-168",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q168] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-169",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q169] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-170",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q170] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-171",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q171] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-172",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q172] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-173",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q173] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-174",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q174] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-175",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q175] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-176",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q176] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-177",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q177] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-178",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q178] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-179",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q179] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-180",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q180] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-181",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q181] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-182",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q182] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-183",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q183] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-184",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q184] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-185",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q185] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-186",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q186] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-187",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q187] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-188",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q188] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-189",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q189] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-190",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q190] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-191",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.2",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q191] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-192",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.3",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q192] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-193",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.4",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q193] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-194",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.5",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q194] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-195",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.6",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q195] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-196",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.7",
+    "difficulty": 0.4,
+    "text": "[American Literature EOC Q196] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-197",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.8",
+    "difficulty": 0.5,
+    "text": "[American Literature EOC Q197] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-198",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.9",
+    "difficulty": 0.6,
+    "text": "[American Literature EOC Q198] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  },
+  {
+    "id": "gmas-americanlit-199",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.10",
+    "difficulty": 0.7,
+    "text": "[American Literature EOC Q199] (Lit - Literary Devices) What figure of speech compares two things using 'like' or 'as'?",
+    "choices": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Hyperbole"
+    ],
+    "answer": "Simile",
+    "hint": "Think about literary devices basics.",
+    "explanation": "Similes use 'like' or 'as'."
+  },
+  {
+    "id": "gmas-americanlit-200",
+    "subject": "gmas",
+    "grade": "americanlit",
+    "gradeBand": "gmas",
+    "standard": "GMAS.AMERICANLIT.1",
+    "difficulty": 0.3,
+    "text": "[American Literature EOC Q200] (Lit - Themes) Which theme is prominent in 'The Great Gatsby'?",
+    "choices": [
+      "The American Dream and illusion",
+      "Medieval knights",
+      "Space travel",
+      "Farming tips"
+    ],
+    "answer": "The American Dream and illusion",
+    "hint": "Think about themes basics.",
+    "explanation": "Gatsby explores the American Dream."
+  }
+]

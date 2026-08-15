@@ -1,0 +1,339 @@
+/* ============================================================
+   ROOT & RESET
+   ============================================================ */
+:root {
+  --vh: 1vh;
+  --primary: #6C63FF;
+  --primary-dark: #5A52D5;
+  --bg: #F5F3FF;
+  --card-bg: #FFFFFF;
+  --text: #1E1B2E;
+  --text-light: #6B6882;
+  --shadow: 0 8px 30px rgba(108, 99, 255, 0.15);
+  --radius: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ============================================================
+   APP SHELL (Part B1)
+   ============================================================ */
+#app {
+  position: relative;
+  width: 100vw;
+  height: calc(var(--vh) * 100);
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* ============================================================
+   SCREEN WRAPPER (Part B3)
+   ============================================================ */
+.screen {
+  height: calc(var(--vh) * 100);
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+           env(safe-area-inset-bottom) env(safe-area-inset-left);
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
+}
+.screen.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* ============================================================
+   SCREEN CONTENT (Part B4) – scrolls internally, no visible bar
+   ============================================================ */
+.screen-content {
+  width: 90%;
+  max-width: 480px;
+  max-height: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 8px 0;
+}
+.screen-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================================================
+   RESPONSIVE BREAKPOINTS (Part B6)
+   ============================================================ */
+@media (min-width: 768px) {
+  .screen-content { max-width: 600px; }
+}
+@media (min-width: 1024px) {
+  .screen-content { max-width: 480px; }
+}
+
+/* ============================================================
+   LANDSCAPE / SHORT-VIEWPORT HANDLING (Part B8)
+   ============================================================ */
+@media (orientation: landscape) and (max-height: 500px) {
+  .screen-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 90vw;
+  }
+  .mascot {
+    width: clamp(80px, 18vh, 160px);
+  }
+  .question-card {
+    width: clamp(240px, 50vw, 420px);
+  }
+  .action-button {
+    font-size: clamp(14px, 3vh, 18px);
+    padding: clamp(8px, 2vh, 14px);
+  }
+}
+
+/* ============================================================
+   COMPONENT SCALING (Part B7)
+   ============================================================ */
+.mascot {
+  width: clamp(120px, min(30vw, 30vh), 260px);
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.question-card {
+  width: clamp(280px, 80vw, 480px);
+  padding: clamp(16px, 4vw, 24px);
+  border-radius: 20px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  margin: 0 auto;
+}
+
+.question-text {
+  font-size: clamp(18px, 4.5vw, 28px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.action-button {
+  font-size: clamp(16px, 4vw, 22px);
+  padding: clamp(10px, 3vw, 18px);
+  border-radius: 16px;
+  width: 100%;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+.action-button:active {
+  transform: scale(0.96);
+}
+.action-button.primary {
+  background: var(--primary);
+}
+.action-button.primary:hover {
+  background: var(--primary-dark);
+}
+.action-button.secondary {
+  background: #E8E6F0;
+  color: var(--text);
+}
+.action-button.small {
+  font-size: clamp(14px, 3vw, 18px);
+  padding: clamp(6px, 2vw, 12px);
+  width: auto;
+  min-width: 80px;
+}
+
+.action-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  width: 100%;
+}
+
+/* ============================================================
+   SUBJECT CHIPS / NAV (Part B12)
+   ============================================================ */
+.subject-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+.subject-chip {
+  font-size: clamp(12px, 2.5vw, 18px);
+  padding: 6px 16px;
+  border-radius: 30px;
+  background: var(--primary);
+  color: white;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+/* ============================================================
+   AVATAR & ONBOARDING CARDS
+   ============================================================ */
+.avatar-card {
+  transition: transform 0.2s, border-color 0.2s;
+}
+.avatar-card:hover {
+  transform: scale(1.1);
+}
+.avatar-card.selected {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 15px rgba(108, 99, 255, 0.4);
+}
+
+/* ============================================================
+   RTL SUPPORT (Part B5)
+   ============================================================ */
+[dir="rtl"] .screen-content {
+  direction: rtl;
+}
+[dir="rtl"] .subject-chips {
+  flex-direction: row-reverse;
+}
+[dir="rtl"] .action-button {
+  direction: rtl;
+}
+
+/* ============================================================
+   FEEDBACK / REWARD SCREENS
+   ============================================================ */
+.feedback-title {
+  font-size: clamp(24px, 5vw, 40px);
+  font-weight: 700;
+}
+.feedback-title.correct { color: #2ECC71; }
+.feedback-title.tryagain { color: #F1C40F; }
+
+.reward-stats p {
+  font-size: clamp(18px, 4vw, 28px);
+  margin: 6px 0;
+}
+
+/* ============================================================
+   VOICE ORB PLACEMENT (inside .screen-content)
+   ============================================================ */
+#voice-orb-container,
+#voice-orb-container-toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.voice-orb {
+  width: clamp(80px, 20vw, 140px);
+  height: clamp(80px, 20vw, 140px);
+  border-radius: 50%;
+  background: var(--primary);
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 0 0 rgba(108, 99, 255, 0.4);
+}
+.voice-orb.listening {
+  animation: pulse 1.2s infinite;
+  background: #2ECC71;
+}
+.voice-orb.speaking {
+  animation: pulse 0.8s infinite;
+  background: #F1C40F;
+}
+@keyframes pulse {
+  0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(108, 99, 255, 0.4); }
+  70%  { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(108, 99, 255, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(108, 99, 255, 0); }
+}
+
+/* ============================================================
+   SETTINGS / MISC
+   ============================================================ */
+.setting-group {
+  text-align: left;
+  margin: 12px 0;
+}
+.setting-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.setting-group select {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #D0CDE0;
+  font-size: 16px;
+  background: white;
+}
+
+.app-title {
+  font-size: clamp(28px, 6vw, 48px);
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary), #A78BFA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.subtitle {
+  font-size: clamp(16px, 3vw, 22px);
+  color: var(--text-light);
+}
+
+.camera-preview {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: #2D2B3E;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+  padding: 0 4px;
+}
+.score-display {
+  font-size: clamp(16px, 3vw, 22px);
+  font-weight: 600;
+}

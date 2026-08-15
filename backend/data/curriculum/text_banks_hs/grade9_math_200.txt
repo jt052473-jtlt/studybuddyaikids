@@ -1,0 +1,600 @@
+Q1: Solve for x: 3x + 4 = 10
+A1: x = 2
+
+Q2: Solve for x: 4x + 5 = 17
+A2: x = 3
+
+Q3: Solve for x: 5x + 6 = 26
+A3: x = 4
+
+Q4: Solve for x: 6x + 7 = 37
+A4: x = 5
+
+Q5: Solve for x: 7x + 8 = 50
+A5: x = 6
+
+Q6: Solve for x: 8x + 3 = 59
+A6: x = 7
+
+Q7: Solve for x: 9x + 4 = 76
+A7: x = 8
+
+Q8: Solve for x: 2x + 5 = 23
+A8: x = 9
+
+Q9: Solve for x: 3x + 6 = 36
+A9: x = 10
+
+Q10: Solve for x: 4x + 7 = 11
+A10: x = 1
+
+Q11: Solve for x: 5x + 8 = 18
+A11: x = 2
+
+Q12: Solve for x: 6x + 3 = 21
+A12: x = 3
+
+Q13: Solve for x: 7x + 4 = 32
+A13: x = 4
+
+Q14: Solve for x: 8x + 5 = 45
+A14: x = 5
+
+Q15: Solve for x: 9x + 6 = 60
+A15: x = 6
+
+Q16: Solve for x: 2x + 7 = 21
+A16: x = 7
+
+Q17: Solve for x: 3x + 8 = 32
+A17: x = 8
+
+Q18: Solve for x: 4x + 3 = 39
+A18: x = 9
+
+Q19: Solve for x: 5x + 4 = 54
+A19: x = 10
+
+Q20: Solve for x: 6x + 5 = 11
+A20: x = 1
+
+Q21: Solve for x: 7x + 6 = 20
+A21: x = 2
+
+Q22: Solve for x: 8x + 7 = 31
+A22: x = 3
+
+Q23: Solve for x: 9x + 8 = 44
+A23: x = 4
+
+Q24: Solve for x: 2x + 3 = 13
+A24: x = 5
+
+Q25: Solve for x: 3x + 4 = 22
+A25: x = 6
+
+Q26: Solve for x: 4x + 5 = 33
+A26: x = 7
+
+Q27: Solve for x: 5x + 6 = 46
+A27: x = 8
+
+Q28: Solve for x: 6x + 7 = 61
+A28: x = 9
+
+Q29: Solve for x: 7x + 8 = 78
+A29: x = 10
+
+Q30: Solve for x: 8x + 3 = 11
+A30: x = 1
+
+Q31: Solve for x: 9x + 4 = 22
+A31: x = 2
+
+Q32: Solve for x: 2x + 5 = 11
+A32: x = 3
+
+Q33: Solve for x: 3x + 6 = 18
+A33: x = 4
+
+Q34: Solve for x: 4x + 7 = 27
+A34: x = 5
+
+Q35: Solve for x: 5x + 8 = 38
+A35: x = 6
+
+Q36: Solve for x: 6x + 3 = 45
+A36: x = 7
+
+Q37: Solve for x: 7x + 4 = 60
+A37: x = 8
+
+Q38: Solve for x: 8x + 5 = 77
+A38: x = 9
+
+Q39: Solve for x: 9x + 6 = 96
+A39: x = 10
+
+Q40: Solve for x: 2x + 7 = 9
+A40: x = 1
+
+Q41: Solve for x: 3x + 8 = 14
+A41: x = 2
+
+Q42: Solve for x: 4x + 3 = 15
+A42: x = 3
+
+Q43: Solve for x: 5x + 4 = 24
+A43: x = 4
+
+Q44: Solve for x: 6x + 5 = 35
+A44: x = 5
+
+Q45: Solve for x: 7x + 6 = 48
+A45: x = 6
+
+Q46: Solve for x: 8x + 7 = 63
+A46: x = 7
+
+Q47: Solve for x: 9x + 8 = 80
+A47: x = 8
+
+Q48: Solve for x: 2x + 3 = 21
+A48: x = 9
+
+Q49: Solve for x: 3x + 4 = 34
+A49: x = 10
+
+Q50: Solve for x: 4x + 5 = 9
+A50: x = 1
+
+Q51: What is the y-intercept of the line y = 2x + 3?
+A51: (0, 3)
+
+Q52: What is the y-intercept of the line y = 3x + 4?
+A52: (0, 4)
+
+Q53: What is the y-intercept of the line y = 4x + 5?
+A53: (0, 5)
+
+Q54: What is the y-intercept of the line y = 5x + 6?
+A54: (0, 6)
+
+Q55: What is the y-intercept of the line y = 1x + 7?
+A55: (0, 7)
+
+Q56: What is the y-intercept of the line y = 2x + 1?
+A56: (0, 1)
+
+Q57: What is the y-intercept of the line y = 3x + 2?
+A57: (0, 2)
+
+Q58: What is the y-intercept of the line y = 4x + 3?
+A58: (0, 3)
+
+Q59: What is the y-intercept of the line y = 5x + 4?
+A59: (0, 4)
+
+Q60: What is the y-intercept of the line y = 1x + 5?
+A60: (0, 5)
+
+Q61: What is the y-intercept of the line y = 2x + 6?
+A61: (0, 6)
+
+Q62: What is the y-intercept of the line y = 3x + 7?
+A62: (0, 7)
+
+Q63: What is the y-intercept of the line y = 4x + 1?
+A63: (0, 1)
+
+Q64: What is the y-intercept of the line y = 5x + 2?
+A64: (0, 2)
+
+Q65: What is the y-intercept of the line y = 1x + 3?
+A65: (0, 3)
+
+Q66: What is the y-intercept of the line y = 2x + 4?
+A66: (0, 4)
+
+Q67: What is the y-intercept of the line y = 3x + 5?
+A67: (0, 5)
+
+Q68: What is the y-intercept of the line y = 4x + 6?
+A68: (0, 6)
+
+Q69: What is the y-intercept of the line y = 5x + 7?
+A69: (0, 7)
+
+Q70: What is the y-intercept of the line y = 1x + 1?
+A70: (0, 1)
+
+Q71: What is the y-intercept of the line y = 2x + 2?
+A71: (0, 2)
+
+Q72: What is the y-intercept of the line y = 3x + 3?
+A72: (0, 3)
+
+Q73: What is the y-intercept of the line y = 4x + 4?
+A73: (0, 4)
+
+Q74: What is the y-intercept of the line y = 5x + 5?
+A74: (0, 5)
+
+Q75: What is the y-intercept of the line y = 1x + 6?
+A75: (0, 6)
+
+Q76: What is the y-intercept of the line y = 2x + 7?
+A76: (0, 7)
+
+Q77: What is the y-intercept of the line y = 3x + 1?
+A77: (0, 1)
+
+Q78: What is the y-intercept of the line y = 4x + 2?
+A78: (0, 2)
+
+Q79: What is the y-intercept of the line y = 5x + 3?
+A79: (0, 3)
+
+Q80: What is the y-intercept of the line y = 1x + 4?
+A80: (0, 4)
+
+Q81: What is the y-intercept of the line y = 2x + 5?
+A81: (0, 5)
+
+Q82: What is the y-intercept of the line y = 3x + 6?
+A82: (0, 6)
+
+Q83: What is the y-intercept of the line y = 4x + 7?
+A83: (0, 7)
+
+Q84: What is the y-intercept of the line y = 5x + 1?
+A84: (0, 1)
+
+Q85: What is the y-intercept of the line y = 1x + 2?
+A85: (0, 2)
+
+Q86: What is the y-intercept of the line y = 2x + 3?
+A86: (0, 3)
+
+Q87: What is the y-intercept of the line y = 3x + 4?
+A87: (0, 4)
+
+Q88: What is the y-intercept of the line y = 4x + 5?
+A88: (0, 5)
+
+Q89: What is the y-intercept of the line y = 5x + 6?
+A89: (0, 6)
+
+Q90: What is the y-intercept of the line y = 1x + 7?
+A90: (0, 7)
+
+Q91: What is the y-intercept of the line y = 2x + 1?
+A91: (0, 1)
+
+Q92: What is the y-intercept of the line y = 3x + 2?
+A92: (0, 2)
+
+Q93: What is the y-intercept of the line y = 4x + 3?
+A93: (0, 3)
+
+Q94: What is the y-intercept of the line y = 5x + 4?
+A94: (0, 4)
+
+Q95: What is the y-intercept of the line y = 1x + 5?
+A95: (0, 5)
+
+Q96: What is the y-intercept of the line y = 2x + 6?
+A96: (0, 6)
+
+Q97: What is the y-intercept of the line y = 3x + 7?
+A97: (0, 7)
+
+Q98: What is the y-intercept of the line y = 4x + 1?
+A98: (0, 1)
+
+Q99: What is the y-intercept of the line y = 5x + 2?
+A99: (0, 2)
+
+Q100: What is the y-intercept of the line y = 1x + 3?
+A100: (0, 3)
+
+Q101: Find the solutions to the quadratic equation: x² + (-5)x + 6 = 0
+A101: x = 2 and x = 3
+
+Q102: Find the solutions to the quadratic equation: x² + (-7)x + 12 = 0
+A102: x = 3 and x = 4
+
+Q103: Find the solutions to the quadratic equation: x² + (-9)x + 20 = 0
+A103: x = 4 and x = 5
+
+Q104: Find the solutions to the quadratic equation: x² + (-7)x + 10 = 0
+A104: x = 5 and x = 2
+
+Q105: Find the solutions to the quadratic equation: x² + (-4)x + 3 = 0
+A105: x = 1 and x = 3
+
+Q106: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A106: x = 2 and x = 4
+
+Q107: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A107: x = 3 and x = 5
+
+Q108: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A108: x = 4 and x = 2
+
+Q109: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A109: x = 5 and x = 3
+
+Q110: Find the solutions to the quadratic equation: x² + (-5)x + 4 = 0
+A110: x = 1 and x = 4
+
+Q111: Find the solutions to the quadratic equation: x² + (-7)x + 10 = 0
+A111: x = 2 and x = 5
+
+Q112: Find the solutions to the quadratic equation: x² + (-5)x + 6 = 0
+A112: x = 3 and x = 2
+
+Q113: Find the solutions to the quadratic equation: x² + (-7)x + 12 = 0
+A113: x = 4 and x = 3
+
+Q114: Find the solutions to the quadratic equation: x² + (-9)x + 20 = 0
+A114: x = 5 and x = 4
+
+Q115: Find the solutions to the quadratic equation: x² + (-6)x + 5 = 0
+A115: x = 1 and x = 5
+
+Q116: Find the solutions to the quadratic equation: x² + (-4)x + 4 = 0
+A116: x = 2 and x = 2
+
+Q117: Find the solutions to the quadratic equation: x² + (-6)x + 9 = 0
+A117: x = 3 and x = 3
+
+Q118: Find the solutions to the quadratic equation: x² + (-8)x + 16 = 0
+A118: x = 4 and x = 4
+
+Q119: Find the solutions to the quadratic equation: x² + (-10)x + 25 = 0
+A119: x = 5 and x = 5
+
+Q120: Find the solutions to the quadratic equation: x² + (-3)x + 2 = 0
+A120: x = 1 and x = 2
+
+Q121: Find the solutions to the quadratic equation: x² + (-5)x + 6 = 0
+A121: x = 2 and x = 3
+
+Q122: Find the solutions to the quadratic equation: x² + (-7)x + 12 = 0
+A122: x = 3 and x = 4
+
+Q123: Find the solutions to the quadratic equation: x² + (-9)x + 20 = 0
+A123: x = 4 and x = 5
+
+Q124: Find the solutions to the quadratic equation: x² + (-7)x + 10 = 0
+A124: x = 5 and x = 2
+
+Q125: Find the solutions to the quadratic equation: x² + (-4)x + 3 = 0
+A125: x = 1 and x = 3
+
+Q126: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A126: x = 2 and x = 4
+
+Q127: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A127: x = 3 and x = 5
+
+Q128: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A128: x = 4 and x = 2
+
+Q129: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A129: x = 5 and x = 3
+
+Q130: Find the solutions to the quadratic equation: x² + (-5)x + 4 = 0
+A130: x = 1 and x = 4
+
+Q131: Find the solutions to the quadratic equation: x² + (-7)x + 10 = 0
+A131: x = 2 and x = 5
+
+Q132: Find the solutions to the quadratic equation: x² + (-5)x + 6 = 0
+A132: x = 3 and x = 2
+
+Q133: Find the solutions to the quadratic equation: x² + (-7)x + 12 = 0
+A133: x = 4 and x = 3
+
+Q134: Find the solutions to the quadratic equation: x² + (-9)x + 20 = 0
+A134: x = 5 and x = 4
+
+Q135: Find the solutions to the quadratic equation: x² + (-6)x + 5 = 0
+A135: x = 1 and x = 5
+
+Q136: Find the solutions to the quadratic equation: x² + (-4)x + 4 = 0
+A136: x = 2 and x = 2
+
+Q137: Find the solutions to the quadratic equation: x² + (-6)x + 9 = 0
+A137: x = 3 and x = 3
+
+Q138: Find the solutions to the quadratic equation: x² + (-8)x + 16 = 0
+A138: x = 4 and x = 4
+
+Q139: Find the solutions to the quadratic equation: x² + (-10)x + 25 = 0
+A139: x = 5 and x = 5
+
+Q140: Find the solutions to the quadratic equation: x² + (-3)x + 2 = 0
+A140: x = 1 and x = 2
+
+Q141: Find the solutions to the quadratic equation: x² + (-5)x + 6 = 0
+A141: x = 2 and x = 3
+
+Q142: Find the solutions to the quadratic equation: x² + (-7)x + 12 = 0
+A142: x = 3 and x = 4
+
+Q143: Find the solutions to the quadratic equation: x² + (-9)x + 20 = 0
+A143: x = 4 and x = 5
+
+Q144: Find the solutions to the quadratic equation: x² + (-7)x + 10 = 0
+A144: x = 5 and x = 2
+
+Q145: Find the solutions to the quadratic equation: x² + (-4)x + 3 = 0
+A145: x = 1 and x = 3
+
+Q146: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A146: x = 2 and x = 4
+
+Q147: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A147: x = 3 and x = 5
+
+Q148: Find the solutions to the quadratic equation: x² + (-6)x + 8 = 0
+A148: x = 4 and x = 2
+
+Q149: Find the solutions to the quadratic equation: x² + (-8)x + 15 = 0
+A149: x = 5 and x = 3
+
+Q150: Find the solutions to the quadratic equation: x² + (-5)x + 4 = 0
+A150: x = 1 and x = 4
+
+Q151: Solve the system of equations: x + y = 4 and x - y = 0
+A151: (2, 2)
+
+Q152: Solve the system of equations: x + y = 6 and x - y = 0
+A152: (3, 3)
+
+Q153: Solve the system of equations: x + y = 8 and x - y = 0
+A153: (4, 4)
+
+Q154: Solve the system of equations: x + y = 10 and x - y = 0
+A154: (5, 5)
+
+Q155: Solve the system of equations: x + y = 7 and x - y = 5
+A155: (6, 1)
+
+Q156: Solve the system of equations: x + y = 3 and x - y = -1
+A156: (1, 2)
+
+Q157: Solve the system of equations: x + y = 5 and x - y = -1
+A157: (2, 3)
+
+Q158: Solve the system of equations: x + y = 7 and x - y = -1
+A158: (3, 4)
+
+Q159: Solve the system of equations: x + y = 9 and x - y = -1
+A159: (4, 5)
+
+Q160: Solve the system of equations: x + y = 6 and x - y = 4
+A160: (5, 1)
+
+Q161: Solve the system of equations: x + y = 8 and x - y = 4
+A161: (6, 2)
+
+Q162: Solve the system of equations: x + y = 4 and x - y = -2
+A162: (1, 3)
+
+Q163: Solve the system of equations: x + y = 6 and x - y = -2
+A163: (2, 4)
+
+Q164: Solve the system of equations: x + y = 8 and x - y = -2
+A164: (3, 5)
+
+Q165: Solve the system of equations: x + y = 5 and x - y = 3
+A165: (4, 1)
+
+Q166: Solve the system of equations: x + y = 7 and x - y = 3
+A166: (5, 2)
+
+Q167: Solve the system of equations: x + y = 9 and x - y = 3
+A167: (6, 3)
+
+Q168: Solve the system of equations: x + y = 5 and x - y = -3
+A168: (1, 4)
+
+Q169: Solve the system of equations: x + y = 7 and x - y = -3
+A169: (2, 5)
+
+Q170: Solve the system of equations: x + y = 4 and x - y = 2
+A170: (3, 1)
+
+Q171: Solve the system of equations: x + y = 6 and x - y = 2
+A171: (4, 2)
+
+Q172: Solve the system of equations: x + y = 8 and x - y = 2
+A172: (5, 3)
+
+Q173: Solve the system of equations: x + y = 10 and x - y = 2
+A173: (6, 4)
+
+Q174: Solve the system of equations: x + y = 6 and x - y = -4
+A174: (1, 5)
+
+Q175: Solve the system of equations: x + y = 3 and x - y = 1
+A175: (2, 1)
+
+Q176: Solve the system of equations: x + y = 5 and x - y = 1
+A176: (3, 2)
+
+Q177: Solve the system of equations: x + y = 7 and x - y = 1
+A177: (4, 3)
+
+Q178: Solve the system of equations: x + y = 9 and x - y = 1
+A178: (5, 4)
+
+Q179: Solve the system of equations: x + y = 11 and x - y = 1
+A179: (6, 5)
+
+Q180: Solve the system of equations: x + y = 2 and x - y = 0
+A180: (1, 1)
+
+Q181: Solve the system of equations: x + y = 4 and x - y = 0
+A181: (2, 2)
+
+Q182: Solve the system of equations: x + y = 6 and x - y = 0
+A182: (3, 3)
+
+Q183: Solve the system of equations: x + y = 8 and x - y = 0
+A183: (4, 4)
+
+Q184: Solve the system of equations: x + y = 10 and x - y = 0
+A184: (5, 5)
+
+Q185: Solve the system of equations: x + y = 7 and x - y = 5
+A185: (6, 1)
+
+Q186: Solve the system of equations: x + y = 3 and x - y = -1
+A186: (1, 2)
+
+Q187: Solve the system of equations: x + y = 5 and x - y = -1
+A187: (2, 3)
+
+Q188: Solve the system of equations: x + y = 7 and x - y = -1
+A188: (3, 4)
+
+Q189: Solve the system of equations: x + y = 9 and x - y = -1
+A189: (4, 5)
+
+Q190: Solve the system of equations: x + y = 6 and x - y = 4
+A190: (5, 1)
+
+Q191: Solve the system of equations: x + y = 8 and x - y = 4
+A191: (6, 2)
+
+Q192: Solve the system of equations: x + y = 4 and x - y = -2
+A192: (1, 3)
+
+Q193: Solve the system of equations: x + y = 6 and x - y = -2
+A193: (2, 4)
+
+Q194: Solve the system of equations: x + y = 8 and x - y = -2
+A194: (3, 5)
+
+Q195: Solve the system of equations: x + y = 5 and x - y = 3
+A195: (4, 1)
+
+Q196: Solve the system of equations: x + y = 7 and x - y = 3
+A196: (5, 2)
+
+Q197: Solve the system of equations: x + y = 9 and x - y = 3
+A197: (6, 3)
+
+Q198: Solve the system of equations: x + y = 5 and x - y = -3
+A198: (1, 4)
+
+Q199: Solve the system of equations: x + y = 7 and x - y = -3
+A199: (2, 5)
+
+Q200: Solve the system of equations: x + y = 4 and x - y = 2
+A200: (3, 1)
+

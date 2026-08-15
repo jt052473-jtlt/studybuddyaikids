@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-algebra1-001",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-002",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-003",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q3] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-004",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q4] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-005",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q5] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-006",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q6] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-007",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q7] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-008",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q8] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-009",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q9] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-010",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q10] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-011",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q11] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-012",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q12] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-013",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q13] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-014",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q14] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-015",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q15] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-016",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q16] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-017",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q17] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-018",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q18] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-019",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q19] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-020",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q20] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-021",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q21] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-022",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q22] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-023",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q23] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-024",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q24] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-025",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q25] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-026",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q26] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-027",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q27] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-028",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q28] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-029",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q29] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-030",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q30] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-031",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q31] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-032",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q32] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-033",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q33] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-034",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q34] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-035",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q35] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-036",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q36] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-037",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q37] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-038",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q38] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-039",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q39] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-040",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q40] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-041",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q41] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-042",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q42] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-043",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q43] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-044",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q44] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-045",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q45] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-046",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q46] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-047",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q47] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-048",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q48] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-049",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q49] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-050",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q50] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-051",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q51] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-052",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q52] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-053",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q53] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-054",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q54] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-055",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q55] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-056",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q56] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-057",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q57] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-058",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q58] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-059",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q59] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-060",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q60] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-061",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q61] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-062",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q62] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-063",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q63] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-064",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q64] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-065",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q65] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-066",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q66] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-067",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q67] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-068",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q68] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-069",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q69] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-070",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q70] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-071",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q71] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-072",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q72] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-073",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q73] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-074",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q74] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-075",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q75] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-076",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q76] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-077",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q77] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-078",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q78] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-079",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q79] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-080",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q80] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-081",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q81] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-082",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q82] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-083",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q83] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-084",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q84] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-085",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q85] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-086",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q86] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-087",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q87] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-088",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q88] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-089",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q89] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-090",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q90] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-091",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q91] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-092",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q92] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-093",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q93] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-094",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q94] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-095",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q95] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-096",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q96] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-097",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q97] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-098",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q98] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-099",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q99] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-100",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q100] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-101",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q101] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-102",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q102] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-103",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q103] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-104",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q104] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-105",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q105] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-106",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q106] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-107",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q107] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-108",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q108] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-109",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q109] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-110",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q110] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-111",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q111] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-112",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q112] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-113",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q113] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-114",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q114] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-115",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q115] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-116",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q116] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-117",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q117] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-118",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q118] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-119",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q119] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-120",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q120] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-121",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q121] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-122",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q122] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-123",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q123] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-124",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q124] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-125",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q125] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-126",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q126] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-127",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q127] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-128",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q128] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-129",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q129] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-130",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q130] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-131",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q131] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-132",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q132] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-133",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q133] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-134",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q134] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-135",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q135] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-136",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q136] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-137",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q137] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-138",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q138] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-139",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q139] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-140",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q140] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-141",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q141] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-142",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q142] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-143",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q143] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-144",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q144] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-145",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q145] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-146",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q146] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-147",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q147] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-148",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q148] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-149",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q149] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-150",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q150] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-151",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q151] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-152",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q152] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-153",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q153] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-154",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q154] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-155",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q155] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-156",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q156] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-157",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q157] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-158",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q158] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-159",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q159] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-160",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q160] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-161",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q161] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-162",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q162] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-163",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q163] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-164",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q164] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-165",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q165] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-166",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q166] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-167",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q167] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-168",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q168] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-169",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q169] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-170",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q170] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-171",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q171] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-172",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q172] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-173",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q173] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-174",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q174] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-175",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q175] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-176",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q176] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-177",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q177] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-178",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q178] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-179",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q179] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-180",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q180] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-181",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q181] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-182",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q182] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-183",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q183] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-184",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q184] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-185",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q185] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-186",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q186] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-187",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q187] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-188",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q188] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-189",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q189] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-190",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q190] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-191",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.2",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q191] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-192",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.3",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q192] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-193",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.4",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q193] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-194",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.5",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q194] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-195",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.6",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q195] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-196",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.7",
+    "difficulty": 0.4,
+    "text": "[Algebra I EOC Q196] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-197",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.8",
+    "difficulty": 0.5,
+    "text": "[Algebra I EOC Q197] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-198",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.9",
+    "difficulty": 0.6,
+    "text": "[Algebra I EOC Q198] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  },
+  {
+    "id": "gmas-algebra1-199",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.10",
+    "difficulty": 0.7,
+    "text": "[Algebra I EOC Q199] (Algebra - Quadratics) What are the roots of (x - 3)(x + 5) = 0?",
+    "choices": [
+      "3 and -5",
+      "-3 and 5",
+      "3 and 5",
+      "-3 and -5"
+    ],
+    "answer": "3 and -5",
+    "hint": "Think about quadratics basics.",
+    "explanation": "Set each factor to zero: x = 3, x = -5."
+  },
+  {
+    "id": "gmas-algebra1-200",
+    "subject": "gmas",
+    "grade": "algebra1",
+    "gradeBand": "gmas",
+    "standard": "GMAS.ALGEBRA1.1",
+    "difficulty": 0.3,
+    "text": "[Algebra I EOC Q200] (Algebra - Functions) What is f(4) for f(x) = 2x² - 5?",
+    "choices": [
+      "27",
+      "11",
+      "59",
+      "21"
+    ],
+    "answer": "27",
+    "hint": "Think about functions basics.",
+    "explanation": "f(4) = 2(16) - 5 = 32 - 5 = 27."
+  }
+]

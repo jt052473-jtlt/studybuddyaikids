@@ -1,0 +1,62 @@
+{
+  "stickers": [
+    {
+      "id": "stk_star_math",
+      "name": "Math Wizard Star",
+      "tier": "Common",
+      "icon": "⭐",
+      "description": "Awarded for solving math challenges!"
+    },
+    {
+      "id": "stk_rocket_sci",
+      "name": "Science Rocket",
+      "tier": "Rare",
+      "icon": "🚀",
+      "description": "Blasting off into scientific discovery!"
+    },
+    {
+      "id": "stk_golden_crown",
+      "name": "Wisdom Crown",
+      "tier": "Epic",
+      "icon": "👑",
+      "description": "Achieved a 5-question streak!"
+    },
+    {
+      "id": "stk_diamond_trophy",
+      "name": "Global Scholar Trophy",
+      "tier": "Legendary",
+      "icon": "🏆",
+      "description": "Mastered questions across global languages!"
+    }
+  ],
+  "mysteryBoxes": {
+    "tiers": [
+      { "name": "Common Box", "dropRate": 0.60, "starBonus": 10 },
+      { "name": "Rare Box", "dropRate": 0.25, "starBonus": 25 },
+      { "name": "Epic Box", "dropRate": 0.10, "starBonus": 50 },
+      { "name": "Legendary Box", "dropRate": 0.05, "starBonus": 100 }
+    ]
+  },
+  "streakMilestones": [
+    { "streak": 3, "rewardTitle": "3-Day Learning Spark", "stars": 15 },
+    { "streak": 5, "rewardTitle": "5-Day Streak Flame", "stars": 30 },
+    { "streak": 10, "rewardTitle": "10-Day Mastery Shield", "stars": 75 }
+  ],
+  "dialogues": {
+    "k-2": [
+      "You are doing so super well!",
+      "I love how hard you are trying!",
+      "High five! Let's keep exploring!"
+    ],
+    "3-5": [
+      "Great problem solving skill!",
+      "Fantastic focus! You're getting smarter every minute.",
+      "Awesome job breaking that down!"
+    ],
+    "6-12": [
+      "Excellent logical reasoning.",
+      "Strong analytical approach! Keep pushing forward.",
+      "Mastery achieved. Outstanding work."
+    ]
+  }
+}

@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "gmas-biology-001",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-002",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-003",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q3] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-004",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q4] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-005",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q5] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-006",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q6] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-007",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q7] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-008",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q8] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-009",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q9] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-010",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q10] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-011",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q11] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-012",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q12] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-013",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q13] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-014",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q14] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-015",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q15] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-016",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q16] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-017",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q17] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-018",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q18] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-019",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q19] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-020",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q20] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-021",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q21] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-022",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q22] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-023",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q23] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-024",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q24] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-025",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q25] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-026",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q26] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-027",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q27] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-028",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q28] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-029",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q29] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-030",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q30] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-031",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q31] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-032",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q32] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-033",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q33] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-034",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q34] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-035",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q35] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-036",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q36] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-037",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q37] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-038",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q38] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-039",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q39] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-040",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q40] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-041",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q41] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-042",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q42] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-043",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q43] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-044",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q44] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-045",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q45] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-046",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q46] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-047",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q47] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-048",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q48] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-049",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q49] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-050",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q50] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-051",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q51] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-052",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q52] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-053",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q53] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-054",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q54] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-055",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q55] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-056",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q56] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-057",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q57] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-058",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q58] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-059",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q59] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-060",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q60] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-061",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q61] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-062",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q62] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-063",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q63] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-064",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q64] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-065",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q65] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-066",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q66] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-067",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q67] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-068",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q68] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-069",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q69] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-070",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q70] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-071",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q71] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-072",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q72] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-073",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q73] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-074",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q74] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-075",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q75] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-076",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q76] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-077",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q77] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-078",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q78] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-079",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q79] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-080",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q80] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-081",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q81] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-082",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q82] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-083",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q83] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-084",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q84] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-085",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q85] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-086",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q86] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-087",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q87] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-088",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q88] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-089",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q89] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-090",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q90] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-091",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q91] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-092",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q92] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-093",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q93] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-094",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q94] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-095",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q95] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-096",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q96] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-097",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q97] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-098",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q98] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-099",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q99] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-100",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q100] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-101",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q101] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-102",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q102] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-103",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q103] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-104",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q104] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-105",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q105] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-106",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q106] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-107",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q107] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-108",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q108] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-109",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q109] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-110",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q110] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-111",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q111] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-112",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q112] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-113",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q113] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-114",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q114] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-115",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q115] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-116",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q116] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-117",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q117] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-118",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q118] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-119",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q119] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-120",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q120] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-121",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q121] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-122",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q122] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-123",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q123] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-124",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q124] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-125",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q125] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-126",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q126] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-127",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q127] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-128",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q128] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-129",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q129] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-130",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q130] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-131",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q131] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-132",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q132] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-133",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q133] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-134",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q134] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-135",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q135] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-136",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q136] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-137",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q137] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-138",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q138] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-139",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q139] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-140",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q140] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-141",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q141] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-142",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q142] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-143",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q143] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-144",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q144] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-145",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q145] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-146",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q146] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-147",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q147] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-148",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q148] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-149",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q149] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-150",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q150] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-151",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q151] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-152",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q152] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-153",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q153] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-154",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q154] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-155",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q155] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-156",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q156] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-157",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q157] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-158",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q158] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-159",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q159] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-160",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q160] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-161",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q161] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-162",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q162] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-163",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q163] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-164",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q164] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-165",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q165] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-166",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q166] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-167",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q167] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-168",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q168] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-169",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q169] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-170",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q170] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-171",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q171] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-172",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q172] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-173",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q173] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-174",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q174] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-175",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q175] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-176",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q176] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-177",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q177] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-178",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q178] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-179",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q179] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-180",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q180] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-181",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q181] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-182",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q182] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-183",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q183] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-184",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q184] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-185",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q185] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-186",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q186] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-187",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q187] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-188",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q188] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-189",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q189] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-190",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q190] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-191",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.2",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q191] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-192",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.3",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q192] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-193",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.4",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q193] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-194",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.5",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q194] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-195",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.6",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q195] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-196",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.7",
+    "difficulty": 0.4,
+    "text": "[Biology EOC Q196] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-197",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.8",
+    "difficulty": 0.5,
+    "text": "[Biology EOC Q197] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-198",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.9",
+    "difficulty": 0.6,
+    "text": "[Biology EOC Q198] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  },
+  {
+    "id": "gmas-biology-199",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.10",
+    "difficulty": 0.7,
+    "text": "[Biology EOC Q199] (Biology - Genetics) What organelle is known as the powerhouse of the cell?",
+    "choices": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosome",
+      "Golgi Apparatus"
+    ],
+    "answer": "Mitochondria",
+    "hint": "Think about genetics basics.",
+    "explanation": "Mitochondria produce ATP cellular energy."
+  },
+  {
+    "id": "gmas-biology-200",
+    "subject": "gmas",
+    "grade": "biology",
+    "gradeBand": "gmas",
+    "standard": "GMAS.BIOLOGY.1",
+    "difficulty": 0.3,
+    "text": "[Biology EOC Q200] (Biology - DNA) Which base pairs with Adenine in DNA?",
+    "choices": [
+      "Thymine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "answer": "Thymine",
+    "hint": "Think about dna basics.",
+    "explanation": "Adenine pairs with Thymine in DNA."
+  }
+]

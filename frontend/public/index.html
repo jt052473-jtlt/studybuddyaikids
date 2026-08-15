@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>StudyBuddy Kids</title>
+  <link rel="stylesheet" href="/src/styles/oneui85-kids.css" />
+  <link rel="stylesheet" href="/src/styles/animations.css" />
+</head>
+<body class="theme-light">
+  <div id="app">
+    <!-- ===== LOGIN CHOICE SCREEN ===== -->
+    <div class="screen active" id="login-choice-screen">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 80px;">🧸</div>
+        <h1 class="app-title">StudyBuddy Kids</h1>
+        <p class="subtitle">Welcome to your voice learning companion!</p>
+        <button class="action-button primary" id="btn-create-profile">Create Profile</button>
+        <button class="action-button secondary" id="btn-guest-mode">Play Without Login</button>
+      </div>
+    </div>
+
+    <!-- ===== CREATE PROFILE SCREEN ===== -->
+    <div class="screen" id="create-profile-screen">
+      <div class="screen-content">
+        <h2>What's Your Name?</h2>
+        <div class="question-card" style="display: flex; flex-direction: column; gap: 12px; width: 100%;">
+          <input class="setting-group select" id="child-username" placeholder="Your display name (e.g. Alex)" style="width: 100%; padding: 12px; font-size: 18px; border-radius: 12px; border: 1px solid #D0CDE0;" />
+          <input class="setting-group select" id="parent-email" placeholder="Parent email (optional)" style="width: 100%; padding: 12px; font-size: 18px; border-radius: 12px; border: 1px solid #D0CDE0;" />
+          <button class="action-button primary" id="btn-profile-continue">Continue</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GUEST MODE SCREEN ===== -->
+    <div class="screen" id="guest-screen">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 64px;">🎭</div>
+        <h2>Guest Mode</h2>
+        <p class="subtitle">Your stars & progress will be temporary for this session.</p>
+        <button class="action-button primary" id="btn-guest-continue">Start Playing</button>
+      </div>
+    </div>
+
+    <!-- ===== AGE / GRADE SCREEN ===== -->
+    <div class="screen" id="age-grade-screen">
+      <div class="screen-content">
+        <h2>How Old Are You?</h2>
+        <div class="age-bracket-grid" id="age-bracket-grid" style="display: flex; flex-direction: column; gap: 12px; width: 100%;">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== AVATAR SCREEN ===== -->
+    <div class="screen" id="avatar-screen">
+      <div class="screen-content">
+        <h2>Pick Your Profile Picture!</h2>
+        <div class="avatar-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-height: 280px; overflow-y: auto; padding: 8px;">
+          <div class="avatar-card" data-avatar="barnaby" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐻</div>
+          <div class="avatar-card" data-avatar="rex" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦖</div>
+          <div class="avatar-card" data-avatar="bolt" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐕</div>
+          <div class="avatar-card" data-avatar="max" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐒</div>
+          <div class="avatar-card" data-avatar="chomp" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦈</div>
+          <div class="avatar-card" data-avatar="ziggy" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🤖</div>
+          <div class="avatar-card" data-avatar="luna" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦊</div>
+          <div class="avatar-card" data-avatar="bella" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐇</div>
+          <div class="avatar-card" data-avatar="sparkle" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦄</div>
+          <div class="avatar-card" data-avatar="poppy" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐱</div>
+          <div class="avatar-card" data-avatar="sunny" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐤</div>
+          <div class="avatar-card" data-avatar="daisy" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦌</div>
+          <div class="avatar-card" data-avatar="hoots" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🦉</div>
+          <div class="avatar-card" data-avatar="pixel" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐶</div>
+          <div class="avatar-card" data-avatar="hopper" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐰</div>
+          <div class="avatar-card" data-avatar="nibbles" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐹</div>
+          <div class="avatar-card" data-avatar="fizzle" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐉</div>
+          <div class="avatar-card" data-avatar="bubbles" style="font-size: 40px; cursor: pointer; padding: 10px; border: 2px solid transparent; border-radius: 16px; background: white;">🐬</div>
+        </div>
+        <button class="action-button primary" id="btn-avatar-continue">Continue</button>
+      </div>
+    </div>
+
+    <!-- ===== RESUME SCREEN ===== -->
+    <div class="screen" id="resume-screen">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 80px;" id="resume-avatar-icon">🧸</div>
+        <h2 id="resume-welcome-title">Welcome Back!</h2>
+        <button class="action-button primary" id="btn-resume">Resume Where You Left Off</button>
+        <button class="action-button secondary" id="btn-restart">Start Over</button>
+      </div>
+    </div>
+
+    <!-- ===== START SCREEN ===== -->
+    <div class="screen" id="screen-start">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 80px;">🧸</div>
+        <h1 class="app-title">StudyBuddy Kids</h1>
+        <p class="subtitle">Let's learn together!</p>
+        <button class="action-button primary" onclick="switchScreen('screen-question')">
+          Start Learning
+        </button>
+        <button class="action-button secondary" onclick="switchScreen('gmas-grade-screen')">
+          🎯 GMAS Practice
+        </button>
+        <button class="action-button secondary" id="btn-parent-dashboard">
+          📊 Parent Dashboard
+        </button>
+        <button class="action-button secondary" onclick="switchScreen('screen-settings')">
+          Settings
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== PARENT GATE SCREEN ===== -->
+    <div class="screen" id="parent-gate-screen">
+      <div class="screen-content">
+        <h2>🔒 Parents Only</h2>
+        <p id="parent-gate-question">What is 5 + 7?</p>
+        <input class="setting-group select" id="parent-gate-answer" type="number" inputmode="numeric" placeholder="Enter answer" style="width: 100%; padding: 12px; font-size: 18px; border-radius: 12px; border: 1px solid #D0CDE0; text-align: center;" />
+        <button class="action-button primary" id="btn-parent-gate-submit">Continue</button>
+        <p id="parent-gate-error" style="color: #EF4444; font-weight: 600; margin-top: 8px;"></p>
+        <button class="action-button secondary" onclick="switchScreen('screen-start')">Cancel</button>
+      </div>
+    </div>
+
+    <!-- ===== PARENT DASHBOARD SCREEN ===== -->
+    <div class="screen" id="parent-dashboard-screen">
+      <div class="screen-content">
+        <h2>📊 Parent Dashboard</h2>
+        <div class="question-card" id="dashboard-summary" style="text-align: left;"></div>
+        
+        <div class="question-card" style="text-align: left;">
+          <h3>✨ Strengths</h3>
+          <div id="strengths-list"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>💡 Needs Work</h3>
+          <div id="needs-work-list"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>🎯 Practice Suggestions</h3>
+          <div id="suggestions-list"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>📈 Subject Breakdown</h3>
+          <div id="subject-breakdown-table"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>🎯 GMAS Readiness</h3>
+          <div id="gmas-readiness"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>📅 Weekly Activity</h3>
+          <div id="weekly-activity-list" style="display: flex; gap: 8px; justify-content: center; align-items: flex-end; height: 120px; padding: 12px 0;"></div>
+        </div>
+
+        <div class="question-card" style="text-align: left;">
+          <h3>🎨 Recent Gallery Artwork</h3>
+          <div id="gallery-preview"></div>
+        </div>
+
+        <button class="action-button primary" onclick="switchScreen('screen-start')">Back to Home</button>
+      </div>
+    </div>
+
+    <!-- ===== GMAS GRADE SELECTION SCREEN ===== -->
+    <div class="screen" id="gmas-grade-screen">
+      <div class="screen-content">
+        <h2>Select GMAS Grade</h2>
+        <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+          <button class="action-button secondary gmas-grade-btn" data-grade="3">Grade 3</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="4">Grade 4</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="5">Grade 5</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="6">Grade 6</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="7">Grade 7</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="8">Grade 8</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="algebra1">Algebra I (EOC)</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="biology">Biology (EOC)</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="americanlit">American Lit (EOC)</button>
+          <button class="action-button secondary gmas-grade-btn" data-grade="ushistory">U.S. History (EOC)</button>
+        </div>
+        <button class="action-button primary" onclick="switchScreen('screen-start')">Back</button>
+      </div>
+    </div>
+
+    <!-- ===== QUESTION SCREEN ===== -->
+    <div class="screen" id="screen-question">
+      <div class="screen-content">
+        <div class="question-header">
+          <div class="subject-chips" id="subject-nav">
+            <button class="subject-chip active" data-subject="math">📐 Math</button>
+            <button class="subject-chip" data-subject="science">🔬 Science</button>
+            <button class="subject-chip" data-subject="reading">📖 Reading</button>
+            <button class="subject-chip" data-subject="history">📜 History</button>
+            <button class="subject-chip" data-subject="stem">🤖 STEM</button>
+            <button class="subject-chip" data-subject="gmas" id="btn-subj-gmas">🎯 GMAS</button>
+          </div>
+          <span class="score-display" id="score-display">⭐ 0</span>
+        </div>
+        <div class="question-card" id="question-card">
+          <div id="question-card-container">
+            <p class="question-text" id="question-text">Loading question…</p>
+          </div>
+        </div>
+        <div id="voice-orb-container"></div>
+        <div class="action-row">
+          <button class="action-button small" onclick="if (window.voice) window.voice.repeatQuestion()">🔁 Repeat</button>
+          <button class="action-button small" onclick="if (window.voice) window.voice.togglePause()">⏸ Pause</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== VOICE ON/OFF SCREEN ===== -->
+    <div class="screen" id="screen-voice-toggle">
+      <div class="screen-content">
+        <h2>Voice Control</h2>
+        <div id="voice-orb-container-toggle"></div>
+        <p class="status-text" id="voice-status">Microphone is off</p>
+        <button class="action-button primary" id="voice-toggle-btn">Turn On</button>
+        <button class="action-button secondary" onclick="switchScreen('screen-question')">Back</button>
+      </div>
+    </div>
+
+    <!-- ===== HINT SCREEN ===== -->
+    <div class="screen" id="screen-hint">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 64px;">💡</div>
+        <h2>Need a hint?</h2>
+        <div class="question-card">
+          <p id="hint-text">Here's a clue to help you think…</p>
+        </div>
+        <button class="action-button primary" onclick="switchScreen('screen-question')">Got it!</button>
+      </div>
+    </div>
+
+    <!-- ===== CORRECT SCREEN ===== -->
+    <div class="screen" id="screen-correct">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 64px;">🎉</div>
+        <h2 class="feedback-title correct">That's right!</h2>
+        <div class="question-card">
+          <p id="correct-feedback">Great job!</p>
+        </div>
+        <button class="action-button primary" onclick="switchScreen('screen-question')">Next Question</button>
+      </div>
+    </div>
+
+    <!-- ===== TRY AGAIN SCREEN ===== -->
+    <div class="screen" id="screen-tryagain">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 64px;">🤔</div>
+        <h2 class="feedback-title tryagain">Not quite</h2>
+        <div class="question-card">
+          <p id="tryagain-feedback">Let's try that one more time.</p>
+        </div>
+        <button class="action-button primary" onclick="switchScreen('screen-question')">Try Again</button>
+      </div>
+    </div>
+
+    <!-- ===== REWARDS SCREEN ===== -->
+    <div class="screen" id="screen-rewards">
+      <div class="screen-content">
+        <div class="mascot" style="font-size: 64px;">🏆</div>
+        <h2>Rewards & Badges</h2>
+        <div class="reward-stats">
+          <p>⭐ Stars: <span id="reward-stars">0</span></p>
+          <p>🔥 Streak: <span id="reward-streak">0</span></p>
+        </div>
+        <div id="badges-container" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0;"></div>
+        <button class="action-button primary" onclick="switchScreen('screen-question')">Keep Going</button>
+      </div>
+    </div>
+
+    <!-- ===== CAMERA SCAN SCREEN ===== -->
+    <div class="screen" id="screen-camera">
+      <div class="screen-content">
+        <h2>📷 Camera Scan</h2>
+        <div class="camera-preview">[Camera feed placeholder]</div>
+        <button class="action-button primary">Scan</button>
+        <button class="action-button secondary" onclick="switchScreen('screen-start')">Cancel</button>
+      </div>
+    </div>
+
+    <!-- ===== SETTINGS SCREEN ===== -->
+    <div class="screen" id="screen-settings">
+      <div class="screen-content">
+        <h2>⚙️ Settings</h2>
+        <div class="setting-group">
+          <label>Language</label>
+          <select id="lang-select" onchange="setLanguage(this.value)">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+            <option value="sw">Kiswahili</option>
+          </select>
+        </div>
+        <div class="setting-group">
+          <label>Age Band</label>
+          <select id="age-band-select" onchange="if(window.voice) window.voice.setAgeBand(this.value)">
+            <option value="k-2">K–2 (5–7)</option>
+            <option value="3-5" selected>3–5 (8–10)</option>
+            <option value="6-12">6–12 (11–18)</option>
+          </select>
+        </div>
+        <button class="action-button secondary" onclick="switchScreen('screen-start')">Back</button>
+      </div>
+    </div>
+
+    <!-- Reward Modal Overlay -->
+    <div id="reward-modal-container"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="importmap">
+    {
+      "imports": {
+        "/src/core/voiceController.js": "/src/core/voiceController.js",
+        "/src/core/audioEngine.js": "/src/core/audioEngine.js",
+        "/src/core/localizationEngine.js": "/src/core/localizationEngine.js",
+        "/src/core/profileManager.js": "/src/core/profileManager.js",
+        "/src/core/starSystem.js": "/src/core/starSystem.js",
+        "/src/core/badgeSystem.js": "/src/core/badgeSystem.js",
+        "/src/core/buddyBoost.js": "/src/core/buddyBoost.js",
+        "/src/core/insightEngine.js": "/src/core/insightEngine.js",
+        "/src/components/VoiceOrb.js": "/src/components/VoiceOrb.js",
+        "/src/components/RewardModal.js": "/src/components/RewardModal.js",
+        "/src/components/BuddyBoostBubble.js": "/src/components/BuddyBoostBubble.js",
+        "/src/components/ParentDashboardScreen.js": "/src/components/ParentDashboardScreen.js",
+        "/src/components/ParentGateScreen.js": "/src/components/ParentGateScreen.js"
+      }
+    }
+  </script>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

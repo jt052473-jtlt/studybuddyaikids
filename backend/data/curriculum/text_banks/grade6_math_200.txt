@@ -1,0 +1,600 @@
+Q1: A recipe uses 3 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A1: 3:4
+
+Q2: A recipe uses 4 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A2: 4:5
+
+Q3: A recipe uses 5 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A3: 5:6
+
+Q4: A recipe uses 6 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A4: 6:7
+
+Q5: A recipe uses 7 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A5: 7:3
+
+Q6: A recipe uses 8 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A6: 8:4
+
+Q7: A recipe uses 2 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A7: 2:5
+
+Q8: A recipe uses 3 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A8: 3:6
+
+Q9: A recipe uses 4 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A9: 4:7
+
+Q10: A recipe uses 5 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A10: 5:3
+
+Q11: A recipe uses 6 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A11: 6:4
+
+Q12: A recipe uses 7 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A12: 7:5
+
+Q13: A recipe uses 8 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A13: 8:6
+
+Q14: A recipe uses 2 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A14: 2:7
+
+Q15: A recipe uses 3 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A15: 3:3
+
+Q16: A recipe uses 4 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A16: 4:4
+
+Q17: A recipe uses 5 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A17: 5:5
+
+Q18: A recipe uses 6 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A18: 6:6
+
+Q19: A recipe uses 7 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A19: 7:7
+
+Q20: A recipe uses 8 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A20: 8:3
+
+Q21: A recipe uses 2 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A21: 2:4
+
+Q22: A recipe uses 3 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A22: 3:5
+
+Q23: A recipe uses 4 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A23: 4:6
+
+Q24: A recipe uses 5 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A24: 5:7
+
+Q25: A recipe uses 6 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A25: 6:3
+
+Q26: A recipe uses 7 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A26: 7:4
+
+Q27: A recipe uses 8 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A27: 8:5
+
+Q28: A recipe uses 2 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A28: 2:6
+
+Q29: A recipe uses 3 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A29: 3:7
+
+Q30: A recipe uses 4 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A30: 4:3
+
+Q31: A recipe uses 5 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A31: 5:4
+
+Q32: A recipe uses 6 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A32: 6:5
+
+Q33: A recipe uses 7 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A33: 7:6
+
+Q34: A recipe uses 8 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A34: 8:7
+
+Q35: A recipe uses 2 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A35: 2:3
+
+Q36: A recipe uses 3 cups of flour for every 4 cups of sugar. What is the ratio of flour to sugar?
+A36: 3:4
+
+Q37: A recipe uses 4 cups of flour for every 5 cups of sugar. What is the ratio of flour to sugar?
+A37: 4:5
+
+Q38: A recipe uses 5 cups of flour for every 6 cups of sugar. What is the ratio of flour to sugar?
+A38: 5:6
+
+Q39: A recipe uses 6 cups of flour for every 7 cups of sugar. What is the ratio of flour to sugar?
+A39: 6:7
+
+Q40: A recipe uses 7 cups of flour for every 3 cups of sugar. What is the ratio of flour to sugar?
+A40: 7:3
+
+Q41: Solve for x: 7x + 4 = 116
+A41: x = 16
+
+Q42: Solve for x: 2x + 4 = 38
+A42: x = 17
+
+Q43: Solve for x: 3x + 4 = 58
+A43: x = 18
+
+Q44: Solve for x: 4x + 4 = 80
+A44: x = 19
+
+Q45: Solve for x: 5x + 4 = 29
+A45: x = 5
+
+Q46: Solve for x: 6x + 4 = 40
+A46: x = 6
+
+Q47: Solve for x: 7x + 4 = 53
+A47: x = 7
+
+Q48: Solve for x: 2x + 4 = 20
+A48: x = 8
+
+Q49: Solve for x: 3x + 4 = 31
+A49: x = 9
+
+Q50: Solve for x: 4x + 4 = 44
+A50: x = 10
+
+Q51: Solve for x: 5x + 4 = 59
+A51: x = 11
+
+Q52: Solve for x: 6x + 4 = 76
+A52: x = 12
+
+Q53: Solve for x: 7x + 4 = 95
+A53: x = 13
+
+Q54: Solve for x: 2x + 4 = 32
+A54: x = 14
+
+Q55: Solve for x: 3x + 4 = 49
+A55: x = 15
+
+Q56: Solve for x: 4x + 4 = 68
+A56: x = 16
+
+Q57: Solve for x: 5x + 4 = 89
+A57: x = 17
+
+Q58: Solve for x: 6x + 4 = 112
+A58: x = 18
+
+Q59: Solve for x: 7x + 4 = 137
+A59: x = 19
+
+Q60: Solve for x: 2x + 4 = 14
+A60: x = 5
+
+Q61: Solve for x: 3x + 4 = 22
+A61: x = 6
+
+Q62: Solve for x: 4x + 4 = 32
+A62: x = 7
+
+Q63: Solve for x: 5x + 4 = 44
+A63: x = 8
+
+Q64: Solve for x: 6x + 4 = 58
+A64: x = 9
+
+Q65: Solve for x: 7x + 4 = 74
+A65: x = 10
+
+Q66: Solve for x: 2x + 4 = 26
+A66: x = 11
+
+Q67: Solve for x: 3x + 4 = 40
+A67: x = 12
+
+Q68: Solve for x: 4x + 4 = 56
+A68: x = 13
+
+Q69: Solve for x: 5x + 4 = 74
+A69: x = 14
+
+Q70: Solve for x: 6x + 4 = 94
+A70: x = 15
+
+Q71: Solve for x: 7x + 4 = 116
+A71: x = 16
+
+Q72: Solve for x: 2x + 4 = 38
+A72: x = 17
+
+Q73: Solve for x: 3x + 4 = 58
+A73: x = 18
+
+Q74: Solve for x: 4x + 4 = 80
+A74: x = 19
+
+Q75: Solve for x: 5x + 4 = 29
+A75: x = 5
+
+Q76: Solve for x: 6x + 4 = 40
+A76: x = 6
+
+Q77: Solve for x: 7x + 4 = 53
+A77: x = 7
+
+Q78: Solve for x: 2x + 4 = 20
+A78: x = 8
+
+Q79: Solve for x: 3x + 4 = 31
+A79: x = 9
+
+Q80: Solve for x: 4x + 4 = 44
+A80: x = 10
+
+Q81: What is the absolute value of -7, written as |-7|?
+A81: 7
+
+Q82: What is the absolute value of -8, written as |-8|?
+A82: 8
+
+Q83: What is the absolute value of -9, written as |-9|?
+A83: 9
+
+Q84: What is the absolute value of -10, written as |-10|?
+A84: 10
+
+Q85: What is the absolute value of -11, written as |-11|?
+A85: 11
+
+Q86: What is the absolute value of -12, written as |-12|?
+A86: 12
+
+Q87: What is the absolute value of -13, written as |-13|?
+A87: 13
+
+Q88: What is the absolute value of -14, written as |-14|?
+A88: 14
+
+Q89: What is the absolute value of -15, written as |-15|?
+A89: 15
+
+Q90: What is the absolute value of -16, written as |-16|?
+A90: 16
+
+Q91: What is the absolute value of -17, written as |-17|?
+A91: 17
+
+Q92: What is the absolute value of -18, written as |-18|?
+A92: 18
+
+Q93: What is the absolute value of -19, written as |-19|?
+A93: 19
+
+Q94: What is the absolute value of -20, written as |-20|?
+A94: 20
+
+Q95: What is the absolute value of -21, written as |-21|?
+A95: 21
+
+Q96: What is the absolute value of -22, written as |-22|?
+A96: 22
+
+Q97: What is the absolute value of -23, written as |-23|?
+A97: 23
+
+Q98: What is the absolute value of -24, written as |-24|?
+A98: 24
+
+Q99: What is the absolute value of -25, written as |-25|?
+A99: 25
+
+Q100: What is the absolute value of -1, written as |-1|?
+A100: 1
+
+Q101: What is the absolute value of -2, written as |-2|?
+A101: 2
+
+Q102: What is the absolute value of -3, written as |-3|?
+A102: 3
+
+Q103: What is the absolute value of -4, written as |-4|?
+A103: 4
+
+Q104: What is the absolute value of -5, written as |-5|?
+A104: 5
+
+Q105: What is the absolute value of -6, written as |-6|?
+A105: 6
+
+Q106: What is the absolute value of -7, written as |-7|?
+A106: 7
+
+Q107: What is the absolute value of -8, written as |-8|?
+A107: 8
+
+Q108: What is the absolute value of -9, written as |-9|?
+A108: 9
+
+Q109: What is the absolute value of -10, written as |-10|?
+A109: 10
+
+Q110: What is the absolute value of -11, written as |-11|?
+A110: 11
+
+Q111: What is the absolute value of -12, written as |-12|?
+A111: 12
+
+Q112: What is the absolute value of -13, written as |-13|?
+A112: 13
+
+Q113: What is the absolute value of -14, written as |-14|?
+A113: 14
+
+Q114: What is the absolute value of -15, written as |-15|?
+A114: 15
+
+Q115: What is the absolute value of -16, written as |-16|?
+A115: 16
+
+Q116: What is the absolute value of -17, written as |-17|?
+A116: 17
+
+Q117: What is the absolute value of -18, written as |-18|?
+A117: 18
+
+Q118: What is the absolute value of -19, written as |-19|?
+A118: 19
+
+Q119: What is the absolute value of -20, written as |-20|?
+A119: 20
+
+Q120: What is the absolute value of -21, written as |-21|?
+A120: 21
+
+Q121: What is 20% of 200?
+A121: 40
+
+Q122: What is 30% of 200?
+A122: 60
+
+Q123: What is 40% of 200?
+A123: 80
+
+Q124: What is 50% of 200?
+A124: 100
+
+Q125: What is 60% of 200?
+A125: 120
+
+Q126: What is 70% of 200?
+A126: 140
+
+Q127: What is 80% of 200?
+A127: 160
+
+Q128: What is 10% of 200?
+A128: 20
+
+Q129: What is 20% of 200?
+A129: 40
+
+Q130: What is 30% of 200?
+A130: 60
+
+Q131: What is 40% of 200?
+A131: 80
+
+Q132: What is 50% of 200?
+A132: 100
+
+Q133: What is 60% of 200?
+A133: 120
+
+Q134: What is 70% of 200?
+A134: 140
+
+Q135: What is 80% of 200?
+A135: 160
+
+Q136: What is 10% of 200?
+A136: 20
+
+Q137: What is 20% of 200?
+A137: 40
+
+Q138: What is 30% of 200?
+A138: 60
+
+Q139: What is 40% of 200?
+A139: 80
+
+Q140: What is 50% of 200?
+A140: 100
+
+Q141: What is 60% of 200?
+A141: 120
+
+Q142: What is 70% of 200?
+A142: 140
+
+Q143: What is 80% of 200?
+A143: 160
+
+Q144: What is 10% of 200?
+A144: 20
+
+Q145: What is 20% of 200?
+A145: 40
+
+Q146: What is 30% of 200?
+A146: 60
+
+Q147: What is 40% of 200?
+A147: 80
+
+Q148: What is 50% of 200?
+A148: 100
+
+Q149: What is 60% of 200?
+A149: 120
+
+Q150: What is 70% of 200?
+A150: 140
+
+Q151: What is 80% of 200?
+A151: 160
+
+Q152: What is 10% of 200?
+A152: 20
+
+Q153: What is 20% of 200?
+A153: 40
+
+Q154: What is 30% of 200?
+A154: 60
+
+Q155: What is 40% of 200?
+A155: 80
+
+Q156: What is 50% of 200?
+A156: 100
+
+Q157: What is 60% of 200?
+A157: 120
+
+Q158: What is 70% of 200?
+A158: 140
+
+Q159: What is 80% of 200?
+A159: 160
+
+Q160: What is 10% of 200?
+A160: 20
+
+Q161: What is the surface area of a cube with side length 7 cm?
+A161: 294 sq cm
+
+Q162: What is the surface area of a cube with side length 2 cm?
+A162: 24 sq cm
+
+Q163: What is the surface area of a cube with side length 3 cm?
+A163: 54 sq cm
+
+Q164: What is the surface area of a cube with side length 4 cm?
+A164: 96 sq cm
+
+Q165: What is the surface area of a cube with side length 5 cm?
+A165: 150 sq cm
+
+Q166: What is the surface area of a cube with side length 6 cm?
+A166: 216 sq cm
+
+Q167: What is the surface area of a cube with side length 7 cm?
+A167: 294 sq cm
+
+Q168: What is the surface area of a cube with side length 2 cm?
+A168: 24 sq cm
+
+Q169: What is the surface area of a cube with side length 3 cm?
+A169: 54 sq cm
+
+Q170: What is the surface area of a cube with side length 4 cm?
+A170: 96 sq cm
+
+Q171: What is the surface area of a cube with side length 5 cm?
+A171: 150 sq cm
+
+Q172: What is the surface area of a cube with side length 6 cm?
+A172: 216 sq cm
+
+Q173: What is the surface area of a cube with side length 7 cm?
+A173: 294 sq cm
+
+Q174: What is the surface area of a cube with side length 2 cm?
+A174: 24 sq cm
+
+Q175: What is the surface area of a cube with side length 3 cm?
+A175: 54 sq cm
+
+Q176: What is the surface area of a cube with side length 4 cm?
+A176: 96 sq cm
+
+Q177: What is the surface area of a cube with side length 5 cm?
+A177: 150 sq cm
+
+Q178: What is the surface area of a cube with side length 6 cm?
+A178: 216 sq cm
+
+Q179: What is the surface area of a cube with side length 7 cm?
+A179: 294 sq cm
+
+Q180: What is the surface area of a cube with side length 2 cm?
+A180: 24 sq cm
+
+Q181: What is the surface area of a cube with side length 3 cm?
+A181: 54 sq cm
+
+Q182: What is the surface area of a cube with side length 4 cm?
+A182: 96 sq cm
+
+Q183: What is the surface area of a cube with side length 5 cm?
+A183: 150 sq cm
+
+Q184: What is the surface area of a cube with side length 6 cm?
+A184: 216 sq cm
+
+Q185: What is the surface area of a cube with side length 7 cm?
+A185: 294 sq cm
+
+Q186: What is the surface area of a cube with side length 2 cm?
+A186: 24 sq cm
+
+Q187: What is the surface area of a cube with side length 3 cm?
+A187: 54 sq cm
+
+Q188: What is the surface area of a cube with side length 4 cm?
+A188: 96 sq cm
+
+Q189: What is the surface area of a cube with side length 5 cm?
+A189: 150 sq cm
+
+Q190: What is the surface area of a cube with side length 6 cm?
+A190: 216 sq cm
+
+Q191: What is the surface area of a cube with side length 7 cm?
+A191: 294 sq cm
+
+Q192: What is the surface area of a cube with side length 2 cm?
+A192: 24 sq cm
+
+Q193: What is the surface area of a cube with side length 3 cm?
+A193: 54 sq cm
+
+Q194: What is the surface area of a cube with side length 4 cm?
+A194: 96 sq cm
+
+Q195: What is the surface area of a cube with side length 5 cm?
+A195: 150 sq cm
+
+Q196: What is the surface area of a cube with side length 6 cm?
+A196: 216 sq cm
+
+Q197: What is the surface area of a cube with side length 7 cm?
+A197: 294 sq cm
+
+Q198: What is the surface area of a cube with side length 2 cm?
+A198: 24 sq cm
+
+Q199: What is the surface area of a cube with side length 3 cm?
+A199: 54 sq cm
+
+Q200: What is the surface area of a cube with side length 4 cm?
+A200: 96 sq cm
+

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "high_912_phys_01",
+    "grade_band": "6-12",
+    "subject": "science",
+    "question": "What is Newton's Second Law of Motion represented as a formula?",
+    "options": ["E = mc^2", "F = ma", "V = IR", "P = IV"],
+    "answer": "F = ma",
+    "hint": "Force equals Mass times Acceleration!",
+    "voice_prompt": "State the equation for Newton's Second Law of Motion.",
+    "explanation": "Force = Mass * Acceleration (F = ma)."
+  }
+]

@@ -1,0 +1,600 @@
+Q1: What is 22 + 18?
+A1: 40
+
+Q2: What is 24 + 21?
+A2: 45
+
+Q3: What is 26 + 24?
+A3: 50
+
+Q4: What is 28 + 27?
+A4: 55
+
+Q5: What is 30 + 30?
+A5: 60
+
+Q6: What is 32 + 33?
+A6: 65
+
+Q7: What is 34 + 36?
+A7: 70
+
+Q8: What is 36 + 39?
+A8: 75
+
+Q9: What is 38 + 42?
+A9: 80
+
+Q10: What is 40 + 45?
+A10: 85
+
+Q11: What is 42 + 48?
+A11: 90
+
+Q12: What is 44 + 16?
+A12: 60
+
+Q13: What is 46 + 19?
+A13: 65
+
+Q14: What is 48 + 22?
+A14: 70
+
+Q15: What is 50 + 25?
+A15: 75
+
+Q16: What is 52 + 28?
+A16: 80
+
+Q17: What is 54 + 31?
+A17: 85
+
+Q18: What is 56 + 34?
+A18: 90
+
+Q19: What is 58 + 37?
+A19: 95
+
+Q20: What is 60 + 40?
+A20: 100
+
+Q21: What is 62 + 43?
+A21: 105
+
+Q22: What is 64 + 46?
+A22: 110
+
+Q23: What is 66 + 49?
+A23: 115
+
+Q24: What is 68 + 17?
+A24: 85
+
+Q25: What is 70 + 20?
+A25: 90
+
+Q26: What is 72 + 23?
+A26: 95
+
+Q27: What is 74 + 26?
+A27: 100
+
+Q28: What is 76 + 29?
+A28: 105
+
+Q29: What is 78 + 32?
+A29: 110
+
+Q30: What is 20 + 35?
+A30: 55
+
+Q31: What is 22 + 38?
+A31: 60
+
+Q32: What is 24 + 41?
+A32: 65
+
+Q33: What is 26 + 44?
+A33: 70
+
+Q34: What is 28 + 47?
+A34: 75
+
+Q35: What is 30 + 15?
+A35: 45
+
+Q36: What is 32 + 18?
+A36: 50
+
+Q37: What is 34 + 21?
+A37: 55
+
+Q38: What is 36 + 24?
+A38: 60
+
+Q39: What is 38 + 27?
+A39: 65
+
+Q40: What is 40 + 30?
+A40: 70
+
+Q41: If you have 3 quarter(s) and 1 dime(s), how many cents do you have?
+A41: 85 cents
+
+Q42: If you have 1 quarter(s) and 2 dime(s), how many cents do you have?
+A42: 45 cents
+
+Q43: If you have 2 quarter(s) and 3 dime(s), how many cents do you have?
+A43: 80 cents
+
+Q44: If you have 3 quarter(s) and 0 dime(s), how many cents do you have?
+A44: 75 cents
+
+Q45: If you have 1 quarter(s) and 1 dime(s), how many cents do you have?
+A45: 35 cents
+
+Q46: If you have 2 quarter(s) and 2 dime(s), how many cents do you have?
+A46: 70 cents
+
+Q47: If you have 3 quarter(s) and 3 dime(s), how many cents do you have?
+A47: 105 cents
+
+Q48: If you have 1 quarter(s) and 0 dime(s), how many cents do you have?
+A48: 25 cents
+
+Q49: If you have 2 quarter(s) and 1 dime(s), how many cents do you have?
+A49: 60 cents
+
+Q50: If you have 3 quarter(s) and 2 dime(s), how many cents do you have?
+A50: 95 cents
+
+Q51: If you have 1 quarter(s) and 3 dime(s), how many cents do you have?
+A51: 55 cents
+
+Q52: If you have 2 quarter(s) and 0 dime(s), how many cents do you have?
+A52: 50 cents
+
+Q53: If you have 3 quarter(s) and 1 dime(s), how many cents do you have?
+A53: 85 cents
+
+Q54: If you have 1 quarter(s) and 2 dime(s), how many cents do you have?
+A54: 45 cents
+
+Q55: If you have 2 quarter(s) and 3 dime(s), how many cents do you have?
+A55: 80 cents
+
+Q56: If you have 3 quarter(s) and 0 dime(s), how many cents do you have?
+A56: 75 cents
+
+Q57: If you have 1 quarter(s) and 1 dime(s), how many cents do you have?
+A57: 35 cents
+
+Q58: If you have 2 quarter(s) and 2 dime(s), how many cents do you have?
+A58: 70 cents
+
+Q59: If you have 3 quarter(s) and 3 dime(s), how many cents do you have?
+A59: 105 cents
+
+Q60: If you have 1 quarter(s) and 0 dime(s), how many cents do you have?
+A60: 25 cents
+
+Q61: If you have 2 quarter(s) and 1 dime(s), how many cents do you have?
+A61: 60 cents
+
+Q62: If you have 3 quarter(s) and 2 dime(s), how many cents do you have?
+A62: 95 cents
+
+Q63: If you have 1 quarter(s) and 3 dime(s), how many cents do you have?
+A63: 55 cents
+
+Q64: If you have 2 quarter(s) and 0 dime(s), how many cents do you have?
+A64: 50 cents
+
+Q65: If you have 3 quarter(s) and 1 dime(s), how many cents do you have?
+A65: 85 cents
+
+Q66: If you have 1 quarter(s) and 2 dime(s), how many cents do you have?
+A66: 45 cents
+
+Q67: If you have 2 quarter(s) and 3 dime(s), how many cents do you have?
+A67: 80 cents
+
+Q68: If you have 3 quarter(s) and 0 dime(s), how many cents do you have?
+A68: 75 cents
+
+Q69: If you have 1 quarter(s) and 1 dime(s), how many cents do you have?
+A69: 35 cents
+
+Q70: If you have 2 quarter(s) and 2 dime(s), how many cents do you have?
+A70: 70 cents
+
+Q71: If you have 3 quarter(s) and 3 dime(s), how many cents do you have?
+A71: 105 cents
+
+Q72: If you have 1 quarter(s) and 0 dime(s), how many cents do you have?
+A72: 25 cents
+
+Q73: If you have 2 quarter(s) and 1 dime(s), how many cents do you have?
+A73: 60 cents
+
+Q74: If you have 3 quarter(s) and 2 dime(s), how many cents do you have?
+A74: 95 cents
+
+Q75: If you have 1 quarter(s) and 3 dime(s), how many cents do you have?
+A75: 55 cents
+
+Q76: If you have 2 quarter(s) and 0 dime(s), how many cents do you have?
+A76: 50 cents
+
+Q77: If you have 3 quarter(s) and 1 dime(s), how many cents do you have?
+A77: 85 cents
+
+Q78: If you have 1 quarter(s) and 2 dime(s), how many cents do you have?
+A78: 45 cents
+
+Q79: If you have 2 quarter(s) and 3 dime(s), how many cents do you have?
+A79: 80 cents
+
+Q80: If you have 3 quarter(s) and 0 dime(s), how many cents do you have?
+A80: 75 cents
+
+Q81: What is the value of the digit 6 in 667?
+A81: 600
+
+Q82: What is the value of the digit 6 in 674?
+A82: 600
+
+Q83: What is the value of the digit 6 in 681?
+A83: 600
+
+Q84: What is the value of the digit 6 in 688?
+A84: 600
+
+Q85: What is the value of the digit 6 in 695?
+A85: 600
+
+Q86: What is the value of the digit 7 in 702?
+A86: 700
+
+Q87: What is the value of the digit 7 in 709?
+A87: 700
+
+Q88: What is the value of the digit 7 in 716?
+A88: 700
+
+Q89: What is the value of the digit 7 in 723?
+A89: 700
+
+Q90: What is the value of the digit 7 in 730?
+A90: 700
+
+Q91: What is the value of the digit 7 in 737?
+A91: 700
+
+Q92: What is the value of the digit 7 in 744?
+A92: 700
+
+Q93: What is the value of the digit 7 in 751?
+A93: 700
+
+Q94: What is the value of the digit 7 in 758?
+A94: 700
+
+Q95: What is the value of the digit 7 in 765?
+A95: 700
+
+Q96: What is the value of the digit 7 in 772?
+A96: 700
+
+Q97: What is the value of the digit 7 in 779?
+A97: 700
+
+Q98: What is the value of the digit 7 in 786?
+A98: 700
+
+Q99: What is the value of the digit 7 in 793?
+A99: 700
+
+Q100: What is the value of the digit 8 in 800?
+A100: 800
+
+Q101: What is the value of the digit 8 in 807?
+A101: 800
+
+Q102: What is the value of the digit 8 in 814?
+A102: 800
+
+Q103: What is the value of the digit 8 in 821?
+A103: 800
+
+Q104: What is the value of the digit 8 in 828?
+A104: 800
+
+Q105: What is the value of the digit 8 in 835?
+A105: 800
+
+Q106: What is the value of the digit 8 in 842?
+A106: 800
+
+Q107: What is the value of the digit 8 in 849?
+A107: 800
+
+Q108: What is the value of the digit 8 in 856?
+A108: 800
+
+Q109: What is the value of the digit 8 in 863?
+A109: 800
+
+Q110: What is the value of the digit 8 in 870?
+A110: 800
+
+Q111: What is the value of the digit 8 in 877?
+A111: 800
+
+Q112: What is the value of the digit 8 in 884?
+A112: 800
+
+Q113: What is the value of the digit 8 in 891?
+A113: 800
+
+Q114: What is the value of the digit 8 in 898?
+A114: 800
+
+Q115: What is the value of the digit 9 in 905?
+A115: 900
+
+Q116: What is the value of the digit 9 in 912?
+A116: 900
+
+Q117: What is the value of the digit 9 in 919?
+A117: 900
+
+Q118: What is the value of the digit 9 in 926?
+A118: 900
+
+Q119: What is the value of the digit 9 in 933?
+A119: 900
+
+Q120: What is the value of the digit 9 in 940?
+A120: 900
+
+Q121: If the short hand is on 2 and the long hand is on 12, what time is it?
+A121: 2:00
+
+Q122: If the short hand is on 3 and the long hand is on 12, what time is it?
+A122: 3:00
+
+Q123: If the short hand is on 4 and the long hand is on 12, what time is it?
+A123: 4:00
+
+Q124: If the short hand is on 5 and the long hand is on 12, what time is it?
+A124: 5:00
+
+Q125: If the short hand is on 6 and the long hand is on 12, what time is it?
+A125: 6:00
+
+Q126: If the short hand is on 7 and the long hand is on 12, what time is it?
+A126: 7:00
+
+Q127: If the short hand is on 8 and the long hand is on 12, what time is it?
+A127: 8:00
+
+Q128: If the short hand is on 9 and the long hand is on 12, what time is it?
+A128: 9:00
+
+Q129: If the short hand is on 10 and the long hand is on 12, what time is it?
+A129: 10:00
+
+Q130: If the short hand is on 11 and the long hand is on 12, what time is it?
+A130: 11:00
+
+Q131: If the short hand is on 12 and the long hand is on 12, what time is it?
+A131: 12:00
+
+Q132: If the short hand is on 1 and the long hand is on 12, what time is it?
+A132: 1:00
+
+Q133: If the short hand is on 2 and the long hand is on 12, what time is it?
+A133: 2:00
+
+Q134: If the short hand is on 3 and the long hand is on 12, what time is it?
+A134: 3:00
+
+Q135: If the short hand is on 4 and the long hand is on 12, what time is it?
+A135: 4:00
+
+Q136: If the short hand is on 5 and the long hand is on 12, what time is it?
+A136: 5:00
+
+Q137: If the short hand is on 6 and the long hand is on 12, what time is it?
+A137: 6:00
+
+Q138: If the short hand is on 7 and the long hand is on 12, what time is it?
+A138: 7:00
+
+Q139: If the short hand is on 8 and the long hand is on 12, what time is it?
+A139: 8:00
+
+Q140: If the short hand is on 9 and the long hand is on 12, what time is it?
+A140: 9:00
+
+Q141: If the short hand is on 10 and the long hand is on 12, what time is it?
+A141: 10:00
+
+Q142: If the short hand is on 11 and the long hand is on 12, what time is it?
+A142: 11:00
+
+Q143: If the short hand is on 12 and the long hand is on 12, what time is it?
+A143: 12:00
+
+Q144: If the short hand is on 1 and the long hand is on 12, what time is it?
+A144: 1:00
+
+Q145: If the short hand is on 2 and the long hand is on 12, what time is it?
+A145: 2:00
+
+Q146: If the short hand is on 3 and the long hand is on 12, what time is it?
+A146: 3:00
+
+Q147: If the short hand is on 4 and the long hand is on 12, what time is it?
+A147: 4:00
+
+Q148: If the short hand is on 5 and the long hand is on 12, what time is it?
+A148: 5:00
+
+Q149: If the short hand is on 6 and the long hand is on 12, what time is it?
+A149: 6:00
+
+Q150: If the short hand is on 7 and the long hand is on 12, what time is it?
+A150: 7:00
+
+Q151: If the short hand is on 8 and the long hand is on 12, what time is it?
+A151: 8:00
+
+Q152: If the short hand is on 9 and the long hand is on 12, what time is it?
+A152: 9:00
+
+Q153: If the short hand is on 10 and the long hand is on 12, what time is it?
+A153: 10:00
+
+Q154: If the short hand is on 11 and the long hand is on 12, what time is it?
+A154: 11:00
+
+Q155: If the short hand is on 12 and the long hand is on 12, what time is it?
+A155: 12:00
+
+Q156: If the short hand is on 1 and the long hand is on 12, what time is it?
+A156: 1:00
+
+Q157: If the short hand is on 2 and the long hand is on 12, what time is it?
+A157: 2:00
+
+Q158: If the short hand is on 3 and the long hand is on 12, what time is it?
+A158: 3:00
+
+Q159: If the short hand is on 4 and the long hand is on 12, what time is it?
+A159: 4:00
+
+Q160: If the short hand is on 5 and the long hand is on 12, what time is it?
+A160: 5:00
+
+Q161: Maya had 13 stickers and gave 19 to her friend. How many stickers does she have left?
+A161: -6 stickers
+
+Q162: Maya had 14 stickers and gave 20 to her friend. How many stickers does she have left?
+A162: -6 stickers
+
+Q163: Maya had 15 stickers and gave 21 to her friend. How many stickers does she have left?
+A163: -6 stickers
+
+Q164: Maya had 16 stickers and gave 22 to her friend. How many stickers does she have left?
+A164: -6 stickers
+
+Q165: Maya had 17 stickers and gave 8 to her friend. How many stickers does she have left?
+A165: 9 stickers
+
+Q166: Maya had 18 stickers and gave 9 to her friend. How many stickers does she have left?
+A166: 9 stickers
+
+Q167: Maya had 19 stickers and gave 10 to her friend. How many stickers does she have left?
+A167: 9 stickers
+
+Q168: Maya had 20 stickers and gave 11 to her friend. How many stickers does she have left?
+A168: 9 stickers
+
+Q169: Maya had 21 stickers and gave 12 to her friend. How many stickers does she have left?
+A169: 9 stickers
+
+Q170: Maya had 22 stickers and gave 13 to her friend. How many stickers does she have left?
+A170: 9 stickers
+
+Q171: Maya had 23 stickers and gave 14 to her friend. How many stickers does she have left?
+A171: 9 stickers
+
+Q172: Maya had 24 stickers and gave 15 to her friend. How many stickers does she have left?
+A172: 9 stickers
+
+Q173: Maya had 25 stickers and gave 16 to her friend. How many stickers does she have left?
+A173: 9 stickers
+
+Q174: Maya had 26 stickers and gave 17 to her friend. How many stickers does she have left?
+A174: 9 stickers
+
+Q175: Maya had 27 stickers and gave 18 to her friend. How many stickers does she have left?
+A175: 9 stickers
+
+Q176: Maya had 28 stickers and gave 19 to her friend. How many stickers does she have left?
+A176: 9 stickers
+
+Q177: Maya had 29 stickers and gave 20 to her friend. How many stickers does she have left?
+A177: 9 stickers
+
+Q178: Maya had 30 stickers and gave 21 to her friend. How many stickers does she have left?
+A178: 9 stickers
+
+Q179: Maya had 31 stickers and gave 22 to her friend. How many stickers does she have left?
+A179: 9 stickers
+
+Q180: Maya had 12 stickers and gave 8 to her friend. How many stickers does she have left?
+A180: 4 stickers
+
+Q181: Maya had 13 stickers and gave 9 to her friend. How many stickers does she have left?
+A181: 4 stickers
+
+Q182: Maya had 14 stickers and gave 10 to her friend. How many stickers does she have left?
+A182: 4 stickers
+
+Q183: Maya had 15 stickers and gave 11 to her friend. How many stickers does she have left?
+A183: 4 stickers
+
+Q184: Maya had 16 stickers and gave 12 to her friend. How many stickers does she have left?
+A184: 4 stickers
+
+Q185: Maya had 17 stickers and gave 13 to her friend. How many stickers does she have left?
+A185: 4 stickers
+
+Q186: Maya had 18 stickers and gave 14 to her friend. How many stickers does she have left?
+A186: 4 stickers
+
+Q187: Maya had 19 stickers and gave 15 to her friend. How many stickers does she have left?
+A187: 4 stickers
+
+Q188: Maya had 20 stickers and gave 16 to her friend. How many stickers does she have left?
+A188: 4 stickers
+
+Q189: Maya had 21 stickers and gave 17 to her friend. How many stickers does she have left?
+A189: 4 stickers
+
+Q190: Maya had 22 stickers and gave 18 to her friend. How many stickers does she have left?
+A190: 4 stickers
+
+Q191: Maya had 23 stickers and gave 19 to her friend. How many stickers does she have left?
+A191: 4 stickers
+
+Q192: Maya had 24 stickers and gave 20 to her friend. How many stickers does she have left?
+A192: 4 stickers
+
+Q193: Maya had 25 stickers and gave 21 to her friend. How many stickers does she have left?
+A193: 4 stickers
+
+Q194: Maya had 26 stickers and gave 22 to her friend. How many stickers does she have left?
+A194: 4 stickers
+
+Q195: Maya had 27 stickers and gave 8 to her friend. How many stickers does she have left?
+A195: 19 stickers
+
+Q196: Maya had 28 stickers and gave 9 to her friend. How many stickers does she have left?
+A196: 19 stickers
+
+Q197: Maya had 29 stickers and gave 10 to her friend. How many stickers does she have left?
+A197: 19 stickers
+
+Q198: Maya had 30 stickers and gave 11 to her friend. How many stickers does she have left?
+A198: 19 stickers
+
+Q199: Maya had 31 stickers and gave 12 to her friend. How many stickers does she have left?
+A199: 19 stickers
+
+Q200: Maya had 12 stickers and gave 13 to her friend. How many stickers does she have left?
+A200: -1 stickers
+

@@ -1,0 +1,600 @@
+Q1: Evaluate the logarithm: log_3(27)
+A1: 3
+
+Q2: Evaluate the logarithm: log_4(256)
+A2: 4
+
+Q3: Evaluate the logarithm: log_5(3125)
+A3: 5
+
+Q4: Evaluate the logarithm: log_2(4)
+A4: 2
+
+Q5: Evaluate the logarithm: log_3(27)
+A5: 3
+
+Q6: Evaluate the logarithm: log_4(256)
+A6: 4
+
+Q7: Evaluate the logarithm: log_5(3125)
+A7: 5
+
+Q8: Evaluate the logarithm: log_2(4)
+A8: 2
+
+Q9: Evaluate the logarithm: log_3(27)
+A9: 3
+
+Q10: Evaluate the logarithm: log_4(256)
+A10: 4
+
+Q11: Evaluate the logarithm: log_5(3125)
+A11: 5
+
+Q12: Evaluate the logarithm: log_2(4)
+A12: 2
+
+Q13: Evaluate the logarithm: log_3(27)
+A13: 3
+
+Q14: Evaluate the logarithm: log_4(256)
+A14: 4
+
+Q15: Evaluate the logarithm: log_5(3125)
+A15: 5
+
+Q16: Evaluate the logarithm: log_2(4)
+A16: 2
+
+Q17: Evaluate the logarithm: log_3(27)
+A17: 3
+
+Q18: Evaluate the logarithm: log_4(256)
+A18: 4
+
+Q19: Evaluate the logarithm: log_5(3125)
+A19: 5
+
+Q20: Evaluate the logarithm: log_2(4)
+A20: 2
+
+Q21: Evaluate the logarithm: log_3(27)
+A21: 3
+
+Q22: Evaluate the logarithm: log_4(256)
+A22: 4
+
+Q23: Evaluate the logarithm: log_5(3125)
+A23: 5
+
+Q24: Evaluate the logarithm: log_2(4)
+A24: 2
+
+Q25: Evaluate the logarithm: log_3(27)
+A25: 3
+
+Q26: Evaluate the logarithm: log_4(256)
+A26: 4
+
+Q27: Evaluate the logarithm: log_5(3125)
+A27: 5
+
+Q28: Evaluate the logarithm: log_2(4)
+A28: 2
+
+Q29: Evaluate the logarithm: log_3(27)
+A29: 3
+
+Q30: Evaluate the logarithm: log_4(256)
+A30: 4
+
+Q31: Evaluate the logarithm: log_5(3125)
+A31: 5
+
+Q32: Evaluate the logarithm: log_2(4)
+A32: 2
+
+Q33: Evaluate the logarithm: log_3(27)
+A33: 3
+
+Q34: Evaluate the logarithm: log_4(256)
+A34: 4
+
+Q35: Evaluate the logarithm: log_5(3125)
+A35: 5
+
+Q36: Evaluate the logarithm: log_2(4)
+A36: 2
+
+Q37: Evaluate the logarithm: log_3(27)
+A37: 3
+
+Q38: Evaluate the logarithm: log_4(256)
+A38: 4
+
+Q39: Evaluate the logarithm: log_5(3125)
+A39: 5
+
+Q40: Evaluate the logarithm: log_2(4)
+A40: 2
+
+Q41: Evaluate the logarithm: log_3(27)
+A41: 3
+
+Q42: Evaluate the logarithm: log_4(256)
+A42: 4
+
+Q43: Evaluate the logarithm: log_5(3125)
+A43: 5
+
+Q44: Evaluate the logarithm: log_2(4)
+A44: 2
+
+Q45: Evaluate the logarithm: log_3(27)
+A45: 3
+
+Q46: Evaluate the logarithm: log_4(256)
+A46: 4
+
+Q47: Evaluate the logarithm: log_5(3125)
+A47: 5
+
+Q48: Evaluate the logarithm: log_2(4)
+A48: 2
+
+Q49: Evaluate the logarithm: log_3(27)
+A49: 3
+
+Q50: Evaluate the logarithm: log_4(256)
+A50: 4
+
+Q51: What is the exact value of sin(30°) or sin(π/6)?
+A51: 1/2 (or 0.5)
+
+Q52: What is the exact value of sin(30°) or sin(π/6)?
+A52: 1/2 (or 0.5)
+
+Q53: What is the exact value of sin(30°) or sin(π/6)?
+A53: 1/2 (or 0.5)
+
+Q54: What is the exact value of sin(30°) or sin(π/6)?
+A54: 1/2 (or 0.5)
+
+Q55: What is the exact value of sin(30°) or sin(π/6)?
+A55: 1/2 (or 0.5)
+
+Q56: What is the exact value of sin(30°) or sin(π/6)?
+A56: 1/2 (or 0.5)
+
+Q57: What is the exact value of sin(30°) or sin(π/6)?
+A57: 1/2 (or 0.5)
+
+Q58: What is the exact value of sin(30°) or sin(π/6)?
+A58: 1/2 (or 0.5)
+
+Q59: What is the exact value of sin(30°) or sin(π/6)?
+A59: 1/2 (or 0.5)
+
+Q60: What is the exact value of sin(30°) or sin(π/6)?
+A60: 1/2 (or 0.5)
+
+Q61: What is the exact value of sin(30°) or sin(π/6)?
+A61: 1/2 (or 0.5)
+
+Q62: What is the exact value of sin(30°) or sin(π/6)?
+A62: 1/2 (or 0.5)
+
+Q63: What is the exact value of sin(30°) or sin(π/6)?
+A63: 1/2 (or 0.5)
+
+Q64: What is the exact value of sin(30°) or sin(π/6)?
+A64: 1/2 (or 0.5)
+
+Q65: What is the exact value of sin(30°) or sin(π/6)?
+A65: 1/2 (or 0.5)
+
+Q66: What is the exact value of sin(30°) or sin(π/6)?
+A66: 1/2 (or 0.5)
+
+Q67: What is the exact value of sin(30°) or sin(π/6)?
+A67: 1/2 (or 0.5)
+
+Q68: What is the exact value of sin(30°) or sin(π/6)?
+A68: 1/2 (or 0.5)
+
+Q69: What is the exact value of sin(30°) or sin(π/6)?
+A69: 1/2 (or 0.5)
+
+Q70: What is the exact value of sin(30°) or sin(π/6)?
+A70: 1/2 (or 0.5)
+
+Q71: What is the exact value of sin(30°) or sin(π/6)?
+A71: 1/2 (or 0.5)
+
+Q72: What is the exact value of sin(30°) or sin(π/6)?
+A72: 1/2 (or 0.5)
+
+Q73: What is the exact value of sin(30°) or sin(π/6)?
+A73: 1/2 (or 0.5)
+
+Q74: What is the exact value of sin(30°) or sin(π/6)?
+A74: 1/2 (or 0.5)
+
+Q75: What is the exact value of sin(30°) or sin(π/6)?
+A75: 1/2 (or 0.5)
+
+Q76: What is the exact value of sin(30°) or sin(π/6)?
+A76: 1/2 (or 0.5)
+
+Q77: What is the exact value of sin(30°) or sin(π/6)?
+A77: 1/2 (or 0.5)
+
+Q78: What is the exact value of sin(30°) or sin(π/6)?
+A78: 1/2 (or 0.5)
+
+Q79: What is the exact value of sin(30°) or sin(π/6)?
+A79: 1/2 (or 0.5)
+
+Q80: What is the exact value of sin(30°) or sin(π/6)?
+A80: 1/2 (or 0.5)
+
+Q81: What is the exact value of sin(30°) or sin(π/6)?
+A81: 1/2 (or 0.5)
+
+Q82: What is the exact value of sin(30°) or sin(π/6)?
+A82: 1/2 (or 0.5)
+
+Q83: What is the exact value of sin(30°) or sin(π/6)?
+A83: 1/2 (or 0.5)
+
+Q84: What is the exact value of sin(30°) or sin(π/6)?
+A84: 1/2 (or 0.5)
+
+Q85: What is the exact value of sin(30°) or sin(π/6)?
+A85: 1/2 (or 0.5)
+
+Q86: What is the exact value of sin(30°) or sin(π/6)?
+A86: 1/2 (or 0.5)
+
+Q87: What is the exact value of sin(30°) or sin(π/6)?
+A87: 1/2 (or 0.5)
+
+Q88: What is the exact value of sin(30°) or sin(π/6)?
+A88: 1/2 (or 0.5)
+
+Q89: What is the exact value of sin(30°) or sin(π/6)?
+A89: 1/2 (or 0.5)
+
+Q90: What is the exact value of sin(30°) or sin(π/6)?
+A90: 1/2 (or 0.5)
+
+Q91: What is the exact value of sin(30°) or sin(π/6)?
+A91: 1/2 (or 0.5)
+
+Q92: What is the exact value of sin(30°) or sin(π/6)?
+A92: 1/2 (or 0.5)
+
+Q93: What is the exact value of sin(30°) or sin(π/6)?
+A93: 1/2 (or 0.5)
+
+Q94: What is the exact value of sin(30°) or sin(π/6)?
+A94: 1/2 (or 0.5)
+
+Q95: What is the exact value of sin(30°) or sin(π/6)?
+A95: 1/2 (or 0.5)
+
+Q96: What is the exact value of sin(30°) or sin(π/6)?
+A96: 1/2 (or 0.5)
+
+Q97: What is the exact value of sin(30°) or sin(π/6)?
+A97: 1/2 (or 0.5)
+
+Q98: What is the exact value of sin(30°) or sin(π/6)?
+A98: 1/2 (or 0.5)
+
+Q99: What is the exact value of sin(30°) or sin(π/6)?
+A99: 1/2 (or 0.5)
+
+Q100: What is the exact value of sin(30°) or sin(π/6)?
+A100: 1/2 (or 0.5)
+
+Q101: What is the inverse function of f(x) = 3x + 5?
+A101: f⁻¹(x) = (x - 5) / 3
+
+Q102: What is the inverse function of f(x) = 3x + 5?
+A102: f⁻¹(x) = (x - 5) / 3
+
+Q103: What is the inverse function of f(x) = 3x + 5?
+A103: f⁻¹(x) = (x - 5) / 3
+
+Q104: What is the inverse function of f(x) = 3x + 5?
+A104: f⁻¹(x) = (x - 5) / 3
+
+Q105: What is the inverse function of f(x) = 3x + 5?
+A105: f⁻¹(x) = (x - 5) / 3
+
+Q106: What is the inverse function of f(x) = 3x + 5?
+A106: f⁻¹(x) = (x - 5) / 3
+
+Q107: What is the inverse function of f(x) = 3x + 5?
+A107: f⁻¹(x) = (x - 5) / 3
+
+Q108: What is the inverse function of f(x) = 3x + 5?
+A108: f⁻¹(x) = (x - 5) / 3
+
+Q109: What is the inverse function of f(x) = 3x + 5?
+A109: f⁻¹(x) = (x - 5) / 3
+
+Q110: What is the inverse function of f(x) = 3x + 5?
+A110: f⁻¹(x) = (x - 5) / 3
+
+Q111: What is the inverse function of f(x) = 3x + 5?
+A111: f⁻¹(x) = (x - 5) / 3
+
+Q112: What is the inverse function of f(x) = 3x + 5?
+A112: f⁻¹(x) = (x - 5) / 3
+
+Q113: What is the inverse function of f(x) = 3x + 5?
+A113: f⁻¹(x) = (x - 5) / 3
+
+Q114: What is the inverse function of f(x) = 3x + 5?
+A114: f⁻¹(x) = (x - 5) / 3
+
+Q115: What is the inverse function of f(x) = 3x + 5?
+A115: f⁻¹(x) = (x - 5) / 3
+
+Q116: What is the inverse function of f(x) = 3x + 5?
+A116: f⁻¹(x) = (x - 5) / 3
+
+Q117: What is the inverse function of f(x) = 3x + 5?
+A117: f⁻¹(x) = (x - 5) / 3
+
+Q118: What is the inverse function of f(x) = 3x + 5?
+A118: f⁻¹(x) = (x - 5) / 3
+
+Q119: What is the inverse function of f(x) = 3x + 5?
+A119: f⁻¹(x) = (x - 5) / 3
+
+Q120: What is the inverse function of f(x) = 3x + 5?
+A120: f⁻¹(x) = (x - 5) / 3
+
+Q121: What is the inverse function of f(x) = 3x + 5?
+A121: f⁻¹(x) = (x - 5) / 3
+
+Q122: What is the inverse function of f(x) = 3x + 5?
+A122: f⁻¹(x) = (x - 5) / 3
+
+Q123: What is the inverse function of f(x) = 3x + 5?
+A123: f⁻¹(x) = (x - 5) / 3
+
+Q124: What is the inverse function of f(x) = 3x + 5?
+A124: f⁻¹(x) = (x - 5) / 3
+
+Q125: What is the inverse function of f(x) = 3x + 5?
+A125: f⁻¹(x) = (x - 5) / 3
+
+Q126: What is the inverse function of f(x) = 3x + 5?
+A126: f⁻¹(x) = (x - 5) / 3
+
+Q127: What is the inverse function of f(x) = 3x + 5?
+A127: f⁻¹(x) = (x - 5) / 3
+
+Q128: What is the inverse function of f(x) = 3x + 5?
+A128: f⁻¹(x) = (x - 5) / 3
+
+Q129: What is the inverse function of f(x) = 3x + 5?
+A129: f⁻¹(x) = (x - 5) / 3
+
+Q130: What is the inverse function of f(x) = 3x + 5?
+A130: f⁻¹(x) = (x - 5) / 3
+
+Q131: What is the inverse function of f(x) = 3x + 5?
+A131: f⁻¹(x) = (x - 5) / 3
+
+Q132: What is the inverse function of f(x) = 3x + 5?
+A132: f⁻¹(x) = (x - 5) / 3
+
+Q133: What is the inverse function of f(x) = 3x + 5?
+A133: f⁻¹(x) = (x - 5) / 3
+
+Q134: What is the inverse function of f(x) = 3x + 5?
+A134: f⁻¹(x) = (x - 5) / 3
+
+Q135: What is the inverse function of f(x) = 3x + 5?
+A135: f⁻¹(x) = (x - 5) / 3
+
+Q136: What is the inverse function of f(x) = 3x + 5?
+A136: f⁻¹(x) = (x - 5) / 3
+
+Q137: What is the inverse function of f(x) = 3x + 5?
+A137: f⁻¹(x) = (x - 5) / 3
+
+Q138: What is the inverse function of f(x) = 3x + 5?
+A138: f⁻¹(x) = (x - 5) / 3
+
+Q139: What is the inverse function of f(x) = 3x + 5?
+A139: f⁻¹(x) = (x - 5) / 3
+
+Q140: What is the inverse function of f(x) = 3x + 5?
+A140: f⁻¹(x) = (x - 5) / 3
+
+Q141: What is the inverse function of f(x) = 3x + 5?
+A141: f⁻¹(x) = (x - 5) / 3
+
+Q142: What is the inverse function of f(x) = 3x + 5?
+A142: f⁻¹(x) = (x - 5) / 3
+
+Q143: What is the inverse function of f(x) = 3x + 5?
+A143: f⁻¹(x) = (x - 5) / 3
+
+Q144: What is the inverse function of f(x) = 3x + 5?
+A144: f⁻¹(x) = (x - 5) / 3
+
+Q145: What is the inverse function of f(x) = 3x + 5?
+A145: f⁻¹(x) = (x - 5) / 3
+
+Q146: What is the inverse function of f(x) = 3x + 5?
+A146: f⁻¹(x) = (x - 5) / 3
+
+Q147: What is the inverse function of f(x) = 3x + 5?
+A147: f⁻¹(x) = (x - 5) / 3
+
+Q148: What is the inverse function of f(x) = 3x + 5?
+A148: f⁻¹(x) = (x - 5) / 3
+
+Q149: What is the inverse function of f(x) = 3x + 5?
+A149: f⁻¹(x) = (x - 5) / 3
+
+Q150: What is the inverse function of f(x) = 3x + 5?
+A150: f⁻¹(x) = (x - 5) / 3
+
+Q151: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 6.
+A151: 27
+
+Q152: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 3.
+A152: 16
+
+Q153: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 4.
+A153: 21
+
+Q154: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 5.
+A154: 26
+
+Q155: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 6.
+A155: 26
+
+Q156: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 3.
+A156: 15
+
+Q157: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 4.
+A157: 20
+
+Q158: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 5.
+A158: 25
+
+Q159: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 6.
+A159: 30
+
+Q160: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 3.
+A160: 14
+
+Q161: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 4.
+A161: 19
+
+Q162: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 5.
+A162: 24
+
+Q163: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 6.
+A163: 29
+
+Q164: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 3.
+A164: 18
+
+Q165: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 4.
+A165: 18
+
+Q166: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 5.
+A166: 23
+
+Q167: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 6.
+A167: 28
+
+Q168: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 3.
+A168: 17
+
+Q169: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 4.
+A169: 22
+
+Q170: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 5.
+A170: 22
+
+Q171: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 6.
+A171: 27
+
+Q172: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 3.
+A172: 16
+
+Q173: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 4.
+A173: 21
+
+Q174: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 5.
+A174: 26
+
+Q175: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 6.
+A175: 26
+
+Q176: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 3.
+A176: 15
+
+Q177: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 4.
+A177: 20
+
+Q178: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 5.
+A178: 25
+
+Q179: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 6.
+A179: 30
+
+Q180: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 3.
+A180: 14
+
+Q181: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 4.
+A181: 19
+
+Q182: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 5.
+A182: 24
+
+Q183: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 6.
+A183: 29
+
+Q184: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 3.
+A184: 18
+
+Q185: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 4.
+A185: 18
+
+Q186: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 5.
+A186: 23
+
+Q187: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 6.
+A187: 28
+
+Q188: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 3.
+A188: 17
+
+Q189: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 4.
+A189: 22
+
+Q190: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 5.
+A190: 22
+
+Q191: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 6.
+A191: 27
+
+Q192: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 3.
+A192: 16
+
+Q193: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 4.
+A193: 21
+
+Q194: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 5.
+A194: 26
+
+Q195: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 6.
+A195: 26
+
+Q196: Find the 5th term of an arithmetic sequence with first term a₁ = 3 and common difference d = 3.
+A196: 15
+
+Q197: Find the 5th term of an arithmetic sequence with first term a₁ = 4 and common difference d = 4.
+A197: 20
+
+Q198: Find the 5th term of an arithmetic sequence with first term a₁ = 5 and common difference d = 5.
+A198: 25
+
+Q199: Find the 5th term of an arithmetic sequence with first term a₁ = 6 and common difference d = 6.
+A199: 30
+
+Q200: Find the 5th term of an arithmetic sequence with first term a₁ = 2 and common difference d = 3.
+A200: 14
+
